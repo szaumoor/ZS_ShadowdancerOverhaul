@@ -21,19 +21,17 @@ LAF ADD_KIT_EX
 END
 
 COPY_EXISTING ~luzssd.2da~ ~override~
-    LPF patch_replace_hla STR_VAR remove_ability=~GA_SPCL936~ ability=~GA_SPCL936~ num_allowed=~1~ END // shadow twin one use restriction
-    LPF patch_add_hla STR_VAR ability=~AP_ZS#SDH08~ num_allowed=~1~ END // improved shadow evade
     LPF patch_add_hla STR_VAR ability=~AP_ZS#SDH01~ num_allowed=~3~ END // self-concealment
-    LPF patch_add_hla STR_VAR ability=~AP_ZS#SDH02~ num_allowed=~1~ END // shadow artisan
-    LPF patch_add_hla STR_VAR ability=~AP_ZS#SDH30~ num_allowed=~1~ END // fight in the shadow
-    
+    LPF patch_add_hla STR_VAR ability=~AP_ZS#SDH02~ num_allowed=~1~ END // one with the shadow
+    LPF patch_add_hla STR_VAR ability=~AP_ZS#SDH30~ num_allowed=~1~ END // shadebound
     LPF patch_add_hla STR_VAR ability=~AP_ZS#SDH20~ num_allowed=~1~ prerequisite=~AP_ZS#SDH22~ END // summon nighthaunt
     LPF patch_add_hla STR_VAR ability=~AP_ZS#SDHUS~ num_allowed=~1~ END // umbral shades hla
 
+    LPF patch_replace_hla STR_VAR remove_ability=~GA_SPCL936~ ability=~GA_SPCL936~ num_allowed=~%zs_shadow_twin_max_uses%~ END // shadow twin use restriction
     LPF patch_replace_hla STR_VAR num_allowed=~99~ remove_ability=~GA_SPCL913~ ability=~GA_ZS#SDH12~ END // replace evasion for shadow dance
-    LPF patch_replace_hla STR_VAR remove_ability=~GA_SPCL919~ ability=~GA_ZSSDH14B~ num_allowed=~99~ prerequisite=~AP_ZS#SDH30~ END // replace scribe scrolls for shadow strike
-    LPF patch_replace_hla STR_VAR remove_ability=~GA_SPCL938~ ability=~GA_SPCL938~ num_allowed=~99~ prerequisite=~AP_ZS#SDH08~ END // replace Shadow Form to add the prerequisite
+    LPF patch_replace_hla STR_VAR remove_ability=~GA_SPCL919~ ability=~GA_ZSSDH14B~ num_allowed=~99~ prerequisite=~AP_ZS#SDH30~ END // replace scribe scrolls for veiled strike
     
     LPF patch_remove_hla STR_VAR remove_ability=~GA_SPCL914~ END // remove improved evasion
-    LPF patch_remove_hla STR_VAR remove_ability=~GA_SPCL918~ END // remove alchemy
+    LPF patch_remove_hla STR_VAR remove_ability=~GA_SPCL916~ END // remove assassination
     LPF patch_remove_hla STR_VAR remove_ability=~GA_SPCL917~ END // remove avoid death
+    LPF patch_remove_hla STR_VAR remove_ability=~GA_SPCL918~ END // remove alchemy
