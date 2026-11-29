@@ -1,22 +1,236 @@
 // IF Shadow IS NOT in area, it can be summoned
 IF
     !Exists("ZS_SHADOW")
+    Alignment(LastSummonerOf(Myself), LAWFUL_GOOD)
 THEN
     RESPONSE #100
         SetInterrupt(FALSE)
-        CreateVisualEffectObject("bdether", Myself)
+        ReallyForceSpellRES("zssdal0" ,Myself)
+        Wait(0)
         ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+END
+
+IF
+    !Exists("ZS_SHADOW")
+    Alignment(LastSummonerOf(Myself), NEUTRAL_GOOD)
+THEN
+    RESPONSE #100
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal1" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+END
+
+IF
+    !Exists("ZS_SHADOW")
+    Alignment(LastSummonerOf(Myself), CHAOTIC_GOOD)
+THEN
+    RESPONSE #100
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal2" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+END
+
+IF
+    !Exists("ZS_SHADOW")
+    Alignment(LastSummonerOf(Myself), LAWFUL_NEUTRAL)
+THEN
+    RESPONSE #100
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal3" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+END
+
+IF
+    !Exists("ZS_SHADOW")
+    Alignment(LastSummonerOf(Myself), NEUTRAL)
+THEN
+    RESPONSE #100
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal4" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+END
+
+IF
+    !Exists("ZS_SHADOW")
+    Alignment(LastSummonerOf(Myself), CHAOTIC_NEUTRAL)
+THEN
+    RESPONSE #100
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal5" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+END
+
+IF
+    !Exists("ZS_SHADOW")
+    Alignment(LastSummonerOf(Myself), LAWFUL_EVIL)
+THEN
+    RESPONSE #100
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal6" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+END
+
+IF
+    !Exists("ZS_SHADOW")
+    Alignment(LastSummonerOf(Myself), NEUTRAL_EVIL)
+THEN
+    RESPONSE #100
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal7" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+END
+
+IF
+    !Exists("ZS_SHADOW")
+    Alignment(LastSummonerOf(Myself), CHAOTIC_EVIL)
+THEN
+    RESPONSE #100
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal8" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
 END
 
 // IF Shadow IS in area AND IS enemy, it can be summoned
 IF
     Exists("ZS_SHADOW")
     Allegiance("ZS_SHADOW",EVILCUTOFF)
+    Alignment(LastSummonerOf(Myself), LAWFUL_GOOD)
 THEN
     RESPONSE #200
         SetInterrupt(FALSE)
-        CreateVisualEffectObject("bdether", Myself)
+        ReallyForceSpellRES("zssdal0" ,Myself)
+        Wait(0)
         ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+        DestroySelf()
+END
+
+IF
+    Exists("ZS_SHADOW")
+    Allegiance("ZS_SHADOW",EVILCUTOFF)
+    Alignment(LastSummonerOf(Myself), NEUTRAL_GOOD)
+THEN
+    RESPONSE #200
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal1" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+        DestroySelf()
+END
+
+IF
+    Exists("ZS_SHADOW")
+    Allegiance("ZS_SHADOW",EVILCUTOFF)
+    Alignment(LastSummonerOf(Myself), CHAOTIC_GOOD)
+THEN
+    RESPONSE #200
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal2" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+        DestroySelf()
+END
+
+IF
+    Exists("ZS_SHADOW")
+    Allegiance("ZS_SHADOW",EVILCUTOFF)
+    Alignment(LastSummonerOf(Myself), LAWFUL_NEUTRAL)
+THEN
+    RESPONSE #200
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal3" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+        DestroySelf()
+END
+
+IF
+    Exists("ZS_SHADOW")
+    Allegiance("ZS_SHADOW",EVILCUTOFF)
+    Alignment(LastSummonerOf(Myself), NEUTRAL)
+THEN
+    RESPONSE #200
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal4" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+        DestroySelf()
+END
+
+IF
+    Exists("ZS_SHADOW")
+    Allegiance("ZS_SHADOW",EVILCUTOFF)
+    Alignment(LastSummonerOf(Myself), CHAOTIC_NEUTRAL)
+THEN
+    RESPONSE #200
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal5" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+        DestroySelf()
+END
+
+IF
+    Exists("ZS_SHADOW")
+    Allegiance("ZS_SHADOW",EVILCUTOFF)
+    Alignment(LastSummonerOf(Myself), LAWFUL_EVIL)
+THEN
+    RESPONSE #200
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal6" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+        DestroySelf()
+END
+
+IF
+    Exists("ZS_SHADOW")
+    Allegiance("ZS_SHADOW",EVILCUTOFF)
+    Alignment(LastSummonerOf(Myself), NEUTRAL_EVIL)
+THEN
+    RESPONSE #200
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal7" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+        DestroySelf()
+END
+
+IF
+    Exists("ZS_SHADOW")
+    Allegiance("ZS_SHADOW",EVILCUTOFF)
+    Alignment(LastSummonerOf(Myself), CHAOTIC_EVIL)
+THEN
+    RESPONSE #200
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal8" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
         DestroySelf()
 END
 
@@ -25,11 +239,126 @@ IF
     Exists("ZS_SHADOW")
     StateCheck("ZS_SHADOW", STATE_REALLY_DEAD)
     !Allegiance("ZS_SHADOW",EVILCUTOFF)
+    Alignment(LastSummonerOf(Myself), LAWFUL_GOOD)
 THEN
     RESPONSE #300
         SetInterrupt(FALSE)
-        CreateVisualEffectObject("bdether", Myself)
+        ReallyForceSpellRES("zssdal0" ,Myself)
+        Wait(0)
         ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+END
+
+IF
+    Exists("ZS_SHADOW")
+    StateCheck("ZS_SHADOW", STATE_REALLY_DEAD)
+    !Allegiance("ZS_SHADOW",EVILCUTOFF)
+    Alignment(LastSummonerOf(Myself), NEUTRAL_GOOD)
+THEN
+    RESPONSE #300
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal1" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+END
+
+IF
+    Exists("ZS_SHADOW")
+    StateCheck("ZS_SHADOW", STATE_REALLY_DEAD)
+    !Allegiance("ZS_SHADOW",EVILCUTOFF)
+    Alignment(LastSummonerOf(Myself), CHAOTIC_GOOD)
+THEN
+    RESPONSE #300
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal2" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+END
+
+IF
+    Exists("ZS_SHADOW")
+    StateCheck("ZS_SHADOW", STATE_REALLY_DEAD)
+    !Allegiance("ZS_SHADOW",EVILCUTOFF)
+    Alignment(LastSummonerOf(Myself), LAWFUL_NEUTRAL)
+THEN
+    RESPONSE #300
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal3" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+END
+
+IF
+    Exists("ZS_SHADOW")
+    StateCheck("ZS_SHADOW", STATE_REALLY_DEAD)
+    !Allegiance("ZS_SHADOW",EVILCUTOFF)
+    Alignment(LastSummonerOf(Myself), NEUTRAL)
+THEN
+    RESPONSE #300
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal4" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+END
+
+IF
+    Exists("ZS_SHADOW")
+    StateCheck("ZS_SHADOW", STATE_REALLY_DEAD)
+    !Allegiance("ZS_SHADOW",EVILCUTOFF)
+    Alignment(LastSummonerOf(Myself), CHAOTIC_NEUTRAL)
+THEN
+    RESPONSE #300
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal5" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+END
+
+IF
+    Exists("ZS_SHADOW")
+    StateCheck("ZS_SHADOW", STATE_REALLY_DEAD)
+    !Allegiance("ZS_SHADOW",EVILCUTOFF)
+    Alignment(LastSummonerOf(Myself), LAWFUL_EVIL)
+THEN
+    RESPONSE #300
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal6" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+END
+
+IF
+    Exists("ZS_SHADOW")
+    StateCheck("ZS_SHADOW", STATE_REALLY_DEAD)
+    !Allegiance("ZS_SHADOW",EVILCUTOFF)
+    Alignment(LastSummonerOf(Myself), NEUTRAL_EVIL)
+THEN
+    RESPONSE #300
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal7" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
+END
+
+IF
+    Exists("ZS_SHADOW")
+    StateCheck("ZS_SHADOW", STATE_REALLY_DEAD)
+    !Allegiance("ZS_SHADOW",EVILCUTOFF)
+    Alignment(LastSummonerOf(Myself), CHAOTIC_EVIL)
+THEN
+    RESPONSE #300
+        SetInterrupt(FALSE)
+        ReallyForceSpellRES("zssdal8" ,Myself)
+        Wait(0)
+        ChangeAnimationNoEffect("zs#sds09")
+        CreateVisualEffectObject("bdether", Myself)
 END
 
 // IF Shadow IS in area AND IS alive AND IS NOT an enemy, it cannot be summoned
