@@ -1,9 +1,8 @@
 OUTER_SET kit_id = IDS_OF_SYMBOL(kit ZS_SHADOWDANCER)
-
 ACTION_IF MOD_IS_INSTALLED ~zbpod.tp2~ "0" BEGIN
 
-    PRINT "Patching Nephetel from Pits of Despair..."
-    COPY_EXISTING ~zbneph.cre~ ~override~
+    PRINT "[PATCH]: Nephetel from Pits of Despair..."
+    COPY_EXISTING ~zbneph.cre~  ~override~
                   ~zbnep25.cre~ ~override~
 
         PATCH_FOR_EACH opcode IN 33 34 35 36 37 BEGIN
@@ -13,93 +12,81 @@ ACTION_IF MOD_IS_INSTALLED ~zbpod.tp2~ "0" BEGIN
         REMOVE_KNOWN_SPELL "SPSD02"
         REMOVE_MEMORIZED_SPELL "SPSD02"
 
-        WRITE_SHORT 0x244 ((kit_id >> 16) & 0xFFFF)
-        WRITE_SHORT 0x246 (kit_id & 0xFFFF)
-
-        WRITE_BYTE 0x45 45
-        WRITE_BYTE 0x64 25
-        WRITE_BYTE 0x67 50
-        WRITE_BYTE 0x68 45
-        WRITE_BYTE 0x69 50
-        WRITE_BYTE 0x6a 50
-
+        LPF ALTER_CRE
+            INT_VAR
+                hide_shadows=25 detect_illusion=25
+                open_locks=50 move_silently=45 find_traps=50
+                pickpocket=50 kit=kit_id
+        END
 END
 
 ACTION_IF MOD_IS_INSTALLED ~Setup-Fade.tp2~ "93" BEGIN
-    PRINT "Patching Fade NPC..."
+    PRINT "[PATCH]: Fade NPC..."
     COPY_EXISTING ~e3fade13.cre~ ~override~
                   ~e3fade25.cre~ ~override~
-        WRITE_SHORT 0x244 ((kit_id >> 16) & 0xFFFF)
-        WRITE_SHORT 0x246 (kit_id & 0xFFFF)
-
-        WRITE_BYTE 0x45 45
-        WRITE_BYTE 0x67 65
-        WRITE_BYTE 0x68 45
-        WRITE_BYTE 0x69 65
+        LPF ALTER_CRE
+            INT_VAR
+                hide_shadows=45 open_locks=65
+                move_silently=45 find_traps=65 kit=kit_id
+        END
 END
 
 ACTION_IF GAME_IS "bg2ee eet" AND MOD_IS_INSTALLED ~A7-ConvenientEENPCs.tp2~ "663" BEGIN
 
-    COPY_EXISTING_REGEXP ~^ohhex[0-9]+\.cre$~ ~override~
-       WRITE_SHORT 0x244 ((kit_id >> 16) & 0xFFFF)
-       WRITE_SHORT 0x246 (kit_id & 0xFFFF)
-    BUT_ONLY
-
-
+    PRINT "[PATCH]: Shadowdancer Hexxat from Conventient EE NPC by Argent77..."
     COPY_EXISTING ~ohhex8.cre~ ~override~
-        WRITE_BYTE 0x45 30
-        WRITE_BYTE 0x64 10
-        WRITE_BYTE 0x67 45
-        WRITE_BYTE 0x68 20
-        WRITE_BYTE 0x69 45
-        WRITE_BYTE 0x6a 10
+        LPF ALTER_CRE
+            INT_VAR
+                hide_shadows=30 detect_illusion=10
+                open_locks=45 move_silently=20 find_traps=45
+                pickpocket=10 kit=kit_id
+        END
 
     COPY_EXISTING ~ohhex9.cre~ ~override~
-        WRITE_BYTE 0x45 30
-        WRITE_BYTE 0x64 10
-        WRITE_BYTE 0x67 50
-        WRITE_BYTE 0x68 25
-        WRITE_BYTE 0x69 50
-        WRITE_BYTE 0x6a 10
+        LPF ALTER_CRE
+            INT_VAR
+                hide_shadows=30 detect_illusion=10
+                open_locks=50 move_silently=25 find_traps=50
+                pickpocket=10 kit=kit_id
+        END
 
     COPY_EXISTING ~ohhex10.cre~ ~override~
-        WRITE_BYTE 0x45 30
-        WRITE_BYTE 0x64 10
-        WRITE_BYTE 0x67 55
-        WRITE_BYTE 0x68 30
-        WRITE_BYTE 0x69 55
-        WRITE_BYTE 0x6a 10
+        LPF ALTER_CRE
+            INT_VAR
+                hide_shadows=30 detect_illusion=10
+                open_locks=55 move_silently=30 find_traps=55
+                pickpocket=10 kit=kit_id
+        END
 
     COPY_EXISTING ~ohhex11.cre~ ~override~
-        WRITE_BYTE 0x45 30
-        WRITE_BYTE 0x64 10
-        WRITE_BYTE 0x67 60
-        WRITE_BYTE 0x68 30
-        WRITE_BYTE 0x69 60
-        WRITE_BYTE 0x6a 15
+        LPF ALTER_CRE
+            INT_VAR
+                hide_shadows=30 detect_illusion=10
+                open_locks=60 move_silently=30 find_traps=60
+                pickpocket=15 kit=kit_id
+        END
 
     COPY_EXISTING ~ohhex13.cre~ ~override~
-        WRITE_BYTE 0x45 30
-        WRITE_BYTE 0x64 20
-        WRITE_BYTE 0x67 70
-        WRITE_BYTE 0x68 30
-        WRITE_BYTE 0x69 70
-        WRITE_BYTE 0x6a 15
+        LPF ALTER_CRE
+            INT_VAR
+                hide_shadows=30 detect_illusion=20
+                open_locks=70 move_silently=30 find_traps=70
+                pickpocket=15 kit=kit_id
+        END
 
     COPY_EXISTING ~ohhex15.cre~ ~override~
-        WRITE_BYTE 0x45 40
-        WRITE_BYTE 0x64 25
-        WRITE_BYTE 0x67 70
-        WRITE_BYTE 0x68 40
-        WRITE_BYTE 0x69 70
-        WRITE_BYTE 0x6a 20
+        LPF ALTER_CRE
+            INT_VAR
+                hide_shadows=40 detect_illusion=25
+                open_locks=70 move_silently=40 find_traps=70
+                pickpocket=20 kit=kit_id
+        END
 
     COPY_EXISTING ~ohhex25.cre~ ~override~
-        WRITE_BYTE 0x45 70
-        WRITE_BYTE 0x64 50
-        WRITE_BYTE 0x67 90
-        WRITE_BYTE 0x68 70
-        WRITE_BYTE 0x69 90
-        WRITE_BYTE 0x6a 45
-
+        LPF ALTER_CRE
+            INT_VAR
+                hide_shadows=70 detect_illusion=50
+                open_locks=90 move_silently=70 find_traps=90
+                pickpocket=45 kit=kit_id
+        END
 END

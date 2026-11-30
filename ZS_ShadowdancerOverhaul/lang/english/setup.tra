@@ -1,55 +1,55 @@
 @0 = ~SHADOWDANCER: Shadowdancers move with effortless grace along the threshold between light and darkness, weaving shadows and illusion into their art. They are a varied lot, but all see shadow as a force to shape rather than fear. Whether driven by curiosity, ambition, or necessity, shadowdancers are renowned for their stealth, agility, and ability to strike swiftly from the dark. Their talents make them exceptional scouts and spies, able to infiltrate and gather information with a skill few thieves can match. Despite their affinity with darkness, they are not necessarily evil; to a shadowdancer, darkness is simply a tool, stripped of the moral judgments others place upon it.
 
 Advantages:
-– Natural infravision and immunity to magical darkness.
-– Stealthy: +20 points to Hide in Shadows and Move Silently at level 1, improving by +5 every 3 levels thereafter.
-– Natural Evasion: +2 Armor Class, +1 bonus to movement rate and all Saving Throws.
-– Slippery Mind: A shadowdancer's mind is difficult to pin down, gaining a +2 bonus to Saving Throws vs. all Enchantment and Illusion effects. Additionally, every round, <PRO_HESHE> has a 50% chance to be freed of a negative mind-influencing effect if <PRO_HESHE> succeeds at a Save vs. Breath at -4. The chances to make an attempt increase by 10% at level 8 and every eighth level thereafter, up to 100% chances at level 40.
+– Infravision. If belonging to a race that naturally has infravision, it improves their ability to Find Traps in dark corners by 5 points.
+– Unaffected by magical Darkness
+– Stealthy: +15 points to Hide in Shadows and Move Silently at level 1, improving by +5 every odd level thereafter.
+– Natural Evasion: +2 Armor Class and movement rate, and +1 to all Saving Throws.
 – May use the ability Hide in Plain Sight once every turn.
 
-HIDE IN PLAIN SIGHT: The shadowdancer can hide for 20 seconds even while observed as long as <PRO_HESHE> hasn't taken damage in the last round. Otherwise, the chance of hiding successfully depends on <PRO_HISHER> Hide in Shadows skill. This ability's cooldown decreases by 1 round at level 5 and every 5 levels thereafter, to a minimum of 2 rounds. 
+HIDE IN PLAIN SIGHT: The shadowdancer can hide for 20 seconds even while observed as long as <PRO_HESHE> hasn't taken damage in the last round. Otherwise, the chance of hiding successfully depends on <PRO_HISHER> Hide in Shadows skill. This ability's cooldown decreases by 1 round at level 5 and every 5 levels thereafter, to a minimum of 2 rounds.
 
 – May cast Shadowstep once per day, gaining one additional use every two levels thereafter.
 
-SHADOWSTEP: The first variation of this ability, Planeshift, allows the shadowdancer to step into the Shadow Plane for about 7 seconds, moving faster, effectively resisting and dodging every attack, and becoming completely undetectable while time stands still for everyone else. During this time, <PRO_HESHE> cannot harm others, be targeted, or cast spells, but may move freely. Upon returning to the Prime Material Plane, <PRO_HESHE> gains brief temporary bonuses to <PRO_HISHER> combat ability, including the power to backstab from any angle. These benefits scale with the shadowdancer's level. As an alternative to Planeshift, <PRO_HESHE> may instead Blink, that is, instantly teleport to a visible location.
+SHADOWSTEP: The first variation of this ability, Planeshift, allows the shadowdancer to step into the Shadow Plane for about 7 seconds, moving 50% faster, resisting every effect that can be saved against, and becoming undetectable while time stands still for others. During this time, <PRO_HESHE> cannot harm others, be targeted, or cast spells, but may move freely. Upon returning to the Prime Material Plane, <PRO_HESHE> gains brief temporary bonuses that apply for a single attack. As an alternative to Planeshift, <PRO_HESHE> may instead Blink, teleporting to any visible location and getting the same benefits, except movement speed.
 
 – May cast Shadow Leap once per turn.
 
-SHADOW LEAP: This lesser version of Shadowstep lets the shadowdancer slide through the shadows faster than the eye can follow, teleporting a short distance and gaining mild bonuses for one round. 
+SHADOW LEAP: This lesser version of Shadowstep lets the shadowdancer slide through the shadows faster than the eye can follow, teleporting a short distance, forcing enemies to change targets, and gaining for 1 round a +1 bonus to damage, THAC0, Saving Throws, and critical hit rolls, as well as a +2 bonus to Armor Class, and Speed Factor. This ability may be used once per five rounds.
 
 – At level 3, <PRO_HESHE> may cast Shadow Call once per day.
 
-SHADOW CALL: This skill allows the shadowdancer to draw energy from the Demiplane of Shadow to create semi-real versions of various spells. At level 3, <PRO_HESHE> gets access to Shadow Illusion and Sleep. At level 6, <PRO_HESHE> gains access to Invisibility, Magic Missile, and Blindness. At level 12, <PRO_HESHE> gains access to Darkness 15' Radius, Melf's Acid Arrow, and Minor Globe of Invulnerability. Finally, at level 18, <PRO_HESHE> gains access to Ebonflame and Shadow Door. Where applicable, these spells are cast at half <PRO_HISHER> current level.
+SHADOW CALL: This skill allows the shadowdancer to draw energy from the Demiplane of Shadow to create semi-real versions of various arcane spells, immediately gaining access to Shadow Daze, Sleep, and Shadowstep. At level 6, <PRO_HESHE> gains access to Shadow Bolt, Shadow Evade, and Silent Image. At level 12, <PRO_HESHE> gains access to Darkness 15' Radius, Melf's Acid Arrow, and Minor Globe of Invulnerability. Finally, at level 18, <PRO_HESHE> gains access to Ebonflame and Shadow Door. Where applicable, these spells are cast at half <PRO_HISHER> current level. Further uses are gained at levels 6, 12, and 18.
 
 – At level 4, <PRO_HISHER> may cast Summon Shadow once per day.
 
-SUMMON SHADOW: Bring forth an undead shadow from the Demiplane of Shadow for 8 hours. It is loyal to the caster, resistant to damage, and immune to turning and effects that banish summoned creatures. Its touch can temporarily drain Strength from its victims, and as the shadowdancer gains experience, the shadow grows as well, becoming more capable and eventually evolving into more powerful shadows.
+SUMMON SHADOW: Bring forth an undead shadow from the Demiplane of Shadow for 8 hours. It is loyal to the caster, resistant to damage, and immune to turning and effects that banish summoned creatures. It can backstab when invisible for double damage, and its touch can temporarily blind and drain Strength from its victims, and as the shadowdancer gains experience, the shadow grows as well, becoming more capable and eventually evolving into more powerful shadows.
 
-– At level 5, the shadowdancer may cast Shadow Evade once day.
+– At level 5, the shadowdancer may cast Shadow Evade once day. Further uses are gained at level 9 and 13.
 
-SHADOW EVADE: The shadowdancer cloaks <PRO_HIMHER>self in shadow for 5 rounds, becoming harder to hit. It grants a +2 bonus to Armor Class and +15% universal damage resistance. During this time, <PRO_HESHE> is also under the effects of Improved Invisibility (with only a +2 bonus to Saving Throws).
+SHADOW EVADE: The shadowdancer cloaks <PRO_HIMHER>self in shadow for 1 turn, becoming harder to hit. It grants a +2 bonus to Armor Class vs. every damage type, and +13% universal damage resistance (16% at level 9, and 20% at level 13). During this time, <PRO_HESHE> is also under the effects of Improved Invisibility.
 
-– At level 6, gains a second use of Shadow Call.
-– At level 9, gains a second use of Shadow Evade and damage resistance increases to 20%.
+– At level 7, gains the passive benefit Slippery Mind.
+
+SLIPPERY MIND: The shadowdancer's mind becomes very difficult to pin down, gaining a +1 bonus to Saving Throws vs. spells of the school of Enchantment and Illusion. Additionally, every round, <PRO_HESHE> has a 50% chance to be freed of negative mind-influencing effects if <PRO_HESHE> succeeds at a Save vs. Breath at -4. The chances to make an attempt increase at level 12 by 10%, and then again every seventh level, until level 40.
+
 – At level 10, gains the passive benefit Shadow Haven.
 
-SHADOW HAVEN: The shadowdancer becomes impossible to detect magically while under the effects of Shadow Evade or Hide in Plain Sight. Other sources of invisibility can only be dispelled by True Sight. Additionally, <PRO_HIMHER> and regenerates 1 Hit Point per round while invisible. In addition, the shadowdancer's deeper understanding of the Shadow Plane allows <PRO_HIMHER> to fight spectral creatures more effectively, gaining +2 to Armor Class, THAC0, Damage, and Saving Throws against them.
-
-– At level 12, gains a third use of Shadow Call.
-– At level 13, gains a third use of Shadow Evade and damage resistance increases to 25%.
-– At level 18, gains a fourth use of Shadow Call.
+SHADOW HAVEN: The shadowdancer becomes impossible to detect magically while under the effects of Shadow Evade or Hide in Plain Sight. Other sources of invisibility can only be dispelled by True Sight. Additionally, <PRO_HIMHER> and regenerates 1 Hit Point per round while invisible.
 
 Disadvantages:
 – Alignment restricted to any non-lawful
-– Backstab multiplier does not progress after 4x
+– Backstab multiplier does not progress beyond 4x
+– Requires a minimum of 12 Charisma
+– May not cast Find Familiar by any means
+– High-Level Ability selection only includes Use Any Item from the base Thief class
 – May only distribute 15 skill points per level among thieving skills
-– May not spend skill points on the Set Traps ability
-– May not select any Thief High-Level Abilities other than Assassination and Use Any Item
+– May not Set Snares or spend skill points on the Set Traps ability
 – May not dual-class~
 
 @1 = ~Inspired by your foster father's colorful tales of rogues and scoundrels, you spent your childhood yearning for a life cloaked in shadow and secrecy. While other children played at knights and dragons, you slipped unseen through Candlekeep's quiet halls, imagining yourself a phantom among the unwary. The ambling, distracted monks became secret lords and unsuspecting marks in your mind, their purses and possessions tempting small tests of your growing skill. Gorion, ever perceptive, has more than once asked you to discreetly return an inkwell or scroll to its rightful place, usually with little more than a knowing glance. Though the deeper vaults of the keep remain beyond your reach, you have found little satisfaction in pilfering from your caretakers. Your heart yearns for a larger stage, one where silence, subtlety, and a gift for moving unseen may at last find their proper use.~
 
-@2 = ~“Where there is much light, the shadow is deep.” You never took that for wisdom, only for useful fact. Under cover of night, bright streets create blind spots, and those who watch the light seldom notice what moves between it. You learned how to cross open ground by choosing the right moment, how to vanish without a trace, and how to step from one pool of darkness into another so swiftly that witnesses swear you were never in between. That talent drew the wrong sort of attention the night a job ended with too many unanswered questions and no explanation anyone found comforting.
+@2 = ~"Where there is much light, the shadow is deep." You never took that for wisdom, only for useful fact. Under cover of night, bright streets create blind spots, and those who watch the light seldom notice what moves between it. You learned how to cross open ground by choosing the right moment, how to vanish without a trace, and how to step from one pool of darkness into another so swiftly that witnesses swear you were never in between. That talent drew the wrong sort of attention the night a job ended with too many unanswered questions and no explanation anyone found comforting.
 
 The city watch has little patience for mysteries, and the pious are quick to condemn anything that smacks of blasphemy or dark arts. Guild leaders, for their part, do not look kindly upon methods they cannot understand. None can prove what you have done, yet rumor and superstition have gathered thick enough around your name that it has become uncomfortable to speak aloud. In your trade, being hard to catch is useful. Being conspicuous is not.
 
@@ -64,20 +64,20 @@ So, with a heavy heart, you left the familiar rooftops and lamplit streets of ho
 @4 = ~Shadowstep
 This ability may be cast in one of two forms: Planeshift or Blink. The shadowdancer chooses the version at the moment of casting; if no choice is made, the spell is lost.
 
-Planeshift: Instantly step into the Shadow Plane for about 7 seconds, increasing movement speed by a factor of 2 (+1 every 3 levels). While in the Shadow Plane, the shadowdancer is completely undetectable, immune to all effects that allow a Saving Throw, and time stands still for others. During this period, <PRO_HESHE> cannot attack, be attacked, or cast spells, but may move freely for tactical positioning.
+PLANESHIFT: Instantly step into the Shadow Plane for about 7 seconds, increasing movement speed by 50%. While in the Shadow Plane, the shadowdancer is invisible, completely undetectable, immune to all effects that allow a Saving Throw, and time stands still for others. During this period, <PRO_HESHE> cannot attack, be attacked, or cast spells, but may move freely for tactical positioning. Upon returning to the Prime Material Plane, the shadowdancer gains the following combat benefits for about half a round or until a single attack that is not blocked by weapon immunities succeeds:
 
-Upon returning to the Prime Material Plane, the shadowdancer gains the following benefits for about half a round:
+– THAC0: +2 (not counting invisibility bonus)
+– Damage: +2
+– Minimum Attack Damage: +1
+– Speed Factor: +5
+– Critical Hit Chance: +10%
+– Cannot critically miss
+– Backstab is guaranteed
+– Cannot die by direct damage for the duration and up to 1 second after
 
-– May backstab once from any direction
-– Attacks cannot critically miss and ignore weapon speed factor
-– Luck: +1
-– THAC0: +1, with an additional +1 every 3 levels (up to +6)
-– Damage: +1, with an additional +1 every 6 levels (up to +3)
-– Critical Hit Chance: +5%, improving to +10% at level 13 and +15% at level 25
+For about 4 seconds after the Shadowstep, they retain a +3 Armor Class bonus and a +1 bonus to saving throws.
 
-The offensive benefits are consumed after the first successful attack that is not blocked by weapon immunities. Additionally, for one round, the shadowdancer will also remain invisible and under the effects of Blur (+3 Armor Class, +1 to Saving Throws).
-
-Blink: Alternatively, the shadowdancer may instantly teleport to any visible location. This version grants all the same benefits as Planeshift, which apply immediately after teleporting.
+BLINK: Alternatively, the shadowdancer may instantly teleport to any visible location. This version grants all the same benefits as Planeshift, which apply immediately after teleporting, without movement speed changes, and providing immunity to death by direct damage very briefly.
 
 This spell does not break invisibility.~
 
@@ -89,16 +89,30 @@ For the next 4 rounds, it is allowed to make another Save vs. Spell each round t
 
 The spell improves in the following manner:
 
-– The save penalty improves by 1 at level 8 and every 6 levels thereafter, to a maximum of -4. 
+– The save penalty improves by 1 at level 8 and every 6 levels thereafter, to a maximum of -4.
 – At level 12, the effect spreads to nearby enemies after the initial hit.
 – At level 14, it also causes 10% physical damage vulnerability and a -4 Armor Class penalty.
 – At level 17, blindness always applies independently of the other possible effects if the Save is failed.
 
 This spell has no effect on creatures with Intelligence 18 or higher, or on those able to see through illusions. It ignores Magic Resistance and dispelling effects, though True Sight prevents and counters its effects.~
 
+@5000 = ~Phantasmal Daze~
+@5001 = ~Phantasmal Daze
+Once per day, the shadowdancer may cloud a creature's mind with illusory shadows. The target must Save vs. Spell or become dazed for 5 rounds. While dazed, the victim is blinded and unable to fight back. Its Dexterity is reduced to 6 unless already lower, and it takes 10% additional damage from all sources to which it is not immune. Any immunity to backstabs and sneak attacks is also suppressed.
+
+Each time the victim is struck, it may Save vs. Spell at a -2 penalty to break free of the daze. The victim remains blinded for 1 round after the daze ends.
+
+For every 10 levels of the Shadowdancer, there is a cumulative 15% chance that the victim receives no saving throw when struck, to a maximum of 60% at level 40. Both saving throws suffer an additional -1 penalty for every 10 levels, reaching -4 against the initial effect and -6 to break free at level 40.~
+
+@5010 = ~Silent Image~
+@5011 = ~Silent Image
+The shadowdancer learns to create visual illusions. In practice, this allows <PRO_HISHER> can create one illusory duplicate of <PRO_HISHER>self, which mimics <PRO_HISHER> every movement, like the arcane spell Mirror Image. This confuses the enemies, giving their hits a 50% chance of missing the shadowdancer. Every 8 levels of the shadowdancer, <PRO_HESHE> can create one additional image which further increases the chances the enemy hits an illusion instead of the shadowdancer.
+
+This is considered an illusion effect and may be dispelled by True Sight.~
+
 @7 = ~Summon Shadow~
 @8 = ~Summon Shadow
-Call forth an invisible undead shadow from the Demiplane of Shadow for 8 hours, or until it is slain. The creature cannot be blinded and possesses the usual immunities of a spectral undead being, but cannot be turned or destroyed by banishment effects. It is resistant to damage, regenerates slowly—especially while invisible—and can temporarily drain Strength from its victims with a touch if they fail a Save vs. Death.
+Call forth an invisible undead shadow from the Demiplane of Shadow for 8 hours, or until it is slain. The creature cannot be blinded and possesses the usual immunities of a spectral undead being, but cannot be turned or destroyed by banishment effects. It is resistant to damage, can backstab from any angle for 2x damage, regenerates slowly—especially while invisible—and can temporarily drain Strength from its victims with a touch if they fail a Save vs. Death.
 
 This loyal undead companion is weaker than its natural counterparts, but grows stronger as the shadowdancer gains experience. It evolves into more powerful and resilient forms, gains innate abilities, and ultimately becomes a greater kind of shadow:
 
@@ -109,16 +123,16 @@ This loyal undead companion is weaker than its natural counterparts, but grows s
 
 The creature's Hit Dice are always 1 lower than the shadowdancer's, up to a maximum of 27 HD. Note that no more than one of these creatures may be active at a time.~
 
-@700000 = ~Summon Nighthaunt~
-@700001 = ~Summon Nighthaunt
-Permanently upgrade your shadow summon, gaining the ability to call forth a nighthaunt from the Demiplane of Shadow instead. This powerful nightshade is tougher and far deadlier. The nighthaunt's abilities and statistics improve slightly at shadowdancer levels 35 and 40.
+@700000 = ~Summon Shadowlord~
+@700001 = ~Summon Shadowlord
+The shadowdancer's Summon Shadow ability is permanently upgraded, which allows <PRO_HISHER> to call forth a Shadowlord instead. This powerful shade is deadlier, can attack more often, and continues to grow in power along with the shadowdancer.
 
-Requirements: Level 30 or higher, Shadowdancer only~
+Requirements: Level 28 or higher, Shadowdancer only~
 
-@700002 = ~Summon Nighthaunt
-Call forth an invisible nighthaunt from the Demiplane of Shadow for 8 hours, or until it is slain. This powerful nigthshade possesses all the immunities of lesser shadows, but is stronger, more resistant to damage, and can occasionally drain one or two levels with its attacks. It becomes slightly more powerful at shadowdancer levels 35 and 40.~
+@700002 = ~Summon Shadowlord
+Call forth an invisible Shadowlord from the Demiplane of Shadow for 8 hours, or until it is slain. This powerful shade possesses all the immunities of lesser shadow, can attack one more time per round, and has a slight chance to drain 1 level on contact.~
 
-@700010 = ~You may not summon more than one shadowdancer shade.~
+@700010 = ~You may not summon more than one shadow.~
 
 @9 = ~Hide in Plain Sight~
 @10 = ~Hide in Plain Sight
@@ -140,15 +154,15 @@ However, if the shadowdancer takes damage, they may not Hide in Plain Sight for 
 @10010 = ~Hide in Plain Sight is available for use.~
 
 @11 = ~Shadow Form
-Duration: 5 rounds plus 1 round at levels 30 and 40
+Duration: 1 turn plus 1 round per 4 levels from level 20
 Casting Time: Instant
 Area of Effect: The caster
 
-This ability is an enhanced form of Shadow Evade that temporarily replaces part of the shadowdancer's flesh with shadowstuff, rendering <PRO_HIMHER> partially incorporeal. For its duration, the shadowdancer regenerates 1 Hit Point per second, gains immunity to backstabs, +4 Armor Class, Improved Invisibility, and 40% damage resistance.
+This ability is a more powerful version of Shadow Evade that temporarily replaces part of the shadowdancer's flesh with shadowstuff, rendering <PRO_HIMHER> partially incorporeal. For its duration, the shadowdancer regenerates 1 Hit Point per second, gains immunity to backstabs, +4 Armor Class vs. all damage types, Improved Invisibility, and 40% damage resistance.
 
 The shadowdancer's invisibility cannot be broken by divination attacks, and may only be visible when <PRO_HESHE> partially reveals <PRO_HIMHER>self by taking offensive actions. This does not prevent creatures that naturally see through invisibility from detecting the shadowdancer, although the shadowdancer will still absorb 40% of the damage inflicted by them.
 
-Requirements: Improved Shadow Evade~
+This ability cannot be dispelled with Dispel Magic or effects that destroy illusions. Additionally, it does not stack with Shadow Evade and other similar abilities such as Hardiness, Defensive Stance, and Spirit Form.~
 
 @12 = ~Shadow Maze
 This ability opens a temporary gateway to a small pocket of the Plane of Shadow. All enemies within 7 feet of the shadowdancer must make a Save vs. Spell at a -4 penalty or become trapped inside that space for 5 to 14 rounds. This spell becomes harder to resist as the shadowdancer grows more experienced: the penalty becomes -5 at level 28 and -6 at level 36.~
@@ -166,15 +180,17 @@ Requirements: Shadowdancer only~
 
 @130 = ~Fell Strike~
 @131 = ~Fell Strike
-The shadowdancer may infuse <PRO_HISHER> attacks with energy from the Shadow Deep. For 1 round after activation, <PRO_HISHER> attacks deal maximum damage. For 1 turn, <PRO_HISHER> backstabs also gain one of the following effects, chosen when this ability is activated:
+The shadowdancer may infuse <PRO_HISHER> attacks with energy from the shadow. For 10 seconds after activation, <PRO_HISHER> attacks are considered backstabs automatically. For 1 turn, <PRO_HISHER> backstabs also gain one of the following effects, chosen when this ability is activated:
 
 – Veiled Strike: Each backstab has a 30% chance to render the shadowdancer immediately invisible for 2 rounds. Additionally, it blinds the target for 4 rounds unless a Save vs. Spell at -4 succeeds. If the target is blinded already, the chances for the shadowdancer to become invisible on backstab are 60% instead.
 
-– Chilling Strike: Each backstab deals an extra 1d6+1 cold damage and 1d6+1 magic damage. This bonus damage is doubled against blinded targets. In addition, each backstab has a 20% chance to force the target to make a Save vs. Death (at -2 if blinded). On a failed save, the target is stunned for 1 round 20% of the time; otherwise, the target is slowed for 2 rounds.
+– Chilling Strike: Each backstab deals an extra 1d6+1 cold damage and 1d6+1 magic damage. This bonus damage is doubled against blinded targets. In addition, each backstab has a 20% chance to force the target to make a Save vs. Death (at -2 if blinded). On a failed save, the target is stunned for 1 round or slowed for 2 rounds.
 
 – Enervating Strike: Each backstab forces the target to make a Save vs. Death at -2 or have <PRO_HISHER> Strength and movement rate halved for 8 rounds. If the target is already enervated, the backstab instead imposes a -5 penalty to THAC0, a -2 penalty to Armor Class, a -1 penalty to Saving Throws, and causes the target to deal minimum damage with physical attacks. These secondary effects end when the enervation expires.
 
-During this time, the shadowdancer's critical hit chance is increased by 5%. In addition, if the target is immune to backstabs, each successful hit (backstab or not) has a 10% chance to remove that immunity for 10 seconds. This can occur only once every 5 rounds per target. These effects ignore Magic Resistance. Fell Strike's variations do not stack; each new application replaces the previous one.
+During this time, the shadowdancer's THAC0 and Damage are increased by +2, and critical hit chance is increased by 5%. In addition, if the target is immune to backstabs, each successful hit (backstab or not) has a 10% chance to remove that immunity for 10 seconds. This can occur only once every 5 rounds per target. These effects ignore Magic Resistance. Fell Strike's variations do not stack; each new application replaces the previous one
+
+Failing to pick one variant of the spell will consume the ability and do nothing.
 
 Requirements: Shadebound~
 
@@ -202,8 +218,7 @@ SLEEP: Lull all creatures in a 15-ft. area of effect around the point of impact 
 From level 6, the following spells are available:
 
 BLINDNESS: Temporarily blinds the target for 2 hours if a Saving Throw is failed, and imposes a -4 penalty to attack rolls and Armor Class.
-INVISIBILITY: Become completely invisible for 24 hours, as per the arcane spell of the same name.
-MAGIC MISSILE: Conjure illusory magic missiles that unerringly strike the target, dealing 1d4+1 magic damage each. Every four levels, the shadowdancer adds one extra missile to the spell, up to 5 missiles.
+SHADOW BOLT: Conjure illusory magic missiles that unerringly strike the target, dealing 1d4+1 magic damage each. Every four levels, the shadowdancer adds one extra missile to the spell, up to 5 missiles.
 
 At level 12, the following spells become available:
 
@@ -213,8 +228,7 @@ DARKNESS 15' FEET: Pull a mass of magical darkness over a 15-ft. area, blinding 
 
 Finally, at level 18, the following spells are gained:
 
-EBONFLAME: An illusory version of Fireball that deals a mix of fire, cold, and magic damage in a purple blast. It otherwise functions identically. The shadowdancer and <PRO_HISHER> summoned shade are immune to <PRO_HISHER> own Ebonflame.
-SHADOW DOOR: By means of this spell, the shadowdancer creates the illusion of a door and appears to step through it and disappear. In reality, <PRO_HESHE> darts aside and can flee, totally invisible (as per the Improved Invisibility spell), for 9 rounds plus 1 round every 2 levels of the shadowdancer.~
+EBONFLAME: An illusory version of Fireball that deals a mix of fire, cold, and magic damage in a purple blast. It otherwise functions identically. The shadowdancer and <PRO_HISHER> summoned shade are immune to <PRO_HISHER> own Ebonflame.~
 
 @21050 = ~Ebonflame~
 
@@ -226,7 +240,7 @@ DELAYED EBONFLAME: An illusory version of Delayed Blast Fireball that deals a co
 
 SHADOW SHIELD: For 2 turns, the shadowdancer is cloaked in a mantle of shifting shadows that blocks the first 3 physical attacks, grants Blur, and creates 8 shadowy mirror images. It also grants immunity to necromancy, level drain, and instant-death effects, as well as a +20 bonus to Hide in Shadows and Move Silently. This spell can be dispelled by Dispel Magic, but not by True Sight.
 
-MASS INVISIBILITY: Upon casting this spell, the shadowdancer causes all friendly creatures within the area of effect to be affected by the spell Improved Invisibility. This replaces the Shadow Door ability and is cast with a casting speed of 1.
+MASS INVISIBILITY: Upon casting this spell, the shadowdancer causes all friendly creatures within the area of effect to be affected by the spell Improved Invisibility.
 
 Requirements: Shadowdancer only~
 
@@ -241,9 +255,7 @@ SLEEP: Lull all creatures in a 15-ft. area of effect around the point of impact 
 
 BLINDNESS: Temporarily blinds the target for 2 hours if a Saving Throw is failed, and imposes a -4 penalty to attack rolls and Armor Class.
 
-INVISIBILITY: Become completely invisible for 24 hours, as per the arcane spell of the same name.
-
-MAGIC MISSILE: Conjure illusory magic missiles that unerringly strike the target, dealing 1d4+1 magic damage each. Every four levels, the shadowdancer adds one extra missile to the spell, up to 5 missiles.
+SHADOW BOLT: Conjure illusory magic missiles that unerringly strike the target, dealing 1d4+1 magic damage each. Every four levels, the shadowdancer adds one extra missile to the spell, up to 5 missiles.
 
 MELF'S ACID ARROW: Conjure a magical arrow that speeds unerringly to its target. The arrow inflicts 2d4 points of acid damage, and for every 6 levels of the shadowdancer, the acid lasts for another round, unless somehow dispelled, inflicting another 2d4 points of damage each round.
 
@@ -263,9 +275,9 @@ MASS INVISIBILITY: Upon casting this spell, the shadowdancer instantly causes al
 @2121 = ~Shadow Dance
 For 5 rounds, the shadowdancer performs an agile and disorienting dance that allows <PRO_HIMHER> to automatically evade spells and special attacks that can normally be dodged, such as dragon breath, fireballs, lightning bolts, skull traps, explosives, and similar effects.
 
-During this time, the shadowdancer becomes invisible for 3 seconds once each round, disrupting enemy targeting unless they can see through invisibility. Armor Class is improved by 6, Saving Throws by 3, and Movement Rate by 4 (base 9). In addition, the shadowdancer moves so swiftly that missile attacks cannot hit <PRO_HIMHER>.
+During this time, the shadowdancer becomes invisible for 3 seconds once each round, disrupting enemy targeting unless they can see through invisibility. Armor Class improves by 6, Saving Throws by 3, and movement rate by 4 (base 9). In addition, the shadowdancer moves so swiftly that missile attacks cannot hit <PRO_HIMHER>.
 
-This ability cannot be dispelled or removed by Breach, although the invisibility effect itself can still be removed by True Sight and other effects that dispel invisibility.~
+This ability cannot be dispelled or removed by Breach.~
 
 @2122 = ~Shadow Dance: Evaded effect~
 
@@ -274,33 +286,32 @@ This ability cannot be dispelled or removed by Breach, although the invisibility
 
 @25 = ~Shadow Evade~
 @26 = ~Shadow Evade
-Duration: 5 rounds plus 1 round at levels 30 and 40
+Duration: 1 turn
 Casting Time: Instant
 Area of Effect: The caster
 
-The shadowdancer cloaks <PRO_HIMHER>self in shadow, becoming harder to hit. While this effect lasts, <PRO_HESHE> gains immunity to backstabs, +2 Armor Class, Improved Invisibility (with only a +2 bonus to Saving Throws), and 15% damage resistance. Damage resistance increases by 5% at levels 9 and 13. It also grants immunity to Ebonflame and Delayed Ebonflame. If the invisibility is dispelled, all the benefits associated with the ability also disappear.
+The shadowdancer cloaks <PRO_HIMHER>self in shadow, becoming harder to hit. While this effect lasts, <PRO_HESHE> gains immunity to backstabs, +2 Armor Class vs. every damage type, Improved Invisibility, and 13% damage resistance. At levels 9 and 13, Armor Class bonus improves by +1 and damage resistance increases by 3% and 4%, respectively. It also grants immunity to Ebonflame. If the invisibility is dispelled, all the benefits associated with the ability also disappear. This ability cannot be dispelled with Dispel Magic or effects that destroy illusions.
 
-After level 10, the invisibility granted by this ability cannot be broken by any divination attacks, including True Sight.~
-
-@27 = ~Improved Shadow Evade~
-@28 = ~Improved Shadow Evade
-The shadowdancer's Shadow Evade ability is permanently upgraded to Shadow Form. In this enhanced form, damage resistance jumps to 40% and the shadowdancer regenerates 1 Hit Point per second.
-
-Requirements: Shadowdancer only~
+This ability does not stack with similar abilities such as Hardiness, Defensive Stance, Spirit Form, and Shadow Form.~
 
 @60 = ~Shadow Twin
-Once per day, the shadowdancer may create an almost exact duplicate of themselves for 2 turns. The duplicate is created at 60% of the their current level and has all the abilities they would have at that level. It also has 60% of their Hit Points. The duplicate is fully under the shadowdancer's control. The Shadow Twin cannot create a Shadow Twin themselves, or use the Summon Shadow or Summon Nighthaunt abilities.
+Once per day, the shadowdancer may create an almost exact duplicate of themselves for 2 turns. The duplicate is created at 60% of the their current level and has all the abilities they would have at that level. It also has 60% of their Hit Points. The duplicate is fully under the shadowdancer's control. The Shadow Twin cannot create a Shadow Twin themselves, or use the Summon Shadow and Summon Nighthaunt abilities.
 
 Requirements: Shadowdancer only~
 
 @70 = ~Shadow Leap~
 @71 = ~Shadow Leap
-Step through the shadows, teleporting a short distance. Unlike Shadowstep, this ability does not grant invisibility and requires concentration, but may be used at will once per turn and does not break pre-existing invisibility. The following benefits apply for 1 round:
+Step through the shadows, teleporting a short distance. Unlike Shadowstep, this ability does not grant invisibility and requires concentration, but may be used at will once per 5 rounds and does not break pre-existing invisibility. The following benefits apply for 1 round:
 
+– Damage: +1
 – THAC0: +1
-– Armor Class: +1
+– Armor Class: +2
 – Saving Throws: +1
-– Weapon Speed Factor: -3
+– Weapon Speed Factor: -2
+– Critical Hit Chance: +5%
+– Cannot critically miss
+– Next backstab can be done from any angle, but still require invisibility
+– Immunity to death by direct damage for a split second
 
 These bonuses do not stack with themselves or with those granted by Shadowstep. The entire effect is consumed on the first successful attack made against an enemy, if such an attack is made before the round ends.~
 
@@ -321,67 +332,50 @@ These bonuses do not stack with themselves or with those granted by Shadowstep. 
 // END SUMMON SHADOW DIALOG
 
 // SUMMONED SHADOW STR
-@198 = ~Shadow Fade~
-@199 = ~Shadow Fade
-This ability allows the shade to vanish from sight. The shade can instantly become invisible for 24 hours, and the effect cannot be interrupted. Upon reaching level 16, the shade also gains the option to use Improved Invisibility instead, which lasts for 2 turns.~
+@200 = ~Invisibility~
+@201 = ~Invisibility
 
-@200 = ~Fade~
-@201 = ~Fade
 The shade instantly becomes invisible for 24 hours. This effect cannot be interrupted.~
 
 @202 = ~Drain Life~
 @203 = ~Drain Life
-The shade drains the life of the victim, causing 1d4+4 magic damage, which is transferred to the shade for 1 turn as healing or extra health.~
 
-@204 = ~Vampiric Touch~
-@205 = ~Vampiric Touch
-The shade drains health from the victim as per the Vampiric Touch spell.~
+The shade drains the life of the victim, causing 1d4+4 magic damage, which is transferred to the shade for 1 turn as healing or extra hit points. This spell does not break invisibility until it hits the target, and if cast that way, the damage becomes instead 2d4+4.~
 
-@206 = ~Teleport Without Error~
-@207 = ~Teleport Without Error
-The shade teleports to any point within its field of vision instantly and becomes invisible for 1 round.~
+@204 = ~Shadow Touch~
+@205 = ~Shadow Touch
 
-@208 = ~Beshadowed Form~
-@209 = ~Beshadowed Form
-The shade envelops itself in more shadowstuff, greatly increasing its defenses for 2 rounds. While this effect is active, it gains +4 Armor Class, +50% Fire Resistance, and +50% Magic Damage Resistance. In addition, all of its other pre-existing resistances are increased by 50% of their current value. The shade also becomes invisible as per Improved Invisibility and regenerates 1 Hit Point per second.
+The shade deals 2d6 magic damage to the victim, absorbing the same amount as health or extra hit points, which increases to 4d6 and 6d6 at levels 10 and 12 respectively. This spell does not break invisibility until it hits the target, and if cast that way, the spell bypasses magic resistance, and has a 5% chance of hitting the target critically, adding extra 2d6 magic damage.~
 
-From level 16 onward, this ability also blocks the first successful melee or ranged attack that would inflict physical damage, so long as it occurs within 4 rounds of activation.
+@206 = ~Shadowstep~
+@207 = ~Shadowstep
+
+Once per 5 rounds, the shadow can teleport through a Shadowstep, with the exact same effects as the shadowdancer's Blink ability. Additionally, it increases the backstab multiplier of the shadow by 1 for the next 2 rounds.~
+
+@208 = ~Shadow Evade~
+@209 = ~Shadow Evade
+
+The shade envelops itself in shadowstuff, blocking the first three successful melee or ranged attacks that would inflict physical damage, and gaining +4 base Armor Class and +10% universal damage resistance. The shade also becomes invisible as per Improved Invisibility and regenerates 1 Hit Point per second. All these effects last for 2 rounds.
 
 This ability may be used once every 2 turns. The cooldown is reduced to 15 rounds at level 15, 13 rounds at level 19, and 10 rounds at level 24.~
 
-@20209 = ~Beshadowed Form is available for use.~
+@20209 = ~Shadow Evade is available for use.~
 
 @210 = ~Darkness, 15' radius~
 @211 = ~Darkness, 15' radius
-The shade causes total, impenetrable darkness. Neither normal nor magical light works in the area of effect. All vision (including infravision) is severely limited; any hostile creature caught in the area is, for all practical purposes, blinded as per the 1st-level wizard spell. Creatures that leave the area regain normal vision after 1 round.~
 
-@212 = ~Deep Fade~
-@213 = ~Deep Fade
-The shade becomes invisible as per the Improved Invisibility spell for 2 turns.~
-
-@214 = ~Dispel Magic~
-@215 = ~Dispel Magic
-The shade attempts to dispel all magic as per the Dispel Magic spell.~
-
-@216 = ~Doom the Living~
-@217 = ~Doom the Living
-The nighthaunt points at a living target and releases a ray of dark energy. The target must make a Save vs. Death at -2 or be slain instantly. If the save succeeds, the target still takes 1d10+4 magic damage and is afflicted with the effects of the Doom spell for 1 turn. This secondary Doom effect cannot be resisted by saving throws.~
-
-@218 = ~See Invisibility~
-@219 = ~See Invisibility
-The shade briefly gains the ability to see invisible creatures, revealing them unless they are protected from divination. This spell is cast instantly as a free action once every 3 rounds and cannot be interrupted.~
+Create an area of impenetrable darkness. Neither normal nor magical light works in the area of effect. All vision (including infravision) is severely limited; any hostile creature caught in the area is, for all practical purposes, blinded as per the 1st-level wizard spell Blindness. Creatures that leave the area regain normal vision after 1 round. Shadowdancers, fiends, celestials, dragons, and the undead are unaffected by this effect.~
 
 @220 = ~Umbral Swap~
 @221 = ~Umbral Swap
-The shade instantly swaps places with an allied creature through a two-way shadowstep. The ally becomes invisible for 2 rounds and immediately stops attacking. The shade appears at the ally's former location, ready to fight,gaining the following benefits for 2 rounds:
 
-– Armor Class: +2
-– Saving Throws: +2
+The shade instantly swaps places with an allied creature through a two-way shadowstep. The ally becomes invisible for 2 rounds and immediately stops attacking, forcing enemies to stop targeting that ally for a moment. The shade appears at the ally's former location, ready to fight, gaining the following benefits for 2 rounds:
+
+– Armor Class vs. all damage types: +4
 – THAC0: +2
-– Damage: +2
-– Damage Resistance: +5%
-– Critical Hit Chance: +5%
 – Attacks per Round: +1/2
+
+For the first round, damage resistances also increase by 7%.
 
 This ability may be used once every 2 turns and has no effect if used on a non-ally or on the shade itself. Its cooldown is reduced each time the shade evolves into a stronger form, to a minimum of 5 rounds if it eventually becomes a Nighthaunt.~
 
@@ -389,31 +383,20 @@ This ability may be used once every 2 turns and has no effect if used on a non-a
 
 @22500 = ~Shadebound~
 @22501 = ~Shadebound
-The shadowdancer's command over the energies from the Plane of Shadow strengthens <PRO_HIMHER> in battle while under the effects of <PRO_HISHER> shadow arts.
 
-While under the effects of Shadow Evade or Shadow Form:
+The shadowdancer's command over the energies from the Plane of Shadow strengthens <PRO_HIMHER> in battle while under the effects of <PRO_HISHER> Shadow Arts:
 
-– Movement rate: +1
-– Magic Resistance: +10%
-– Damage Resistance: +3% (Shadow Evade), 5% (Shadow Form)
-– Retributive Invisibility: When struck, the shadowdancer has a 5% chance to immediately refresh the duration of Shadow Evade or Shadow Form (this may occur only once every 3 rounds), lashing out at the attacker for 3d6 points of magic damage and stunning them for 1 round. A Saving Throw vs. Spell at -2 halves the damage and negates the stun.
-
-While under the effects of Shadowstep or Shadow Leap:
-
-– Movement rate: +1
-– Damage: +1 (Shadow Leap), +2 (Shadowstep)
-– THAC0: +1 (Shadow Leap), +2 (Shadowstep)
-– Critical Hit Chance: +5%
-– Immediately recover Hit Points: 1d2 (Shadow Leap), 1d4 (Shadowstep)
+– While under the effects of Shadow Evade or Shadow Form, Magic Resistance increases by 10%, damage resistances increase by 5%, and the concealment is now retributive: when struck, the shadowdancer has a 5% chance to immediately refresh the duration of Shadow Evade or Shadow Form (this may occur only once every 3 rounds), which rebukes the attacker, inflicting 3d6 points of magic damage and stunning them for 1 round. A Saving Throw vs. Spell at -2 halves the damage and negates the stun.
+– While under the effects of Shadowstep or Shadow Leap, non-defensive bonuses are doubled
 
 Requirements: Shadowdancer only~
 
 // NAMES OF CRE
-@250 = ~Shadow~
-@251 = ~Greater Shadow~
-@252 = ~Shadowlord~
-@253 = ~Greater Shadowlord~
-@254 = ~Nighthaunt~
+@250 = ~Shadow Wisp~
+@251 = ~Lesser Shadow~
+@252 = ~Shadow~
+@253 = ~Greater Shadow~
+@254 = ~Shadowlord~
 // END OF SUMMON SHADOW SPELLS
 
 @255 = ~Strength Drained~
@@ -425,10 +408,11 @@ Requirements: Shadowdancer only~
 @702 = ~New active ability gained: Summon Shadow~
 @703 = ~New active ability gained: Shadow Evade~
 @704 = ~New active ability gained: Shadow Call~
+@705 = ~New passive ability gained: Slippery Mind~
 
-@707 = ~Shadow improves to Greater Shadow~
-@708 = ~Greater Shadow improves to Shadowlord~
-@709 = ~Shadowlord improves to Greater Shadowlord~
+@706 = ~Shadow Wisp improves to Lesser Shadow~
+@707 = ~Lesser Shadow improves to Shadow~
+@708 = ~Shadow improves to Greater Shadow~
 
 @710 = ~Gained new use of Shadowstep~
 @711 = ~Gained new use of Shadow Evade~
@@ -441,7 +425,6 @@ Requirements: Shadowdancer only~
 @1000 = ~Install the overhauled Shadowdancer kit~
 @1005 = ~Make Spirit Form mirror Shadow Form's benefits~
 @1010 = ~Allow vanilla shadowdancers to use Rogue Rebalancing's HLA overhaul~
-// @1020 = ~Tweak Vienxay's shadowmage kit to adapt to and incorporate elements from this kit~
 // END INSTALLER TEXT
 
 @3000 = ~Shadow Bolt~
@@ -461,7 +444,7 @@ This spell is an illusionary version of the wizard spell Magic Missile that the 
 – Each projectile deals 1d3 magic and cold damage.
 – The shadowdancer can create one extra projectile at level 6 and every four levels thereafter, up to 5 projectiles at level 18.
 
-The Save vs. Spell penalty to disbelieve it improved by 1 each time a new use of Shadow Call is gained. Finally, if the target fails to disbelieve any projectile, they become more susceptible to Illusion and Enchantment spells for 5 rounds, suffering a -1 penalty to their Saving Throw vs. all offensive Illusion and Enchantment effects, such as Blindness, Sleep, Spook, Chaos, and Shadow Illusion.~
+The Save vs. Spell penalty to disbelieve it improved by 1 each time a new use of Shadow Call is gained. Finally, if the target fails to disbelieve any projectile, they become more susceptible to Illusion and Enchantment spells for 5 rounds, suffering a -1 penalty to their Saving Throw vs. all offensive Illusion and Enchantment effects, such as Blindness, Sleep, Spook, Chaos, and Shadow Illusion. Targets under the effects of True Sight or Shield are immune to this spell.~
 
 @3010 = ~Ebonflame~
 @3011 = ~Ebonflame
@@ -478,46 +461,35 @@ The shadowdancer uses energy from the Shadow Plane to evoke an imitation of the 
 
 Finally, if the target fails to disbelieve the blast, they become more susceptible to Illusion and Enchantment spells for 2 turns, suffering a -1 penalty to their Saving Throw vs. all offensive Illusion and Enchantment effects, such as Blindness, Sleep, Spook, Chaos, and Shadow Illusion.~
 
-@3012 = ~Delayed Ebonflame~
-@3013 = ~Delayed Ebonflame
-(Illusion/Phantasm)
-
-Level: 7
-Range: 40 ft.
-Duration: Instant
-Casting Time: 3
-Area of Effect: 15-ft. radius
-Saving Throw: Special
-
-The shadowdancer uses energy from the Shadow Plane to evoke an imitation of the wizard Delayed Blast Fireball spell which damages the victims, if they fail to discern the true lack of reality thereof, which requires a Save vs. Spell at -2 in order to succeed. If the target fails at their Saving Throw, the fireball truly burns them, dealing 7d6 fire damage, and 4d6 cold and magic damage. If a Save vs. Breath succeeds, they take only half of the damage. If they fail at their Saving Throw vs. Breath, they are also blinded for 4 rounds. The shadowdancer and their shadow are immune to this spell, as well as anyone currently under the effects of True Sight.
-
-Finally, if the target fails to disbelieve the blast, they become more susceptible to Illusion and Enchantment spells for 2 turns, suffering a -1 penalty to their Saving Throw vs. all offensive Illusion and Enchantment effects, such as Blindness, Sleep, Spook, Chaos, and Shadow Illusion.~
-
 @3014 = ~Weakness to Illusion and Enchantment~
 
 // ITMS
-@5000 = ~This rod seems to writhe and shift in your hand, yet you feel no movement. Oily shadows constantly crawl across its surface, though their source is a mystery. The rod exudes a dark aura, and when gripped in the proper way, it allows the wielder to seemingly "jump" between locations in battle.
+@5000 = ~This rod seems to writhe and shift in your hand, yet you feel no movement. Oily shadows constantly crawl across its surface, though their source is a mystery. The rod exudes a dark aura, and when gripped in the proper way, it allows the wielder to seemingly "jump" between locations in battle in the blink of an eye, and even disappear and surround themselves in thick shadow.
 
 STATISTICS:
 
 Charge abilities:
-– Shadowstep 3 times/day, cast at character level
+– Shadowstep 3 times per day, cast at character level
   Special: The user steps through the shadows as per the shadowdancer ability of the same name, gaining offensive benefits that allow them to strike harder, and defensive benefits that also allows them to evade any effect that forces a Saving Throw, for a very brief time.
+
+– Shadow Door twice per day, cast at character level
+  Special: Creates the illusion of a door which permits the user to appear to step through this "door" and disappear. In reality, <PRO_HESHE> has darted aside and can flee, totally invisible (as per the Improved Invisibility spell), for the spell's duration.
+
+– Shadow Evade once per day, cast at character level
+  Special: User cloaks themselves in shadow for 1 turn, gaining a +2 bonus to Armor Class vs. every damage type, universal damage resistance, and immunity to backstabs. During this time, <PRO_HESHE> is also under the effects of Improved Invisibility. No effect if the user isn't a thief, a Dark Moon Monk, or a Stalker.
 
 Weight: 2~
 
 // OTHER TWEAKS
 @6000 = ~Spirit Form
-Duration: 5 rounds + 1/10 levels starting at level 30
+Duration: 1 turn plus 1 round per 4 levels from level 20
 Casting Time: Instant
 Area of Effect: The caster
 
-The shaman slips into a space between the spirit world and the material plane, becoming partially incorporeal. For its duration, the shaman regenerates 1 Hit Point per second, gains +4 Armor Class, +4 to all Saving Throws, Improved Invisibility, and 50% Damage Resistance.
+The shaman slips into a space between the spirit world and the material plane, becoming partially incorporeal. For its duration, the shaman regenerates 1 Hit Point per second, gains +4 Armor Class, +4 to all Saving Throws, Improved Invisibility, and 40% damage resistance.
 
 The shaman also cannot be detected by divination spells until <PRO_HESHE> partially reveals <PRO_HIMHER>self by taking offensive actions, or until the effect ends. This does not prevent creatures that naturally see through invisibility from detecting the shaman.~
 
 // COMPONENT RESTRICTIONS
-@10000 = ~This component is only available in BGEE, BG2EE, IWDEE, and EET~
-@10001 = ~This component is only available in BGEE, BG2EE, and EET~
-@10002 = ~Fix is already included in the main component~
+@10000 = ~This component is only available in IWDEE, BGEE, BG2EE, and EET~
 @10003 = ~This component requires the Shadowdancer Overhaul main component~
