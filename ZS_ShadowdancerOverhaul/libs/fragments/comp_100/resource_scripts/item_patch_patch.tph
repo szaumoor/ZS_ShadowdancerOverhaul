@@ -5,7 +5,7 @@ ACTION_IF MOD_IS_INSTALLED ~ZS_ItemPack.tp2~ ~304~ BEGIN
     OUTER_SET zs_shadowdancer = IDS_OF_SYMBOL(kit ZS_SHADOWDANCER)
     COPY_EXISTING ~zsipkre0.itm~ ~override~
                   ~zsipkre2.itm~ ~override~
-        LPF CLONE_EFFECT INT_VAR match_opcode = 177 match_parameter1 = shadowdancer parameter1=zs_shadowdancer END
+        LPF CLONE_EFFECT INT_VAR match_opcode = 177 match_parameter1=shadowdancer parameter1=zs_shadowdancer END
     BUT_ONLY
 
 END

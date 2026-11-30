@@ -1,0 +1,24 @@
+///// _FIX STRING REFERENCES IN IWDEE \\\\\
+ACTION_IF GAME_IS "iwdee" BEGIN // base effects for shadows
+    COPY_EXISTING ~zsshcomm.itm~ ~override~
+        LPF ALTER_EFFECT INT_VAR match_opcode=267 match_parameter1=32089 parameter1=35571 END
+END
+
+///// SHADOW NATURAL WEAPONS \\\\\
+
+ACTION_IF GAME_IS "bgee" BEGIN // string ref updates
+
+    COPY_EXISTING ~zssdsw8b.spl~ ~override~ // Shadow Weapon
+        LPF ALTER_EFFECT INT_VAR match_opcode = 139 parameter1 = 25803 END
+    COPY_EXISTING ~zssdsw8c.spl~ ~override~ // Shadow Weapon
+        LPF ALTER_EFFECT INT_VAR match_opcode = 139 parameter1 = 25802 END
+
+END ELSE ACTION_IF GAME_IS "iwdee" BEGIN
+
+    COPY_EXISTING ~zssdsw8b.spl~ ~override~ // Shadow Weapon
+        LPF ALTER_EFFECT INT_VAR match_opcode = 139 parameter1 = 35497 END
+
+    COPY_EXISTING ~zssdsw8c.spl~ ~override~ // Shadow Weapon
+        LPF ALTER_EFFECT INT_VAR match_opcode = 139 parameter1 = 35498 END
+
+END
