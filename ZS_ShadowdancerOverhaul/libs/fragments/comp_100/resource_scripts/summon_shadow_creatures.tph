@@ -1,156 +1,136 @@
 COMPILE EVALUATE_BUFFER ~%MOD_FOLDER%/shadow_scripts/zs_sdshd.d~
 COMPILE EVALUATE_BUFFER ~%MOD_FOLDER%/shadow_scripts/zs_sdshd.baf~
 
-///// SUMON SHADOW \\\\\
-COPY_EXISTING ~zs#sdl4a.spl~ ~override/zs#sdl4c.spl~
-COPY_EXISTING ~zs#sdl4a.spl~ ~override~ // Summon Shadow
+///// IWD ANIMATION FOR SHADOWS FIX TRANSLUCENCY BUG \\\\\
+COPY_EXISTING ~ea10.ini~ ~override~
+              ~ea20.ini~ ~override~
+    REPLACE_TEXTUALLY ~translucent=1~ ~translucent=0~
+
+///// SUMON SHADOW SPELL \\\\\
+COPY_EXISTING ~zs#sdl4a.spl~ ~override~ // Summon Shadow; generate levels (I refuse to do it manually)
     LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@7) desc=RESOLVE_STR_REF(@8) END
-    LPF ALTER_EFFECT INT_VAR duration=999999999 timing=1 END
-    FOR (i = 4; i <= 28; ++i) BEGIN
-        SPRINT filename_end ~%i%~
-        PATCH_IF i < 10 BEGIN
-            SPRINT filename_end ~0%i%~
+    LPF ~CD_EXTEND-O-MATIC~ INT_VAR step_dur=0 min_lev_alt=3 level_cap=27 END
+
+    FOR ( i=1; i<(SHORT_AT 0x68); ++i ) BEGIN
+
+        SET level = i+3
+        SPRINT filename_end ~%level%~
+        PATCH_IF level < 10 BEGIN
+            SPRINT filename_end ~0%level%~
         END
-        LPF ALTER_EFFECT INT_VAR match_opcode = 177 STR_VAR match_resource=~zs#sds%filename_end%~ resource=~zs#sdv%filename_end%~ END
+        LPF ALTER_EFFECT INT_VAR match_opcode=177 header=i STR_VAR resource=~zs#sds%filename_end%~ END
     END
 
-DEFINE_PATCH_MACRO apply_spl_code BEGIN
-    WRITE_ASCII 0x248 ""
-    WRITE_ASCII 0x250 ""
-    WRITE_ASCII 0x280 "ZS_SHADOW"
-    LPF ALTER_CRE INT_VAR name=shade_name tooltip=shade_name STR_VAR dialog=~zs_sdshd~ END
-    ADD_CRE_ITEM "imoenhp1" #1 #0 #0 ~unstealable&undroppable~ ~belt~
-    LPF ADD_CRE_EFFECT INT_VAR opcode=17 timing=3 parameter1=100 target=1 parameter2=2 END
-    LPF ADD_CRE_EFFECT INT_VAR opcode=112 timing=10 parameter1=3 target=1 duration=20 STR_VAR resource=~imoenhp1~ END
-    LPF ADD_CRE_EFFECT INT_VAR opcode=68 timing=3 parameter1=1 target=1 duration=2399 STR_VAR resource = "bdether" END
-END
+COPY_EXISTING ~zs#sdl6b.spl~ ~override~ // Summon Shadowlord
+    LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@700000) desc=RESOLVE_STR_REF(@700002) END
+    LPF ~CD_EXTEND-O-MATIC~ INT_VAR step_dur=0 min_lev_alt=28 level_cap=50 END
 
-ACTION_IF GAME_IS "iwdee" BEGIN
-    COPY_EXISTING ~zsshcomm.itm~ ~override~
-                  ~zsshcomn.itm~ ~override~
-                  ~zsshcomo.itm~ ~override~
-                  ~zsshcomp.itm~ ~override~
-        LPF ALTER_EFFECT INT_VAR match_opcode=267 match_parameter1=32089 parameter1=35571 END
-    BUT_ONLY
-END
+    FOR ( i=1; i<(SHORT_AT 0x68); ++i ) BEGIN
+        SET level = i+28
+        SPRINT filename_end ~%level%~
+        PATCH_IF level < 10 BEGIN
+            SPRINT filename_end ~0%level%~
+        END
+        LPF ALTER_EFFECT INT_VAR match_opcode = 177 header=i STR_VAR resource=~zs#sds%filename_end%~ END
+    END
 
-OUTER_SET shade_name = RESOLVE_STR_REF(@250)
-COPY_EXISTING ~zs#sds04.cre~ ~override~ // Shadow
-              ~zs#sds05.cre~ ~override~
-              ~zs#sds06.cre~ ~override~
-              ~zs#sds07.cre~ ~override~
-              ~zs#sds08.cre~ ~override~
-              ~zs#sds09.cre~ ~override~
-              ~zs#sds10.cre~ ~override~
-              ~zs#sds11.cre~ ~override~
-    LPM apply_spl_code
-BUT_ONLY
-
-OUTER_SET shade_name = RESOLVE_STR_REF(@251)
-COPY_EXISTING ~zs#sds12.cre~ ~override~ // Greater Shadow
-              ~zs#sds13.cre~ ~override~
-              ~zs#sds14.cre~ ~override~
-              ~zs#sds15.cre~ ~override~
-              ~zs#sds16.cre~ ~override~
-              ~zs#sds17.cre~ ~override~
-              ~zs#sds18.cre~ ~override~
-              ~zs#sds19.cre~ ~override~
-    LPM apply_spl_code
-BUT_ONLY
-
-OUTER_SET shade_name = RESOLVE_STR_REF(@252)
-COPY_EXISTING ~zs#sds20.cre~ ~override~ // Shadowlord
-              ~zs#sds21.cre~ ~override~
-              ~zs#sds22.cre~ ~override~
-              ~zs#sds23.cre~ ~override~
-              ~zs#sds24.cre~ ~override~
-              ~zs#sds25.cre~ ~override~
-              ~zs#sds26.cre~ ~override~
-              ~zs#sds27.cre~ ~override~
-    LPM apply_spl_code
-BUT_ONLY
-
-OUTER_SET shade_name = RESOLVE_STR_REF(@253)
-COPY_EXISTING ~zs#sds28.cre~ ~override~ // Greater shadowlord
-    LPM apply_spl_code
-BUT_ONLY
-
-OUTER_SET shade_name = RESOLVE_STR_REF(@254)
-COPY_EXISTING ~zs#sds36.cre~ ~override~ // Nighthaunt
-              ~zs#sds38.cre~ ~override~
-              ~zs#sds40.cre~ ~override~
-    LPM apply_spl_code
-BUT_ONLY
-
-COPY_EXISTING_REGEXP ~^zs#sds[0-9][0-9]\.eff$~ ~override~
-    WRITE_ASCII 0x70 ~bdether~ #8
-BUT_ONLY
-
-ACTION_IF GAME_IS "bgee" BEGIN
-
-    COPY_EXISTING ~zssdsw8b.spl~ ~override~ // Shadow Weapon
-        LPF ALTER_EFFECT INT_VAR match_opcode = 139 parameter1 = 25803 END
-    COPY_EXISTING ~zssdsw8c.spl~ ~override~ // Shadow Weapon
-        LPF ALTER_EFFECT INT_VAR match_opcode = 139 parameter1 = 25802 END
-
-END ELSE ACTION_IF GAME_IS "iwdee" BEGIN
-
-    COPY_EXISTING ~zssdsw8b.spl~ ~override~ // Shadow Weapon
-        LPF ALTER_EFFECT INT_VAR match_opcode = 139 parameter1 = 35497 END
-
-    COPY_EXISTING ~zssdsw8c.spl~ ~override~ // Shadow Weapon
-        LPF ALTER_EFFECT INT_VAR match_opcode = 139 parameter1 = 35498 END
-
-END
-
-DEFINE_ACTION_MACRO create_helper_cre BEGIN
-    // create a new helper creature per shadow tier
-    COPY_EXISTING ~cutspy.cre~ ~override/zssinv%filename_end%.cre~
-        WRITE_BYTE 0x234 i
-        WRITE_ASCII 0x260 ~zssdps%filename_end%~ #8
-        LPF DELETE_EFFECT INT_VAR match_opcode = 268 END
-        LPF ALTER_EFFECT INT_VAR duration=1 timing=0 END
-
-    // create a new eff summoning to the helper creature based on shadow summoning
-    COPY_EXISTING ~zs#sds%filename_end%.eff~ ~override/zs#sdv%filename_end%.eff~
-        WRITE_ASCII 0x30 "zssinv%filename_end%" #8
-        WRITE_LONG 0x24 1
-        WRITE_LONG 0x28 999999999
-        WRITE_ASCII 0x70 "NONE" #8
-        
-END
-
-OUTER_FOR (i = 4; i <= 28; ++i) BEGIN
-
+// EFF FILES AND CUTSPIES
+OUTER_FOR ( i=4; i<=50; ++i ) BEGIN
     OUTER_SPRINT filename_end ~%i%~
     ACTION_IF i < 10 BEGIN
         OUTER_SPRINT filename_end ~0%i%~
-    END 
-    LAM create_helper_cre
-                
+    END
+
+    COPY_EXISTING ~zssinv03.cre~ ~override/zssinv%filename_end%.cre~
+        WRITE_ASCII 0x260 ~zssdps%filename_end%~ #8
+
+    COPY_EXISTING ~zs#sds03.eff~ ~override/zs#sds%filename_end%.eff~
+        LPF ALTER_EFF_FILE STR_VAR resource = "zssinv%filename_end%" END
 END
 
-OUTER_FOR (i = 36; i <= 40; i+=2) BEGIN
+///// SHADOW CREATURES \\\\\
+COPY_EXISTING ~zs#sds03.cre~ ~override~ // 1# Shadow Wisp
+    LPF ALTER_CRE INT_VAR name_tooltip=RESOLVE_STR_REF(@250) END
 
-    OUTER_SPRINT filename_end ~%i%~
-    LAM create_helper_cre
-                
+OUTER_FOR ( level=4; level<=9; ++level ) BEGIN // shadow wisps 4-9
+
+    OUTER_SET source = level - 1
+    OUTER_SPRINT resource_name "zs#sds0%level%"
+    COPY_EXISTING ~zs#sds0%source%.cre~ ~override/%resource_name%.cre~
+        LPF ALTER_CRE INT_VAR health_plus=5 thac0_plus=(level REM 3 == 0 ? 1 : 0) level_1=level level_2=level END
+END
+
+COPY_EXISTING ~zs#sds09.cre~ ~override/zs#sds10.cre~ // 2# Lesser Shadow
+    LPF ALTER_CRE
+        INT_VAR
+            name_tooltip=RESOLVE_STR_REF(@251) animation=0xea10
+            health_plus=4 thac0_plus="-1" save_vs_all_plus="-2" ac_plus="-2"
+    END
+    ADD_MEMORIZED_SPELL ~ZSDDRLF0~ #0 innate(3) // drain life
+    ADD_MEMORIZED_SPELL ~ZS#SDSF~ #0 innate // shadowstep
+    REPLACE_CRE_ITEM ~zssdsw2~ #0 #0 #0 ~identified&unstealable&undroppable~ weapon1
+    REPLACE_CRE_ITEM ~zssdsw2~ #0 #0 #0 ~identified&unstealable&undroppable~ weapon2
+
+ACTION_FOR_EACH level IN 11 12 13 14 15 BEGIN // lesser shadows 11-15
+
+    OUTER_SET source = level - 1
+    OUTER_SPRINT resource_name "zs#sds%level%"
+    COPY_EXISTING ~zs#sds%source%.cre~ ~override/%resource_name%.cre~
+        LPF ALTER_CRE INT_VAR health_plus=4 thac0_plus=(level REM 3 == 0 ? 1 : 0) level_1=level level_2=level END
+
+END
+
+COPY_EXISTING ~zs#sds15.cre~ ~override/zs#sds16.cre~ // 3# Shadow
+    LPF ALTER_CRE
+        INT_VAR
+            name_tooltip=RESOLVE_STR_REF(@252)
+            animation=0xea10
+            health_plus=3 thac0_plus="-1" save_vs_all_plus="-2" ac_plus="-2"
+    END
+
+ACTION_FOR_EACH level IN 17 18 19 20 21 BEGIN // shadows 17-21
+
+    OUTER_SET source = level - 1
+    OUTER_SPRINT resource_name "zs#sds%level%"
+    COPY_EXISTING ~zs#sds%source%.cre~ ~override/%resource_name%.cre~ // Shadow
+        LPF ALTER_CRE INT_VAR health_plus=3 thac0_plus=(level REM 3 == 0 ? 1 : 0) level_1=level level_2=level END
+
+END
+
+COPY_EXISTING ~zs#sds21.cre~ ~override/zs#sds22.cre~ // 4# Greater Shadow
+    LPF ALTER_CRE
+        INT_VAR
+            name_tooltip=RESOLVE_STR_REF(@253)
+            animation=0xea10
+            health_plus=2 thac0_plus="-1" save_vs_all_plus="-2" ac_plus="-2"
+    END
+
+ACTION_FOR_EACH level IN 23 24 25 26 27 BEGIN // greater shadows 23-27
+
+    OUTER_SET source = level - 1
+    OUTER_SPRINT resource_name "zs#sds%level%"
+    COPY_EXISTING ~zs#sds%source%.cre~ ~override/%resource_name%.cre~ // Greater Shadow
+        LPF ALTER_CRE INT_VAR health_plus=2 thac0_plus=(level REM 3 == 0 ? 1 : 0) level_1=level level_2=level END
+END
+
+
+COPY_EXISTING ~zs#sds27.cre~ ~override/zs#sds28.cre~ // 5# Shadowlord
+    LPF ALTER_CRE
+        INT_VAR
+            name_tooltip=RESOLVE_STR_REF(@254)
+            animation=0xea10
+            health_plus=1 thac0_plus="-1" save_vs_all_plus="-2" ac_plus="-2"
+    END
+
+OUTER_FOR ( level=29; level<=50; ++level ) BEGIN // shadowlords 29-50
+
+    OUTER_SET source = level - 1
+    OUTER_SPRINT resource_name "zs#sds%level%"
+    COPY_EXISTING ~zs#sds%source%.cre~ ~override/%resource_name%.cre~
+        LPF ALTER_CRE INT_VAR health_plus=1 thac0_plus=(level REM 3 == 0 ? 1 : 0) level_1=level level_2=level END
+
 END
 
 COMPILE ~%MOD_FOLDER%/shadow_scripts/no_dup~
-
-COPY_EXISTING ~zssdsw1b.spl~ ~override~ // Shadow Weapon
-              ~zssdsw2b.spl~ ~override~ 
-              ~zssdsw3b.spl~ ~override~ 
-              ~zssdsw8d.spl~ ~override~ 
-    LPF ALTER_EFFECT INT_VAR match_opcode = 139 parameter1 = RESOLVE_STR_REF(@255) END
-
-COPY_EXISTING ~zs#sdh20.spl~ ~override~ // Summon Nighthaunt (HLA)
+COPY_EXISTING ~zs#sdh20.spl~ ~override~ // Summon Shadowlord (HLA)
     LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@700000) desc=RESOLVE_STR_REF(@700001) END
-
-COPY_EXISTING ~zs#sdl6b.spl~ ~override~ // Summon Nighthaunt
-    LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@700000) desc=RESOLVE_STR_REF(@700002) END
-    LPF ALTER_EFFECT INT_VAR duration=999999999 timing=1 END
-    FOR (i = 36; i <= 40; i+=2) BEGIN
-        LPF ALTER_EFFECT INT_VAR match_opcode = 177 STR_VAR match_resource=~zs#sds%i%~ resource=~zs#sdv%i%~ END
-    END
