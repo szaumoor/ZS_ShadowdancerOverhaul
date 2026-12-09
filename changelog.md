@@ -14,7 +14,7 @@
 
 - I was never satisfied with what I had added to critical hits in order to strip backstab immunity. I kept that much, but I reorganized it and created an interplay between critical hits and backstabs. These are the new effects: ✅
   - Your casting speed, movement rate, and weapon speed factor each improve permanently by 2. (Same as before) ✅
-  - You can backstab from any angle and never suffer a critical miss.
+  - You can backstab from any angle and never suffer a critical miss. ✅
   - Once every 6 rounds, a critical hit strips the target of backstab immunity for 2 rounds. ✅
   - Once per turn, a critical hit grants invisibility and +1 to your backstab multiplier for 2 rounds. ✅
   - Once per turn, a backstab increases your critical hit chance by 10% for 4 rounds. ✅
@@ -66,7 +66,6 @@
   - Shadow Door: Deleted ✅
   - Invisibility: Deleted ✅
   - Melf's Acid Arrow: Deleted ✅
-❌
 
 ### Shadow Evade / Shadow Form (HLA)
 
@@ -139,7 +138,7 @@
   - Beshadowed Form: Renamed to **Shadow Evade**, which functions differently from the Shadowdancer version: ✅
     - Cooldown standardized to 12 rounds (72 seconds) ✅
     - Duration starts out at 2 rounds (12 seconds), each shadow tier adds one round (6 seconds) ✅
-    - Regeneration halved to 1 HP per 2 seconds, as a counterbalance for the scaling of duration ✅
+    - Regeneration halved to 1 HP per 2 rounds, as a counterbalance for the scaling of duration ✅
     - Adds 10% universal damage resistance to the existing resistances, and Shadowlords (HLA) also add +10% Magic Resistance ✅
     - Blocks the first physical attack (stoneskin). Each Shadow tier adds another layer. ✅
     - +4 AC ✅
