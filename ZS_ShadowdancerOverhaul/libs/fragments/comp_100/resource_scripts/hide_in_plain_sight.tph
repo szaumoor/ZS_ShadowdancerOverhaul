@@ -10,3 +10,7 @@ COPY_EXISTING ~zs#sdl1b.spl~ ~override~
 
 COPY_EXISTING ~zs#sdl1m.spl~ ~override~ // Hide in plain sight is available for use (cooldown)
     LPF ALTER_EFFECT INT_VAR match_opcode = 139 parameter1=RESOLVE_STR_REF(@10010) END
+
+
+COPY_EXISTING ~zs#sdl0e.spl~ ~override~ // Hide in plain sight disabling message when hit
+    LPF ALTER_EFFECT INT_VAR match_opcode = 139 parameter1=RESOLVE_STR_REF(@10020) END
