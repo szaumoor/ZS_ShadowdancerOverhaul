@@ -1,21 +1,24 @@
-COPY "%root%/abilities/hips"              ~override~
-     "%root%/abilities/sd_bonuses"        ~override~
-     "%root%/abilities/shadow_call"       ~override~
-     "%root%/abilities/shadow_evade"      ~override~
-     "%root%/abilities/shadow_illusion"   ~override~
-     "%root%/abilities/shadowstep"        ~override~
-     "%root%/abilities/summon_shadow"     ~override~
-     "%root%/abilities/shadow_leap"       ~override~
-     "%root%/hlas/one_with_shadow"        ~override~
-     "%root%/hlas/umbral_call"            ~override~
-     "%root%/hlas/self_concealment"       ~override~
-     "%root%/hlas/shadow_dance"           ~override~
-     "%root%/hlas/fell_strike"            ~override~
-     "%root%/hlas/summon_nighthaunt"      ~override~
-     "%root%/hlas/shadebound"             ~override~
-     "%root%/hlas/shadow_form"            ~override~
-     ~%root%/hlas/LUZSSD.2DA~             ~override~
-     ~%root%/common~                      ~override~
+COPY "%root%/abilities/hips"                       ~override~
+     "%root%/abilities/sd_bonuses"                 ~override~
+     "%root%/abilities/shadow_call"                ~override~
+     "%root%/abilities/shadow_evade"               ~override~
+     "%root%/abilities/shadow_illusion"            ~override~
+     "%root%/abilities/shadowstep"                 ~override~
+     "%root%/abilities/summon_shadow/anim_files"   ~override~
+     "%root%/abilities/summon_shadow/shadow_abil"  ~override~
+     "%root%/abilities/summon_shadow/shadow_items" ~override~
+     "%root%/abilities/summon_shadow/summon_spell" ~override~
+     "%root%/abilities/shadow_leap"                ~override~
+     "%root%/hlas/one_with_shadow"                 ~override~
+     "%root%/hlas/umbral_call"                     ~override~
+     "%root%/hlas/self_concealment"                ~override~
+     "%root%/hlas/shadow_dance"                    ~override~
+     "%root%/hlas/fell_strike"                     ~override~
+     "%root%/hlas/summon_shadowlord"               ~override~
+     "%root%/hlas/shadebound"                      ~override~
+     "%root%/hlas/shadow_form"                     ~override~
+     ~%root%/hlas/LUZSSD.2DA~                      ~override~
+     ~%root%/common~                               ~override~
 
 ACTION_BASH_FOR ~%fragments%/comp_100/kit_insertion/~ ~.*\.tph$~ BEGIN
   INCLUDE ~%BASH_FOR_FILESPEC%~
