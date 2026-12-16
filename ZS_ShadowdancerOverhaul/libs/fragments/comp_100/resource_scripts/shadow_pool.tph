@@ -1,0 +1,61 @@
+COPY_EXISTING ~zs#sdh06.spl~ ~override~ // Shadow Pool
+    LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@2100) desc=RESOLVE_STR_REF(@2101) END
+
+COPY_EXISTING ~zs#sdh11.spl~ ~override~ // Shadow Pool (improved)
+    LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@2107) desc=RESOLVE_STR_REF(@21090) END
+
+COPY_EXISTING ~zs#sdhus.spl~ ~override~ // Shadow Pool (hla)
+    LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@2107) desc=RESOLVE_STR_REF(@2108) END
+
+LAF cd_clone_spell_bulk INT_VAR make_innate=1 STR_VAR source="spwi721" destination="zssdmsiv" END // mass invisibility copy
+LAF cd_clone_spell_bulk INT_VAR make_innate=1 STR_VAR source="spwi212" destination="zssdmrig" END // mirror image copy
+LAF cd_clone_spell_bulk INT_VAR make_innate=1 STR_VAR source="sppr211" destination="zssdsil0" END // silence 15 ft copy
+INCLUDE ~%fragments%/cd_clone_spell_bulk_last.tpa~
+
+COPY_EXISTING ~zssdmsiv.spl~ ~override~ // Mass Invisibility
+    LPF ALTER_HEADER_EX STR_VAR match_level_ex="(o_level > 1)" level_ex="(THIS * 2)" END
+    LPF ALTER_HEADER INT_VAR speed=1 END
+
+COPY_EXISTING ~zssdmrig.spl~ ~override~ // Silent Image, copy of Mirror Image
+    LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@5010) desc=RESOLVE_STR_REF(@5011) END
+
+    LPF ~CD_TRIM-O-MATIC~ INT_VAR level_cap = 1 END
+    LPF ALTER_EFFECT INT_VAR match_opcode = 119 opcode = 159 parameter1=1 END
+    LPF ALTER_EFFECT_EX INT_VAR duration=6 STR_VAR match_duration_ex = "(o_duration >= 6)" END
+    LPF ~CD_EXTEND-O-MATIC~ INT_VAR dur_special=1 step_dur=6 level_cap=50 END
+
+    LPF ALTER_EFFECT_EX
+        INT_VAR match_opcode = 159
+        STR_VAR
+          duration_ex = "( o_duration >= 18 )"
+          parameter1_ex="( THIS + ( o_duration / 18 ) )" // rough math to manually add mirror image num
+    END
+
+    LPF ALTER_EFFECT_EX INT_VAR match_opcode=159 parameter1=8 STR_VAR match_parameter1_ex="( o_parameter1 > 8)" END
+
+COPY_EXISTING ~zssdsil0.spl~ ~override~ // silence 15 ft.
+    LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@5110) desc=RESOLVE_STR_REF(@5111) END
+    LPF ALTER_HEADER INT_VAR projectile=IDS_OF_SYMBOL(projectl SPKLARBK) speed=4 END // area black projectile
+    LPF ~CD_TRIM-O-MATIC~ INT_VAR level_cap=1 END
+    LPF CLONE_EFFECT INT_VAR match_opcode=38 opcode=318 parameter2=43 STR_VAR insert="first" resource="%SOURCE_RES%" END
+    LPF ALTER_EFFECT_EX INT_VAR savebonus=0 STR_VAR match_savingthrow_ex="(o_savingthrow > 0)" END
+    LPF ALTER_EFFECT_EX INT_VAR duration=6 STR_VAR match_duration_ex="(o_duration >= 6)" END
+    LPF ~CD_EXTEND-O-MATIC~ INT_VAR dur_special=1 step_dur=6 level_cap=50 END
+    LPF ALTER_EFFECT_EX STR_VAR savebonus_ex="(THIS - (o_duration / 60))" match_savingthrow_ex="( o_savingthrow > 0 )" END
+
+COPY_EXISTING ~zs#sdh07.spl~ ~override~ // Shadow Shield
+    LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@2109) END
+
+    SET has_eefixpack=MOD_IS_INSTALLED "eefixpack.tp2" "0"
+    PATCH_IF has_eefixpack BEGIN
+        LPF CLONE_EFFECT INT_VAR match_opcode=0 opcode=328 parameter1=0 special=1 parameter2=IDS_OF_SYMBOL(splstate DEATH_IMMUNITY) END
+    END
+
+ADD_PROJECTILE ~%MOD_FOLDER%/projectiles/zssddark.pro~
+COPY_EXISTING ~zs#sdsh.spl~ ~override~ // Darkness 15' feet
+    LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@210) desc=RESOLVE_STR_REF(@211) END
+    LPF ALTER_HEADER INT_VAR match_type = 1 projectile = %zssddark% END
+
+    SET kit_shadowdancer = IDS_OF_SYMBOL(kit SHADOWDANCER)
+    SET kit_zs_shadowdancer = IDS_OF_SYMBOL(kit ZS_SHADOWDANCER)
+    LPF CLONE_EFFECT INT_VAR match_opcode=318 match_parameter1=kit_shadowdancer match_parameter2=109 parameter1=kit_zs_shadowdancer END
