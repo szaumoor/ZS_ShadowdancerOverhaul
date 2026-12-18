@@ -14,15 +14,6 @@ COPY_EXISTING ~zs#sdsg.spl~ ~override~ // Shade Shadow Evade
     LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@208) desc=RESOLVE_STR_REF(@209) END
     LPF ALTER_EFFECT INT_VAR match_opcode = 139 parameter1=RESOLVE_STR_REF(@20209) END
 
-ADD_PROJECTILE ~%MOD_FOLDER%/projectiles/zssddark.pro~
-COPY_EXISTING ~zs#sdsh.spl~ ~override~ // Darkness 15' feet
-    LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@210) desc=RESOLVE_STR_REF(@211) END
-    LPF ALTER_HEADER INT_VAR match_type = 1 projectile = %zssddark% END
-
-    SET kit_shadowdancer = IDS_OF_SYMBOL(kit SHADOWDANCER)
-    SET kit_zs_shadowdancer = IDS_OF_SYMBOL(kit ZS_SHADOWDANCER)
-    LPF CLONE_EFFECT INT_VAR match_opcode=318 match_parameter1=kit_shadowdancer match_parameter2=109 parameter1=kit_zs_shadowdancer END
-
-COPY_EXISTING ~zs#sdsn.spl~ ~override~ // Umbral Swap
+COPY_EXISTING ~zs#sdsn.spl~ ~override~ // Shadow Pool (improved version via HLA)
     LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@220) desc=RESOLVE_STR_REF(@221) END
     LPF ALTER_EFFECT INT_VAR match_opcode = 139 parameter1=RESOLVE_STR_REF(@22200) END
