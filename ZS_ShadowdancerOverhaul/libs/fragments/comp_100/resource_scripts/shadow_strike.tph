@@ -1,6 +1,6 @@
 OUTER_SET shadow_strike_name = RESOLVE_STR_REF(@130)
 LAF cd_new_portrait_icon INT_VAR description = shadow_strike_name STR_VAR bam_file="zssdg144" RET fell_strike_icon = icon END
-COPY_EXISTING ~zssdh14b.spl~ ~override~ // Shadow Strike Strike
+COPY_EXISTING ~zssdh14b.spl~ ~override~ // Shadow Strike
     LPF ALTER_SPELL INT_VAR name=shadow_strike_name desc=RESOLVE_STR_REF(@131) END
 
 COPY_EXISTING ~zssdh14j.spl~ ~override~ // Enervating Strike

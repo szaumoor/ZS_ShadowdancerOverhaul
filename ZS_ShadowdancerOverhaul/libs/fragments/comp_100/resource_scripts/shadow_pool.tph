@@ -35,7 +35,7 @@ COPY_EXISTING ~zssdmrig.spl~ ~override~ // Silent Image, copy of Mirror Image
 
 COPY_EXISTING ~zssdsil0.spl~ ~override~ // silence 15 ft.
     LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@5110) desc=RESOLVE_STR_REF(@5111) END
-    LPF ALTER_HEADER INT_VAR projectile=IDS_OF_SYMBOL(projectl SPKLARBK) speed=4 END // area black projectile
+    LPF ALTER_HEADER INT_VAR projectile=IDS_OF_SYMBOL(projectl Sparkle_Area_Black) speed=4 END // area black projectile
     LPF ~CD_TRIM-O-MATIC~ INT_VAR level_cap=1 END
     LPF CLONE_EFFECT INT_VAR match_opcode=38 opcode=318 parameter2=43 STR_VAR insert="first" resource="%SOURCE_RES%" END
     LPF ALTER_EFFECT_EX INT_VAR savebonus=0 STR_VAR match_savingthrow_ex="(o_savingthrow > 0)" END
