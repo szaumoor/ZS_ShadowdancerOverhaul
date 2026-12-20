@@ -1017,7 +1017,7 @@ BEGIN
         WRITE_SHORT 0x48 (STHIS + ac_effective_plus)
     END
 
-    PATCH_IF ac != "-9999" BEGIN
+    PATCH_IF ac != "-999" BEGIN
         WRITE_SHORT 0x46 ac
         WRITE_SHORT 0x48 ac
     END

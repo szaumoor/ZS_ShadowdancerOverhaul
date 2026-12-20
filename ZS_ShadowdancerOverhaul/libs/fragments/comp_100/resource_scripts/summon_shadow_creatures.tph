@@ -89,7 +89,7 @@ ACTION_FOR_EACH level IN 11 12 13 14 15 BEGIN // lesser shadows 11-15
             INT_VAR
                 health_plus=4 thac0_plus=(level REM 3 == 0 ? "-1" : 0)
                 level_1=level level_2=level
-                hide_shadows_plus = hiding_plus move_silently = hiding_plus
+                hide_shadows_plus = hiding_plus move_silently_plus=hiding_plus
         END
 END
 
@@ -120,7 +120,7 @@ ACTION_FOR_EACH level IN 17 18 19 20 21 BEGIN // shadows 17-21
         LPF ALTER_CRE
             INT_VAR health_plus=3 thac0_plus=(level REM 3 == 0 ? "-1" : 0)
                     level_1=level level_2=level
-                    hide_shadows_plus = hiding_plus move_silently = hiding_plus
+                    hide_shadows_plus=hiding_plus move_silently_plus=hiding_plus
         END
 END
 
@@ -150,7 +150,7 @@ ACTION_FOR_EACH level IN 23 24 25 26 27 BEGIN // greater shadows 23-27
         LPF ALTER_CRE
             INT_VAR health_plus=2 thac0_plus=(level REM 3 == 0 ? "-1" : 0)
                     level_1=level level_2=level
-                    hide_shadows_plus = hiding_plus move_silently = hiding_plus
+                    hide_shadows_plus = hiding_plus move_silently_plus = hiding_plus
         END
 END
 
@@ -181,7 +181,7 @@ OUTER_FOR ( level=29; level<=50; ++level ) BEGIN // shadowlords 29-50
             INT_VAR health_plus=(level REM 2 == 0 ? 1 : 2)
                     thac0_plus=(level REM 3 == 0 ? "-1" : 0)
                     level_1=level level_2=level
-                    hide_shadows_plus = hiding_plus move_silently=hiding_plus
+                    hide_shadows_plus = hiding_plus move_silently_plus=hiding_plus
         END
 END
 
