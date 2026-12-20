@@ -12,13 +12,22 @@ COPY_EXISTING ~zs#sdl4a.spl~ ~override~ // Summon Shadow; generate levels (I ref
     LPF ~CD_EXTEND-O-MATIC~ INT_VAR step_dur=0 min_lev_alt=3 level_cap=27 END
 
     FOR ( i=1; i<(SHORT_AT 0x68); ++i ) BEGIN
-
         SET level = i+3
         SPRINT filename_end ~%level%~
         PATCH_IF level < 10 BEGIN
             SPRINT filename_end ~0%level%~
         END
         LPF ALTER_EFFECT INT_VAR match_opcode=177 header=i STR_VAR resource=~zs#sds%filename_end%~ END
+
+
+        PATCH_IF level > 12 BEGIN
+            PATCH_IF level < 22 BEGIN
+                LPF CLONE_EFFECT INT_VAR match_opcode=146 header=i STR_VAR resource="zssdshp2" END
+            END ELSE BEGIN
+                LPF CLONE_EFFECT INT_VAR match_opcode=146 header=i STR_VAR resource="zssdshp2" END
+                LPF CLONE_EFFECT INT_VAR match_opcode=146 header=i STR_VAR match_resource="zssdshp2" resource="zssdshp3" END
+            END
+        END
     END
 
 COPY_EXISTING ~zs#sdl6b.spl~ ~override~ // Summon Shadowlord
@@ -53,82 +62,127 @@ COPY_EXISTING ~zs#sds03.cre~ ~override~ // 1# Shadow Wisp
     LPF ALTER_CRE INT_VAR name_tooltip=RESOLVE_STR_REF(@250) END
 
 OUTER_FOR ( level=4; level<=9; ++level ) BEGIN // shadow wisps 4-9
-
     OUTER_SET source = level - 1
-    OUTER_SPRINT resource_name "zs#sds0%level%"
-    COPY_EXISTING ~zs#sds0%source%.cre~ ~override/%resource_name%.cre~
-        LPF ALTER_CRE INT_VAR health_plus=5 thac0_plus=(level REM 3 == 0 ? 1 : 0) level_1=level level_2=level END
+    COPY_EXISTING ~zs#sds0%source%.cre~ ~override/zs#sds0%level%.cre~
+        SET hiding_plus = (level REM 2 != 0 ? 5 : 0)
+        LPF ALTER_CRE INT_VAR health_plus=5 thac0_plus=(level REM 3 == 0 ? "-1" : 0) level_1=level level_2=level move_silently_plus = hiding_plus hide_shadows_plus = hiding_plus END
 END
 
 COPY_EXISTING ~zs#sds09.cre~ ~override/zs#sds10.cre~ // 2# Lesser Shadow
     LPF ALTER_CRE
         INT_VAR
-            name_tooltip=RESOLVE_STR_REF(@251) animation=0xea10
+            name_tooltip=RESOLVE_STR_REF(@251) animation=0xe050 // lich_black
             health_plus=4 thac0_plus="-1" save_vs_all_plus="-2" ac_plus="-2"
+            level_1=10 level_2=10
+            magic_resist = 12
     END
-    ADD_MEMORIZED_SPELL ~ZSDDRLF0~ #0 innate(3) // drain life
     ADD_MEMORIZED_SPELL ~ZS#SDSF~ #0 innate // shadowstep
     REPLACE_CRE_ITEM ~zssdsw2~ #0 #0 #0 ~identified&unstealable&undroppable~ weapon1
     REPLACE_CRE_ITEM ~zssdsw2~ #0 #0 #0 ~identified&unstealable&undroppable~ weapon2
+    LPF ADD_CRE_EFFECT INT_VAR opcode=65 timing=9 END // lich black blurred to enhance the shadowy look
 
 ACTION_FOR_EACH level IN 11 12 13 14 15 BEGIN // lesser shadows 11-15
-
     OUTER_SET source = level - 1
-    OUTER_SPRINT resource_name "zs#sds%level%"
-    COPY_EXISTING ~zs#sds%source%.cre~ ~override/%resource_name%.cre~
-        LPF ALTER_CRE INT_VAR health_plus=4 thac0_plus=(level REM 3 == 0 ? 1 : 0) level_1=level level_2=level END
-
+    COPY_EXISTING ~zs#sds%source%.cre~ ~override/zs#sds%level%.cre~
+        SET hiding_plus = (level REM 2 != 0 ? 5 : 0)
+        LPF ALTER_CRE
+            INT_VAR
+                health_plus=4 thac0_plus=(level REM 3 == 0 ? "-1" : 0)
+                level_1=level level_2=level
+                hide_shadows_plus = hiding_plus move_silently = hiding_plus
+        END
 END
 
 COPY_EXISTING ~zs#sds15.cre~ ~override/zs#sds16.cre~ // 3# Shadow
     LPF ALTER_CRE
         INT_VAR
             name_tooltip=RESOLVE_STR_REF(@252)
-            animation=0xea10
+            animation=0x7703 // shadow bg
             health_plus=3 thac0_plus="-1" save_vs_all_plus="-2" ac_plus="-2"
+            level_1=16 level_2=16
+            dexterity_plus=1
+            magic_resist = 15
     END
+    REPLACE_CRE_ITEM ~zssdsw3~ #0 #0 #0 ~identified&unstealable&undroppable~ weapon1
+    REPLACE_CRE_ITEM ~zssdsw3~ #0 #0 #0 ~identified&unstealable&undroppable~ weapon2
+    REPLACE_CRE_ITEM ~zssdsw3a~ #0 #0 #0 ~identified&unstealable&undroppable~ shield
+    LPF ADD_CRE_EFFECT INT_VAR opcode = 233 parameter1 = 5 parameter2 = 114 timing=9 target=1 END
+
+    ADD_MEMORIZED_SPELL ~ZSSDVMP0~ #0 innate // spectral touch
+    ADD_CRE_ITEM ~IMMUNE1~ #0 #0 #0 ~identified&unstealable&undroppable~ ~boots~ // becomes immune to normal +0
+    LPF DELETE_EFFECT INT_VAR match_opcode = 66 END // no requirement for artificial translucency
+    LPF DELETE_EFFECT INT_VAR match_opcode = 65 END // no need to blur it like lich black to make it shadowy
 
 ACTION_FOR_EACH level IN 17 18 19 20 21 BEGIN // shadows 17-21
-
     OUTER_SET source = level - 1
-    OUTER_SPRINT resource_name "zs#sds%level%"
-    COPY_EXISTING ~zs#sds%source%.cre~ ~override/%resource_name%.cre~ // Shadow
-        LPF ALTER_CRE INT_VAR health_plus=3 thac0_plus=(level REM 3 == 0 ? 1 : 0) level_1=level level_2=level END
-
+    COPY_EXISTING ~zs#sds%source%.cre~ ~override/zs#sds%level%.cre~
+        SET hiding_plus = (level REM 2 != 0 ? 5 : 0)
+        LPF ALTER_CRE
+            INT_VAR health_plus=3 thac0_plus=(level REM 3 == 0 ? "-1" : 0)
+                    level_1=level level_2=level
+                    hide_shadows_plus = hiding_plus move_silently = hiding_plus
+        END
 END
 
 COPY_EXISTING ~zs#sds21.cre~ ~override/zs#sds22.cre~ // 4# Greater Shadow
     LPF ALTER_CRE
         INT_VAR
             name_tooltip=RESOLVE_STR_REF(@253)
-            animation=0xea10
+            animation=0xea10 // iwd small shadow
             health_plus=2 thac0_plus="-1" save_vs_all_plus="-2" ac_plus="-2"
+            level_1=22 level_2=22
+            dexterity_plus=1
+            magic_resist = 17
     END
 
+    REPLACE_CRE_ITEM ~zssdsw4~ #0 #0 #0 ~identified&unstealable&undroppable~ weapon1
+    REPLACE_CRE_ITEM ~zssdsw4~ #0 #0 #0 ~identified&unstealable&undroppable~ weapon2
+    REPLACE_CRE_ITEM ~zssdsw4a~ #0 #0 #0 ~identified&unstealable&undroppable~ shield
+
+    ADD_MEMORIZED_SPELL ~ZSSDVMP0~ #0 innate // shadow touch, second use
+    REPLACE_CRE_ITEM ~IMMUNE2~ #0 #0 #0 ~identified&unstealable&undroppable~ ~boots~ // becomes immune to +1
+    LPF ADD_CRE_EFFECT INT_VAR opcode=66 timing=9 parameter1=128 END // translucency back in business
+
 ACTION_FOR_EACH level IN 23 24 25 26 27 BEGIN // greater shadows 23-27
-
     OUTER_SET source = level - 1
-    OUTER_SPRINT resource_name "zs#sds%level%"
-    COPY_EXISTING ~zs#sds%source%.cre~ ~override/%resource_name%.cre~ // Greater Shadow
-        LPF ALTER_CRE INT_VAR health_plus=2 thac0_plus=(level REM 3 == 0 ? 1 : 0) level_1=level level_2=level END
+    COPY_EXISTING ~zs#sds%source%.cre~ ~override/zs#sds%level%.cre~
+        SET hiding_plus = (level REM 2 != 0 ? 5 : 0)
+        LPF ALTER_CRE
+            INT_VAR health_plus=2 thac0_plus=(level REM 3 == 0 ? "-1" : 0)
+                    level_1=level level_2=level
+                    hide_shadows_plus = hiding_plus move_silently = hiding_plus
+        END
 END
-
 
 COPY_EXISTING ~zs#sds27.cre~ ~override/zs#sds28.cre~ // 5# Shadowlord
     LPF ALTER_CRE
         INT_VAR
             name_tooltip=RESOLVE_STR_REF(@254)
-            animation=0xea10
-            health_plus=1 thac0_plus="-1" save_vs_all_plus="-2" ac_plus="-2"
+            animation=0xea20 // iwd big shadow
+            health_plus=2 thac0_plus="-1" save_vs_all_plus="-2" ac_plus="-2"
+            level_1=28 level_2=28
+            dexterity_plus=2
+            apr=2
+            magic_resist = 20
     END
 
+    REPLACE_CRE_ITEM ~zssdsw5~ #0 #0 #0 ~identified&unstealable&undroppable~ weapon1
+    REPLACE_CRE_ITEM ~zssdsw5~ #0 #0 #0 ~identified&unstealable&undroppable~ weapon2
+    REPLACE_CRE_ITEM ~zssdsw5a~ #0 #0 #0 ~identified&unstealable&undroppable~ shield
+    REPLACE_CRE_ITEM ~IMMUNE3~ #0 #0 #0 ~identified&unstealable&undroppable~ ~boots~ // becomes immune to +2
+    ADD_MEMORIZED_SPELL ~ZSSDVMP0~ #0 innate // shadow touch, third use
+
+
 OUTER_FOR ( level=29; level<=50; ++level ) BEGIN // shadowlords 29-50
-
     OUTER_SET source = level - 1
-    OUTER_SPRINT resource_name "zs#sds%level%"
-    COPY_EXISTING ~zs#sds%source%.cre~ ~override/%resource_name%.cre~
-        LPF ALTER_CRE INT_VAR health_plus=1 thac0_plus=(level REM 3 == 0 ? 1 : 0) level_1=level level_2=level END
-
+    COPY_EXISTING ~zs#sds%source%.cre~ ~override/zs#sds%level%.cre~
+        SET hiding_plus = (level REM 2 != 0 ? 5 : 0)
+        LPF ALTER_CRE
+            INT_VAR health_plus=(level REM 2 == 0 ? 1 : 2)
+                    thac0_plus=(level REM 3 == 0 ? "-1" : 0)
+                    level_1=level level_2=level
+                    hide_shadows_plus = hiding_plus move_silently=hiding_plus
+        END
 END
 
 COMPILE ~%MOD_FOLDER%/shadow_scripts/no_dup~

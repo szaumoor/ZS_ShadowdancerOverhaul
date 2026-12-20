@@ -70,7 +70,6 @@ There were several things about BeamDog's implementation of shadowdancers that I
   - Requires **Improved Shadow Evade**
 - **Umbral Call**: Upgrades Shadow Call and adds one more use. It replaces Shadow Fireball with Delayed Blast Shadow Fireball, replaces Shadow Door with instant Mass Invisibility, and adds Shadow Shield.
   - **Shadow Shield**: For 2 turns, blocks the first 3 physical attacks, grants Blur and 8 shadowy mirror images, and grants immunity to necromancy, level drain, and instant-death effects, plus +20 Hide in Shadows and Move Silently. It can be dispelled by Dispel Magic, but not by True Sight.
-  - **Delayed Blast Shadow Fireball**: Similar to Delayed Blast Fireball, dealing a combination of 15d6 fire, cold, and magic damage. The shadowdancer and their summoned shade are immune to the shadowdancer's own Delayed Blast Shadow Fireball. Replaces Shadow Fireball.
   - **Mass Invisibility**: Instantly affects all friendly creatures within the area of effect with Improved Invisibility. Replaces Shadow Door.
 
 It also changes the **Rod of Shadowstep** so that it uses the new Shadowstep effects, is usable **3 times per day**, and activates instantly unlike other consumable effects. It does not disappear forever when drained; it recharges after a rest.
