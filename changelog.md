@@ -7,7 +7,7 @@
 - Fixed a problem where various abilities didn't have an icon in the spell description window due to a quirk in the engine, where spell icon files must end in the letter "b", thus only those that did were visible (or showed the right icon) ✅
 - Reduced the potential (unintended) cheese for people that use this kit with Argent77 multiclass kit mod and try to stack Shadow Evade or Shadow Form with Hardiness or Defensive Stance, such that they can never work together. You're in a lactose-intolerant diet with me to the extent that I can help it. I'm not sorry. As such, none of those abilities will allow the others to work concurrently. ✅
 - Ensured Beshadowed Form by shadows do in fact activate the cooldown regardless of whether they're interrupted or not ✅
-- Fixed Shadow Shield preventing the string "Petrified" despite not protecting from Petrification to behind with but only "regular" death magic effects and other instant death effects ✅
+- Fixed Shadow Shield preventing the string "Petrified" despite not protecting from Petrification but only "regular" death magic effects and other instant death effects ✅
 
 ## Modifications
 
@@ -56,12 +56,13 @@
 - Shadow Call is now called **Shadow Pool**. Improved version is also called Shadow Pool. I'll refer to the ability henceforth as such. ✅
 - Shadow Pool uses can now be consumed to cast the self-contained abilities of **Shadowstep** and **Shadow Evade** as desired ✅
 - New abilities are added to the Shadow Pool: ✅
-  - **Silent Image**: The shadowdancer gains the ability to conjure... silent images. Which means essentially they can use it a Mirror Image, starting out with 1 illusory duplicate, and gaining another every three levels up to 8. Duration is 1 round per level, until the level cap. ✅
-  - **Phantom Daze**: Similar to the ability in NWN2 for shadowdancers (somewhat inspired by The Artisan's take on it): if Save vs. Spell fails, causes feeblemindedness in order to make them unable to fight back. They take 10% more damage (if not immune to damage type), Dexterity is lowered to 6 (if current DEX is higher), Armor Class is reduced by 4, and backstab immunity is suppressed. They can snap out of it when and if they Save vs. Spell at +2 (saving throws improve every ten levels). ✅
-  - **Silence**: Creates a 15 ft. area of Silence. ✅
-- **Shadow Shield** (HLA): Removed Mirror Image effect, as it already overlaps with the new ability **Silent Image**
+  - **Silent Image**: The shadowdancer gains the ability to conjure... silent images. Which means essentially they can use it as Mirror Image, starting out with 1 illusory duplicate, and gaining another every three levels up to 8. Duration is 1 round per level, until the level cap. ✅
+  - **Phantom Daze**: Similar to the ability "Shadow Daze" in NWN2 (I want to limit the use of the word "Shadow" somewhat, can you blame me?) for shadowdancers (somewhat inspired by The Artisan's take on it): if Save vs. Spell fails, causes feeblemindedness in order to make them unable to fight back. They take 10% more damage (if not immune to damage type), Dexterity is lowered to 6 (if current DEX is higher), Armor Class is reduced by 4, and backstab immunity is suppressed. They can snap out of it when they are hit, but only if they Save vs. Spell at +2 (saving throws improve every ten levels, and their chances to actually try to snap out of it also decrease). ✅
+  - **Silence**: Creates a 15 ft. area of Silence as per the Cleric spell. ✅
+- **Shadow Shield** (HLA): Removed Mirror Image effect, as it already overlaps with the new ability **Silent Image** ✅
 - **Darkness**: Improved description. No longer affects celestials, dragons, and shadowdancers (vanilla or otherwise). Previously only fiends are undead were immune. ✅
-- Removed these abilities: Magic Missile, Shadow Fireball, Delayed Blast Shadow Fireball, Shadow Door, Invisibility, Melf's Acid Arrow. Rationale is that I'm no longer on board with giving them straightforward damaging spells (best for casters) and invisibility types are covered by **Shadow Evade** ✅
+- Removed these abilities: Magic Missile, Shadow Fireball, Delayed Blast Shadow Fireball, Shadow Door, Invisibility, Melf's Acid Arrow. Rationale is that I'm no longer on board with giving them straightforward damaging spells (best for casters) and invisibility types are covered by **Shadow Evade**. The focus is now on control, evasion, and hiding ✅
+- **Umbral Call** is now simply called **Improved Shadow Pool** grants with it another use of the ability, as access to the same abilities as before: Mass Invisibility, and Shadow Shield. ✅
 
 ### Shadow Evade / Shadow Form (HLA)
 
@@ -110,7 +111,7 @@
   - Armor Class always has a +4 bonus vs. missile and +2 vs. piercing with a base AC of 0. The base AC improves by 2 upon gaining the next tier of evolution ✅
   - Regenerates much faster by default (1 HP per 3 rounds, plus 1 HP per round if actively invisible) but does not scale anymore.
   - Their level is the same as the shadowdancer's ✅
-  - Starts out with a THAC0 of 19, which improves by 1 on levels that are multiples of 3, and when becoming the next tier of shadow. Their weapon also always has a +1 bonus to to-hit ✅, which improves as well with the next tier of shadow, along with enchantment level ✅
+  - Starts out with a THAC0 of 19, which improves by 1 on levels that are multiples of 3, and when becoming the next tier of shadow. Their weapon also always has a +1 bonus to to-hit, which improves as well with the next tier of shadow, along with enchantment level ✅
   - It takes no damage from poison, cold, electricity, or acid, takes 20% from missile, 40% from piercing, 75% from fire and magic, and 50% of the rest. Also have a baseline 10% Magic Resistance. Damage resistances no longer scale, they're just the default. ✅
   - Starts out with these saving throws, which improve upon reaching the next tier by 2: 13 (death), 15 (rod), 14 (polymorph), 16 (breath), 16 (spell) ✅
   - Completely immune to anything that changes their statistics (strength, intelligence…), and as a result, they can never be killed by stat-decreasing abilities. On the flipside, they can never be buffed either, in this respect, but can be buffed with other effects such as Haste or Bless ✅

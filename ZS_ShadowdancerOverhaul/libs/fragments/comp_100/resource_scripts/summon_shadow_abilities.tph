@@ -1,11 +1,5 @@
-COPY_EXISTING ~zs#sdsb.spl~ ~override~ // Drain Life
-    LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@202) desc=RESOLVE_STR_REF(@203) END
-
 COPY_EXISTING ~zssdvmp0.spl~ ~override~ // Shadow Touch
     LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@204) desc=RESOLVE_STR_REF(@205) END
-
-COPY_EXISTING ~zssdvmp3.spl~ ~override~ // Shadow Touch Str Drain
-    LPF ALTER_EFFECT INT_VAR match_opcode = 139 parameter1 = RESOLVE_STR_REF(@255) END
 
 COPY_EXISTING ~zs#sdsf.spl~ ~override~ // Shadow shadowstep
     LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@206) desc=RESOLVE_STR_REF(@207) END

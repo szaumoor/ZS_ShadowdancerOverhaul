@@ -1,8 +1,8 @@
 COPY "%root%/abilities/hips"                       ~override~
      "%root%/abilities/sd_bonuses"                 ~override~
-     "%root%/abilities/shadow_call"                ~override~
+     "%root%/abilities/shadow_pool"                ~override~
      "%root%/abilities/shadow_evade"               ~override~
-     "%root%/abilities/shadow_illusion"            ~override~
+     "%root%/abilities/phantom_daze"               ~override~
      "%root%/abilities/shadowstep"                 ~override~
      "%root%/abilities/summon_shadow/anim_files"   ~override~
      "%root%/abilities/summon_shadow/shadow_abil"  ~override~
@@ -10,7 +10,7 @@ COPY "%root%/abilities/hips"                       ~override~
      "%root%/abilities/summon_shadow/summon_spell" ~override~
      "%root%/abilities/shadow_leap"                ~override~
      "%root%/hlas/one_with_shadow"                 ~override~
-     "%root%/hlas/umbral_call"                     ~override~
+     "%root%/hlas/improved_shadow_pool"            ~override~
      "%root%/hlas/self_concealment"                ~override~
      "%root%/hlas/shadow_dance"                    ~override~
      "%root%/hlas/fell_strike"                     ~override~
