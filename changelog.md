@@ -35,6 +35,11 @@
 - Inspired by Pathfinder, Infravision passive now grants a minor +5 Find Traps bonus if the race selected already has Infravision (i.e. anything other than human or halfling). This is an alternate to "extending" the range of darkvision. Effectively this means all races except humans and halflings get this. ✅
 - Shadow Haven no longer provides combat bonuses when fighting "shadow" creatures ✅
 - Shadow Haven now grants Immunity to blindness (and magical darkness by extension), instead of having darkness immunity from the beginning, and outright immunity at HLA levels, which is a bit too late for it to be likely useful. As a consequence, immunity to blindness is removed from One with the Shadow. ✅
+- Backstab multiplier progression is now slower: ✅
+  - 1-6: 2x ✅
+  - 7-12: 3x ✅
+  - 13+: 4x ✅
+  - This is somewhat compensated by the new mechanism in Shadowstep for backstab multipliers, where multiplier is always increased by 1 as long as the multiplier is under 4x, but giving it a juicier boost for early game (see below) ✅
 
 ### Hide in Plain Sight (HIPS)
 
@@ -62,12 +67,14 @@
 - **Shadow Shield** (HLA): Removed Mirror Image effect, as it already overlaps with the new ability **Silent Image** ✅
 - **Darkness**: Improved description. No longer affects celestials, dragons, and shadowdancers (vanilla or otherwise). Previously only fiends are undead were immune. ✅
 - Removed these abilities: Magic Missile, Shadow Fireball, Delayed Blast Shadow Fireball, Shadow Door, Invisibility, Melf's Acid Arrow. Rationale is that I'm no longer on board with giving them straightforward damaging spells (best for casters) and invisibility types are covered by **Shadow Evade**. The focus is now on control, evasion, and hiding ✅
-- **Umbral Call** is now simply called **Improved Shadow Pool** grants with it another use of the ability, as access to the same abilities as before: Mass Invisibility, and Shadow Shield. ✅
+- **Umbral Call** is now simply called **Improved Shadow Pool** and grants with it another use of the ability, and access to the same abilities as before: Mass Invisibility, and Shadow Shield. ✅
+- Added configuration option to be allowed to pick Improved Shadow Pool more than once (default), adding one more use each time ✅
 
 ### Shadow Evade / Shadow Form (HLA)
 
 - Reduced baseline damage resistance of Shadow Form to 40% ✅
-- Reduced baseline damage resistance of Shadow Evade to 13%, and the increments are now of 3% at level 9, and 4% at level 13, maxing out at 20% ✅
+- Reduced baseline damage resistance of Shadow Evade to 12%, and the increments are now of 1% per level until 20% at level 13, maxing out at 20% ✅
+- Shadow Evade is now gained at level 6, and further uses are gained at levels 10 and 14 ✅
 - Shadow Evade and Shadow Form now grant immunity to backstabs for its duration. ✅
 - Shadow Evade now grants Improved Invisibility. If this invisibility is dispelled, all protections are dispelled with it. This ceases to be possible after level 10, when the shadowdancer becomes nigh undetectable through Shadow Haven. ✅
 - Armor Class granted by Shadow Evade / Form no longer modifies base Armor Class, but the Armor Class vs. every damage type ✅
@@ -118,7 +125,7 @@
   - Deals 1d6 crushing/slashing damage, which inflicts Blindness and backstab immunity nullification for 12 seconds (the latter only if Blindness was successful) if a Save vs. Spell at +3 is failed. It can backstab with its natural weapon for double damage, which unlocks the possibility of draining Strength by 2 (Save vs. Death at -4, it can't kill). Dice size of the damage rolls of this weapon increase by +1 with each tier. The shadow also heals 1 HP each time it succeeds hitting a living target that isn't stoneskinned ✅
   - Only gains immunity to normal weapons when it becomes a "proper" Shadow at level 16. ✅
   - It also passively increases Hiding skill by 10 points of party members in its visual range. ✅
-  - Statistics: 5 STR (weapon is unaffected by STR) and INT, 18 DEX, and 10 for the rest at the outset, first tier. ✅
+  - Statistics: 5 STR (weapon is unaffected by STR) and INT, 17 DEX, and 10 for the rest at the outset, first tier. ✅
   - It's also immune to Maze and Imprisonment now (and every variation of these effects, e.g. Spiritual Lock, Trap the Soul, etc) ✅
   - The tiers: ✅
     - **Shadow Wisp** (3–9). It uses a translucent, blackened animation of a small air elemental. HP increase by 5 each level. They can cast Invisibility 10 ft., Shadow Evade, and Umbral Swap. ✅

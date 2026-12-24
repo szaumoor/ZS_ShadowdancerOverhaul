@@ -73,7 +73,7 @@ COPY_EXISTING ~zs#sds09.cre~ ~override/zs#sds10.cre~ // 2# Lesser Shadow
         INT_VAR
             name_tooltip=RESOLVE_STR_REF(@251) animation=0xe050 // lich_black
             health_plus=4 thac0_plus="-1" save_vs_all_plus="-2" ac_plus="-2"
-            level_1=10 level_2=10
+            level_1=10 level_2=10 dexterity_plus = 1
             magic_resist = 12
     END
     ADD_MEMORIZED_SPELL ~ZS#SDSF~ #0 innate // shadowstep
