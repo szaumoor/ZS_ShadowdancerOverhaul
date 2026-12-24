@@ -6,4 +6,4 @@ OUTER_SET zs_sd_selfconcealment_dr = "4"
 
 // normally a single use can be gained through HLA. Tweak that to your liking if that doesn't seem fair to you
 OUTER_SET zs_shadow_twin_max_uses          = "1"
-OUTER_SET zs_improved_shadow_pool_max_uses = "1"
+OUTER_SET zs_improved_shadow_pool_max_uses = "3"

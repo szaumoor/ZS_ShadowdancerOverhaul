@@ -67,8 +67,9 @@
 - **Shadow Shield** (HLA): Removed Mirror Image effect, as it already overlaps with the new ability **Silent Image** ✅
 - **Darkness**: Improved description. No longer affects celestials, dragons, and shadowdancers (vanilla or otherwise). Previously only fiends are undead were immune. ✅
 - Removed these abilities: Magic Missile, Shadow Fireball, Delayed Blast Shadow Fireball, Shadow Door, Invisibility, Melf's Acid Arrow. Rationale is that I'm no longer on board with giving them straightforward damaging spells (best for casters) and invisibility types are covered by **Shadow Evade**. The focus is now on control, evasion, and hiding ✅
+- Uses of Shadow Pool are now gained at level 5, 10, and 15. ✅
 - **Umbral Call** is now simply called **Improved Shadow Pool** and grants with it another use of the ability, and access to the same abilities as before: Mass Invisibility, and Shadow Shield. ✅
-- Added configuration option to be allowed to pick Improved Shadow Pool more than once (default), adding one more use each time ✅
+- Added configuration option to be allowed to pick Improved Shadow Pool more than once (3 default), adding one more use each time ✅
 
 ### Shadow Evade / Shadow Form (HLA)
 
