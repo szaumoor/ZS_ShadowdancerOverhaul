@@ -28,8 +28,9 @@ IF_EXISTS
 COPY_EXISTING ~spwish12.spl~ ~override~
               ~spdwd02.spl~  ~override~
               ~spcl907.spl~  ~override~
-    LPF CLONE_EFFECT INT_VAR match_opcode=321 STR_VAR match_resource="spcl907" resource="zs#sdl5a" END
-    LPF CLONE_EFFECT INT_VAR match_opcode=321 STR_VAR match_resource="spcl907" resource="spcl938" END
+    LPF CLONE_EFFECT INT_VAR match_opcode=86 opcode=321 parameter1=0 parameter2=0 timing=0 resist_dispel=0 STR_VAR resource="zs#sdl5a" insert="first" END
+    LPF CLONE_EFFECT INT_VAR match_opcode=86 opcode=321 parameter1 = 0 parameter2 = 0 timing = 0 resist_dispel = 0 STR_VAR resource="spcl938" insert="first" END
+IF_EXISTS
 
 DEFINE_PATCH_MACRO patch_file BEGIN
     LPF ALTER_EFF_FILE INT_VAR opcode=326 parameter2=139 parameter1=2**22 STR_VAR resource="zsseviv2" END
