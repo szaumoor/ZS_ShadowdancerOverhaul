@@ -88,8 +88,8 @@ ACTION_IF !VARIABLE_IS_SET zs_splprot BEGIN
     APPEND ~splprot.2da~ ~ZS_FIRERESIST_>=100%TAB%14%TAB%100%TAB%4~        UNLESS ~ZS_FIRERESIST_>=100~
     APPEND ~splprot.2da~ ~ZS_FIRERESIST_<128%TAB%14%TAB%128%TAB%2~         UNLESS ~ZS_FIRERESIST_<128~
 
-    APPEND ~splprot.2da~ ~ZS_ACIDRESIST_>=100%TAB%14%TAB%100%TAB%4~        UNLESS ~ZS_ACIDRESIST_>=100~
-    APPEND ~splprot.2da~ ~ZS_ACIDRESIST_<128%TAB%14%TAB%128%TAB%2~         UNLESS ~ZS_ACIDRESIST_<128~
+    APPEND ~splprot.2da~ ~ZS_ACIDRESIST_>=100%TAB%17%TAB%100%TAB%4~        UNLESS ~ZS_ACIDRESIST_>=100~
+    APPEND ~splprot.2da~ ~ZS_ACIDRESIST_<128%TAB%17%TAB%128%TAB%2~         UNLESS ~ZS_ACIDRESIST_<128~
 
     APPEND ~splprot.2da~ ~ZS_MAGICDAMAGERESIST_>=100%TAB%73%TAB%100%TAB%4~ UNLESS ~ZS_MAGICDAMAGERESIST_>=100~
     APPEND ~splprot.2da~ ~ZS_MAGICDAMAGERESIST_<128%TAB%73%TAB%128%TAB%2~  UNLESS ~ZS_MAGICDAMAGERESIST_<128~
@@ -186,19 +186,19 @@ ACTION_IF !VARIABLE_IS_SET zs_splprot BEGIN
                 ~zs_acidresist_<128~ = row
             END
 
-            ELSE PATCH_IF ~%stat%~ STR_EQ ~ZS_MAGICDAMAGERESIST>=100~     BEGIN
+            ELSE PATCH_IF ~%stat%~ STR_EQ ~ZS_MAGICDAMAGERESIST_>=100~     BEGIN
                 ~zs_magicdamageresist_>=100~ = row
             END
 
-            ELSE PATCH_IF ~%stat%~ STR_EQ ~ZS_MAGICDAMAGERESIST<128~      BEGIN
+            ELSE PATCH_IF ~%stat%~ STR_EQ ~ZS_MAGICDAMAGERESIST_<128~      BEGIN
                 ~zs_magicdamageresist_<128~ = row
             END
 
-            ELSE PATCH_IF ~%stat%~ STR_EQ ~ZS_POISONRESIST>=100~     BEGIN
+            ELSE PATCH_IF ~%stat%~ STR_EQ ~ZS_POISONRESIST_>=100~     BEGIN
                 ~zs_poisonresist_>=100~ = row
             END
 
-            ELSE PATCH_IF ~%stat%~ STR_EQ ~ZS_POISONRESIST<128~      BEGIN
+            ELSE PATCH_IF ~%stat%~ STR_EQ ~ZS_POISONRESIST_<128~      BEGIN
                 ~zs_poisonresist_<128~ = row
             END
 
