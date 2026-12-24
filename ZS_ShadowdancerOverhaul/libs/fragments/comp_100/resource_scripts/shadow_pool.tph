@@ -4,7 +4,7 @@ COPY_EXISTING ~zs#sdh06.spl~ ~override~ // Shadow Pool
 COPY_EXISTING ~zs#sdh11.spl~ ~override~ // Shadow Pool (improved)
     LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@2107) desc=RESOLVE_STR_REF(@21090) END
 
-COPY_EXISTING ~zs#sdhus.spl~ ~override~ // Shadow Pool (hla)
+COPY_EXISTING ~zs#sdhuu.spl~ ~override~ // Shadow Pool (hla)
     LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@2107) desc=RESOLVE_STR_REF(@2108) END
 
 LAF cd_clone_spell_bulk INT_VAR make_innate=1 STR_VAR source="spwi721" destination="zssdmsiv" END // mass invisibility copy
