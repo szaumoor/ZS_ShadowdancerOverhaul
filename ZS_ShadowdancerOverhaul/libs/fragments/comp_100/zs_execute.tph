@@ -9,7 +9,7 @@ COPY "%root%/abilities/hips"                       ~override~
      "%root%/abilities/summon_shadow/shadow_items" ~override~
      "%root%/abilities/summon_shadow/summon_spell" ~override~
      "%root%/abilities/shadow_leap"                ~override~
-     "%root%/hlas/one_with_shadow"                 ~override~
+     "%root%/hlas/one_with_dark"                 ~override~
      "%root%/hlas/improved_shadow_pool"            ~override~
      "%root%/hlas/self_concealment"                ~override~
      "%root%/hlas/shadow_dance"                    ~override~
