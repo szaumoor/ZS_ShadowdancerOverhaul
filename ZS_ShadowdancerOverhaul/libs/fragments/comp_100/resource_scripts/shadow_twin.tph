@@ -6,5 +6,5 @@ IF_EXISTS
 
 COPY_EXISTING ~simulacr.spl~ ~override~ // fixes issues in 2.6.6 of simulacra's, prevents Summon Shadow, Summon Shadowlord, and Shadow Twin in abilities
     LPF DELETE_EFFECT INT_VAR match_opcode = 144 END
-    LPF ADD_SPL_SELFEFF STR_VAR effects = ~op=172,res=zs#sdl4a;op=172,res=spcl936;op=172,res=zs#sdl4b~ END
+    LPF ADD_SPL_SELFEFF STR_VAR effects = ~op=172,res=zs#sdl4a;op=172,res=spcl936;op=172,res=zs#sdl6b~ END
 BUT_ONLY
