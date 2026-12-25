@@ -1,3 +1,15 @@
+OUTER_SET zs_shadow_twin_max_uses          = "1"
+OUTER_SET zs_improved_shadow_pool_max_uses = "3"
+
+ACTION_IF zs_shadow_twin_max_uses < 1 BEGIN
+    FAIL "Must choose a number of uses to Shadow Twin above 0"
+END
+
+ACTION_IF zs_improved_shadow_pool_max_uses < 1 BEGIN
+    FAIL "Must choose a number of uses to Improved Shadow Pool above 0"
+END
+
+
 ACTION_IF GAME_IS "iwdee" BEGIN
     OUTER_SPRINT bio @2
 END ELSE BEGIN
