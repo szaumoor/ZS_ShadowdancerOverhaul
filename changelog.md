@@ -55,7 +55,8 @@
   - 151–200: 95% chance of success ✅
   - 200–250: 99% chance of success ✅
   - 251+: 100% chance of success ✅
-- Made the sounds and visual effects of Hide in Plain Sight more obvious and distinct so it's easier to tell it has worked, due to the possibility it doesn't work sometimes ✅
+- Made the sounds and visual effects of H@1010 = ~Allow vanilla shadowdancers to use Rogue Rebalancing's HLA overhaul~
+ide in Plain Sight more obvious and distinct so it's easier to tell it has worked, due to the possibility it doesn't work sometimes ✅
 
 ### Shadow Call & Umbral Call (HLA)
 
@@ -78,7 +79,7 @@
 - Reduced baseline damage resistance of Shadow Evade to 12%, and the increments are now of 1% per level until 20% at level 13, maxing out at 20% ✅
 - Shadow Evade is now gained at level 6, and further uses are gained at levels 10 and 14 ✅
 - Shadow Evade and Shadow Form now grant immunity to backstabs for its duration. ✅
-- Shadow Evade now grants Improved Invisibility. If this invisibility is dispelled, all protections are dispelled with it. This ceases to be possible after level 10, when the shadowdancer becomes nigh undetectable through Shadow Haven. ✅
+- Shadow Evade now grants Improved Invisibility, which becomes undetectable through gaining the passive benefit Shadow Haven. ✅
 - Armor Class granted by Shadow Evade / Form no longer modifies base Armor Class, but the Armor Class vs. every damage type ✅
 - Shadow Form no longer replaces Shadow Evade. They both now reliably cancel each other out and remains as a backup damage resistance ability. As such there's no longer an HLA to replace the 3 uses of Shadow Evade with 3 uses of Shadow Form. ✅
 - Shadow Form duration is now doubled (1 turn) and increases in duration every four levels after level 20, until it reaches 15 rounds, matching Hardiness for warriors ✅
@@ -92,6 +93,8 @@
 - Shadebound doubles the offensive benefits of Shadowstep and Shadow Leap (see details on their section). For Shadow Leap it also guarantees the next attack is a backstab regardless of angle or invisibility, similar to the default state of Shadowstep. ✅
 
 ### Shadow Jumps
+
+Changelog line 97 should name Phantom Daze and One With The Dark. Shadebound unlocks Shadow Strike. One With The Dark strips backstab immunity on a critical hit. @131 omits the one-turn duration of the chosen effect. The automatic backstabs last only the first 10 seconds. Chilling Strike's blinded version rolls 2d6+1 per damage type, so only the dice double
 
 - Shadowstep bonuses no longer scale, and standardized to: +2 THAC0, +2 Damage, +10% critical hit chances, +1 Attack Minimum Damage, +5 Speed Factor, +50% movement Speed. Blink variant no longer provides movement speed briefly. The HLA Shadebound now *doubles* all these bonuses. It also now guarantees one backstab, instead of removing angle requirements. ✅
 - Shadowstep increases backstab multiplier by 1 while the backstab multiplier is less than 4x, giving a boost only in early game. This affects Shadows (see below) ✅
@@ -154,5 +157,9 @@
     - Blocks the first physical attack (stoneskin). Each Shadow tier adds another layer. ✅
     - +4 AC ✅
     - Added a +1 bonus to Saving Throws for the duration, stacking with Impr Invisibility ✅
-- Summoning them for the first time now acts somewhat like **Find Familiar**, in that you get the equivalent in HP bonus as what you get when you summon a familiar in BGEE or BG2EE. In BGEE, you get 6 HP, in BG2 you get 12, and in ToB, you get 24. This, however, entirely depends on level, and not what campaign you're playing, so if the shadow is summoned at levels 1-12, you get 6 HP, if it's summoned at levels 12-21 you get 6+6 HP, and at levels above 21, you get 6+6+12 HP. No penalties if the shadow dies though. It just gets sent back home. ✅
+- Summoning them for the first time now acts somewhat like **Find Familiar**, in that you get the equivalent in HP bonus as what you get when you summon a familiar in BGEE or BG2EE. In BGEE, you get 6 HP, in BG2 you get 12, and in ToB, you get 24. This, however, entirely depends on level, and not what campaign you're playing, so if the shadow is summoned at levels 1-12, you get 6 HP, if it's summoned at levels 13-21 you get 6+6 HP, and at levels above 21, you get 6+6+12 HP. No penalties if the shadow dies though. It just gets sent back home. ✅
 - As a consequence, the shadowdancer can no longer Find Familiar by any means. ✅
+
+### Other stuff
+
+- Removed Spirit Form component as I don't want to maintain it, and a mod to overhaul the Shaman is in the works anyway.
