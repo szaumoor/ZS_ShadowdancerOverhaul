@@ -30,7 +30,7 @@
 
 - Stealthy bonus +5 bonus now applies every odd level, instead of every three levels which was a bit stingy. This applies 19 times until level 40, which means hiding skills get by the end a 95 point increase. ✅
 - Stealthy initial bonus reduced to +15 ✅
-- Slippery Mind is now gained at level 7 instead of at level 1 ✅
+- Slippery Mind is now gained at level 7 instead of at level 1 and now grants only +1 to saves vs. enchantment and illusion ✅
 - Slippery Mind's chances to *attempt* to resist mind-affecting states now scale by 10% at levels 12 and every seventh level thereafter until 100% at level 40. ✅
 - Inspired by Pathfinder, Infravision passive now grants a minor +5 Find Traps bonus if the race selected already has Infravision (i.e. anything other than human or halfling). This is an alternate to "extending" the range of darkvision. Effectively this means all races except humans and halflings get this. ✅
 - Shadow Haven no longer provides combat bonuses when fighting "shadow" creatures ✅
