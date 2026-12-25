@@ -86,7 +86,7 @@ This spell does not break invisibility.~
 @5 = ~Phantom Daze~
 @6 = ~Phantom Daze
 
-The shadowdancer may attempt to cloud a creature's mind with illusory shadows. The target must Save vs. Spell or become dazed for 5 rounds. While dazed, the victim is rooted on the spot and unable to fight back, as if they were feebleminded. Their Dexterity is reduced to 6 unless already lower, and they take 10% additional damage from all sources to which they are not immune. Any immunity to backstabs and sneak attacks is also suppressed. However, each time the victim is struck, they have a 85% chance to Save vs. Spell at +2 to break free from the daze.
+The shadowdancer may attempt to cloud a creature's mind with illusory shadows. The target must Save vs. Spell or become dazed for 5 rounds. While dazed, the victim is rooted on the spot and unable to fight back, as if they were feebleminded. Their Dexterity is reduced to 6 unless already lower, the Armor Class is reduced by 4, and they take 10% additional damage from all sources to which they are not immune. Any immunity to backstabs and sneak attacks is also suppressed. However, each time the victim is struck, they have a 85% chance to Save vs. Spell at +2 to break free from the daze.
 
 For every 10 levels of the shadowdancer, this chance to save decreases by 15%, and the saving throw penalty increases by 1. Finally, it has no effect on creatures that are under the effects of True Sight, constructs, and those that can see through illusions, such as dragons and demons.~
 
@@ -198,7 +198,7 @@ The shadowdancer may infuse <PRO_HISHER> attacks with energy from the shadow, in
 
 – Enervating: Each backstab forces the target to make a Save vs. Death at -2 or have <PRO_HISHER> Strength and movement rate halved for 8 rounds. If the target is already enervated, the backstab instead imposes a -5 penalty to THAC0, a -2 penalty to Armor Class, a -1 penalty to Saving Throws, and causes the target to deal minimum damage with physical attacks. These secondary effects end when the first enervation expires and the target may not be affected again during that time.
 
-Lastly, Shadow Strike's variations do not stack; each new application replaces the previous one. Failing to pick one variant of the spell will consume the ability and do nothing.
+Lastly, Shadow Strike's variations do not stack; each new application replaces the previous one. Failing to pick one variant of the spell will consume the ability and do nothing. Otherwise, the full effect will last 1 turn.
 
 Requirements: Shadebound~
 
@@ -218,7 +218,7 @@ Requirements: Shadowdancer only~
 @2101 = ~Shadow Pool
 This skill allows the shadowdancer to draw energy from the Plane of Shadow to shape it into the active abilities they know at their level, as well as the following:
 
-PHANTOM DAZE: Cloud a creature's mind with illusory shadows. The target must Save vs. Spell or become dazed for 5 rounds, becoming rooted on the spot and unable to fight back. Their Dexterity is reduced to 6 unless already lower, and they take 10% additional damage from all sources to which they are not immune. Any immunity to backstabs and sneak attacks is also suppressed. However, each time the victim is struck, they have a 85% chance to Save vs. Spell at +2 to break free from the daze.
+PHANTOM DAZE: Cloud a creature's mind with illusory shadows. The target must Save vs. Spell or become dazed for 5 rounds, becoming rooted on the spot and unable to fight back. Their Dexterity is reduced to 6 unless already lower, their Armor Class is reduced by 4, and they take 10% additional damage from all sources to which they are not immune. Any immunity to backstabs and sneak attacks is also suppressed. However, each time the victim is struck, they have a 85% chance to Save vs. Spell at +2 to break free from the daze.
 
 For every 10 levels of the shadowdancer, this chance to save decreases by 15%, and the saving throw penalty increases by 1. Finally, it has no effect on creatures that are under the effects of True Sight, constructs, and those that can see through illusions, such as dragons and demons.
 
@@ -250,7 +250,7 @@ Requirements: Shadowdancer only~
 @21090 = ~Shadow Pool
 This skill allows the shadowdancer to draw substantial energy from the Demiplane of Shadow to conjure a semi-real duplicate of a selection of spells, cast at half <PRO_HISHER> level. The following abilities are available:
 
-PHANTOM DAZE: Cloud a creature's mind with illusory shadows. The target must Save vs. Spell or become dazed for 5 rounds, becoming rooted on the spot and unable to fight back. Their Dexterity is reduced to 6 unless already lower, and they take 10% additional damage from all sources to which they are not immune. Any immunity to backstabs and sneak attacks is also suppressed. However, each time the victim is struck, they have a 85% chance to Save vs. Spell at +2 to break free from the daze.
+PHANTOM DAZE: Cloud a creature's mind with illusory shadows. The target must Save vs. Spell or become dazed for 5 rounds, becoming rooted on the spot and unable to fight back. Their Dexterity is reduced to 6 unless already lower, their Armor Class is reduced by 4, and they take 10% additional damage from all sources to which they are not immune. Any immunity to backstabs and sneak attacks is also suppressed. However, each time the victim is struck, they have a 85% chance to Save vs. Spell at +2 to break free from the daze.
 
 For every 10 levels of the shadowdancer, this chance to save decreases by 15%, and the saving throw penalty increases by 1. Finally, it has no effect on creatures that are under the effects of True Sight, constructs, and those that can see through illusions, such as dragons and demons.
 
@@ -285,7 +285,7 @@ Duration: 1 turn
 Casting Time: Instant
 Area of Effect: The caster
 
-The shadowdancer cloaks <PRO_HIMHER>self in shadow, becoming harder to hit. While this effect lasts, <PRO_HESHE> gains immunity to backstabs, +2 Armor Class vs. every damage type, Improved Invisibility, and 13% damage resistance. At levels 9 and 13, Armor Class bonus improves by +1 and damage resistance increases by 3% and 4%, respectively. This ability cannot be dispelled.
+The shadowdancer cloaks <PRO_HIMHER>self in shadow, becoming harder to hit. While this effect lasts, <PRO_HESHE> gains immunity to backstabs, +1 Armor Class vs. every damage type, Improved Invisibility, and 12% damage resistance. Every level thereafter, damage resistance increases by 1%, up to a total of 20%. Whenever a new use of Shadow Evade is gained, the Armor Class bonuses also increase by 1. This ability cannot be magically dispelled.
 
 This ability does not stack with similar abilities such as Hardiness, Defensive Stance, Spirit Form, and Shadow Form.~
 
@@ -322,15 +322,15 @@ Create an area of impenetrable darkness. Neither normal nor magical light works 
 // END OF SHADOWDANCER SPELLS
 
 // SUMMON SHADOW DIALOG
-@100 = ~Your shadowy companion slowly turns to look at you with its formless eyes. A cold, emotionless voice rings clearly in your mind: "Greetings, my <PRO_LADYLORD>. What is it you command?"~
+@100 = ~Your shadow companion turns to look at you with its formless eyes. A cold, emotionless voice rings clearly in your mind: "Greetings, my <PRO_LADYLORD>. What is it you command?"~
 @101 = ~Attack enemies as soon as you see them.~
 @102 = ~Do not attack enemies unless they attack you first.~
 @103 = ~Do not attack enemies unless they attack me first.~
 @104 = ~Do not attack or react in any way, only follow my direct orders.~
 @105 = ~Actually, what you're doing right now is fine, carry on.~
-@106 = ~Your shadowy companion slowly turns to look at you with its formless eyes and stares at you, awaiting orders. A voice says in your mind: "Yes, my <PRO_LADYLORD>?"~
+@106 = ~Your shadow companion turns to look at you with its formless eyes and stares at you, awaiting orders. A voice says in your mind: "Yes, my <PRO_LADYLORD>?"~
 @107 = ~The voice says: "As you say, my <PRO_LADYLORD>".~ // order
-// @108 = ~The shade ignores your attempts to communicate with it.~ // no way of detecting "owner" for now
+@108 = ~(The shadow ignores your attempts to communicate with it. Looks like only their original summoner will capture their attention).~
 // END SUMMON SHADOW DIALOG
 
 // SUMMONED SHADOW STR
@@ -346,7 +346,7 @@ Additionally, much like the touch of a shadow, this ability can drain 4 points o
 
 Once per 5 rounds, the shadow can teleport through a Shadowstep, with the exact same effects as the shadowdancer's Blink variant of the ability.~
 
-@208 = ~Shadow Evade~
+@208 = ~Shadow Evade~ // summoned shadow version
 @209 = ~Shadow Evade
 
 The shade envelops itself in shadowstuff, which protects it in the following way:
@@ -418,7 +418,6 @@ Requirements: Shadowdancer only~
 
 // INSTALLER TEXT
 @1000 = ~Install the overhauled Shadowdancer kit~
-@1005 = ~Make Spirit Form mirror Shadow Form's benefits~
 @1010 = ~Allow vanilla shadowdancers to use Rogue Rebalancing's HLA overhaul~
 // END INSTALLER TEXT
 
@@ -430,12 +429,6 @@ STATISTICS:
 Charge abilities:
 – Shadowstep 3 times per day, cast at character level
   Special: The user steps through the shadows as per the shadowdancer ability of the same name, gaining offensive benefits that allow them to strike harder, and defensive benefits that also allows them to evade any effect that forces a Saving Throw, for a very brief time.
-
-– Shadow Door twice per day, cast at character level
-  Special: Creates the illusion of a door which permits the user to appear to step through this "door" and disappear. In reality, <PRO_HESHE> has darted aside and can flee, totally invisible (as per the Improved Invisibility spell), for the spell's duration.
-
-– Shadow Evade once per day, cast at character level
-  Special: User cloaks themselves in shadow for 1 turn, gaining a +2 bonus to Armor Class vs. every damage type, universal damage resistance, and immunity to backstabs. During this time, <PRO_HESHE> is also under the effects of Improved Invisibility. No effect if the user isn't a thief, a Dark Moon Monk, or a Stalker.
 
 Weight: 2~
 
