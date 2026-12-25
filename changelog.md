@@ -9,6 +9,7 @@
 - Ensured Beshadowed Form by shadows do in fact activate the cooldown regardless of whether they're interrupted or not ✅
 - Fixed Shadow Shield preventing the string "Petrified" despite not protecting from Petrification but only "regular" death magic effects and other instant death effects ✅
 - Shadow Leap's minor defensive bonuses are no longer lost when unlocking Shadebound HLA ✅
+- Shadow Swap's cooldown could be dispellable at a certain level ✅
 
 ## Modifications
 
