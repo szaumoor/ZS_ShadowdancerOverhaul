@@ -433,15 +433,6 @@ Charge abilities:
 
 Weight: 2~
 
-// OTHER TWEAKS
-@6000 = ~Spirit Form
-Duration: 1 turn plus 1 round per 4 levels from level 20
-Casting Time: Instant
-Area of Effect: The caster
-
-The shaman slips into a space between the spirit world and the material plane, becoming partially incorporeal. For its duration, the shaman regenerates 1 Hit Point per second, gains +4 Armor Class, +4 to all Saving Throws, Improved Invisibility, and 40% damage resistance.
-
-The shaman also cannot be detected by divination spells until <PRO_HESHE> partially reveals <PRO_HIMHER>self by taking offensive actions, or until the effect ends. This does not prevent creatures that naturally see through invisibility from detecting the shaman.~
 
 // COMPONENT RESTRICTIONS
 @10000 = ~This component is only available in IWDEE, BGEE, BG2EE, and EET~
