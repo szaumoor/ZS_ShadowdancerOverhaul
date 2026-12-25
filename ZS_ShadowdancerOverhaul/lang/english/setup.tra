@@ -216,23 +216,21 @@ Requirements: Shadowdancer only~
 
 @2100 = ~Shadow Pool~
 @2101 = ~Shadow Pool
-This skill allows the shadowdancer to draw energy from the Demiplane of Shadow to create a semi-real duplicate of a selection of spells, cast at half <PRO_HISHER> level.
+This skill allows the shadowdancer to draw energy from the Plane of Shadow to shape it into the active abilities they know at their level, as well as the following:
 
-At level 3, uses may be spent on Shadowstep, as well as the abilities Phantom Daze and Silent Image:
+PHANTOM DAZE: Cloud a creature's mind with illusory shadows. The target must Save vs. Spell or become dazed for 5 rounds, becoming rooted on the spot and unable to fight back. Their Dexterity is reduced to 6 unless already lower, and they take 10% additional damage from all sources to which they are not immune. Any immunity to backstabs and sneak attacks is also suppressed. However, each time the victim is struck, they have a 85% chance to Save vs. Spell at +2 to break free from the daze.
 
-PHANTOM DAZE: Conjures shadowy illusions to disorient an enemy. On a failed Save vs. Spell, the target suffers fear, berserk, blindness, or confusion for 1 round. For the next 4 rounds, it gets a new save each round, but may still succumb. For 5 rounds, it also suffers 25% spell failure and loses immunity to backstabs. The save penalty improves by 1 at level 8 and every 6 levels thereafter, to a maximum of -4. At level 12, the effect spreads to nearby enemies. At level 14, it also causes 10% physical damage vulnerability and a -4 Armor Class penalty. At level 17, blindness always applies. This spell has no effect on creatures with Intelligence 18 or higher, or on those able to see through illusions. It ignores Magic Resistance and dispelling effects, though True Sight prevents its effects.
+For every 10 levels of the shadowdancer, this chance to save decreases by 15%, and the saving throw penalty increases by 1. Finally, it has no effect on creatures that are under the effects of True Sight, constructs, and those that can see through illusions, such as dragons and demons.
 
-SILENT IMAGE: Lull all creatures in a 15-ft. area of effect around the point of impact into a comatose slumber. Targets with more than 4 HD are unaffected.
+SILENT IMAGE: Create visual illusions that allows the shadowdancer to create one illusory duplicate of <PRO_HISHER>self for 1 round per level, which mimics <PRO_HISHER> every movement. This confuses the enemies, giving their hits a 50% chance of missing the shadowdancer. Every 3 levels of the shadowdancer, <PRO_HESHE> can create one additional image (up to 8), which further increases the chances the enemy hits an illusion instead of the shadowdancer. This is considered a magical illusion effect and may be dispelled.
 
-At level 6, uses of Shadow Pool can be spent also on Shadow Evade.
-At level 12, access to the spell Silence is gained:
+At level 10, access to the spell Darkness is gained:
 
-SILENCE:
+DARKNESS: Pull a mass of magical darkness over a 15-ft. area, blinding anyone inside as long as they remain there. After leaving the area, the victim may remain blinded for up to 1 round. No effect on celestials, fiends, undead, and shadowdancers.
 
+Finally, at level 15, Silence is added to the repertoire:
 
-Finally, at level 18, Darkness is added to the repertoire:
-
-DARKNESS:~
+SILENCE: The shadowdancer creates an 15 ft. radius area of complete silence. Each creature in the area must make a Saving Throw vs. Spell; if the save is failed then they are silenced for the duration of the spell. Note that this spell does not continue to affect the area after being cast; only those in the area at the time of the casting are affected by the silence. The shadowdancer is never affected by <PRO_HISHER> own Silence ability. Each tenth level, the saving throw penalty to resist this ability increases by 1.~
 
 
 // improved shadow pool HLA, formerly Umbral Swap
@@ -252,9 +250,15 @@ Requirements: Shadowdancer only~
 @21090 = ~Shadow Pool
 This skill allows the shadowdancer to draw substantial energy from the Demiplane of Shadow to conjure a semi-real duplicate of a selection of spells, cast at half <PRO_HISHER> level. The following abilities are available:
 
-PHANTOM DAZE:
-SILENT IMAGE:
-DARKNESS: Pull a mass of magical darkness over a 15-ft. area, blinding anyone inside as long as they remain there. After leaving the area, the victim may remain blinded for up to 1 round.
+PHANTOM DAZE: Cloud a creature's mind with illusory shadows. The target must Save vs. Spell or become dazed for 5 rounds, becoming rooted on the spot and unable to fight back. Their Dexterity is reduced to 6 unless already lower, and they take 10% additional damage from all sources to which they are not immune. Any immunity to backstabs and sneak attacks is also suppressed. However, each time the victim is struck, they have a 85% chance to Save vs. Spell at +2 to break free from the daze.
+
+For every 10 levels of the shadowdancer, this chance to save decreases by 15%, and the saving throw penalty increases by 1. Finally, it has no effect on creatures that are under the effects of True Sight, constructs, and those that can see through illusions, such as dragons and demons.
+
+SILENT IMAGE: Create visual illusions that allows the shadowdancer to create one illusory duplicate of <PRO_HISHER>self for 1 round per level, which mimics <PRO_HISHER> every movement. This confuses the enemies, giving their hits a 50% chance of missing the shadowdancer. Every 3 levels of the shadowdancer, <PRO_HESHE> can create one additional image (up to 8), which further increases the chances the enemy hits an illusion instead of the shadowdancer. This is considered a magical illusion effect and may be dispelled.
+
+DARKNESS: Pull a mass of magical darkness over a 15-ft. area, blinding anyone inside as long as they remain there. After leaving the area, the victim may remain blinded for up to 1 round. No effect on celestials, fiends, undead, and shadowdancers.
+
+SILENCE: The shadowdancer creates an 15 ft. radius area of complete silence. Each creature in the area must make a Saving Throw vs. Spell; if the save is failed then they are silenced for the duration of the spell. Note that this spell does not continue to affect the area after being cast; only those in the area at the time of the casting are affected by the silence. The shadowdancer is never affected by <PRO_HISHER> own Silence ability. Each tenth level, the saving throw penalty to resist this ability increases by 1.
 
 SHADOW SHIELD: For 2 turns, the shadowdancer is cloaked in a mantle of shifting shadows that blocks the first 5 physical attacks (as if they had Stoneskin), grants Blur (+3 Armor Class, +1 Saving Throws), as well as immunity to necromancy, level drain, instant-death effects, as well as a +20 bonus to Hide in Shadows and Move Silently. This spell can be dispelled by Dispel Magic, but not by True Sight.
 
