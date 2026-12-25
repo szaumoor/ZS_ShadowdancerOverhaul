@@ -8,6 +8,7 @@
 - Reduced the potential (unintended) cheese for people that use this kit with Argent77 multiclass kit mod and try to stack Shadow Evade or Shadow Form with Hardiness or Defensive Stance, such that they can never work together. You're in a lactose-intolerant diet with me to the extent that I can help it. I'm not sorry. As such, none of those abilities will allow the others to work concurrently. ✅
 - Ensured Beshadowed Form by shadows do in fact activate the cooldown regardless of whether they're interrupted or not ✅
 - Fixed Shadow Shield preventing the string "Petrified" despite not protecting from Petrification but only "regular" death magic effects and other instant death effects ✅
+- Shadow Leap's minor defensive bonuses are no longer lost when unlocking Shadebound HLA ✅
 
 ## Modifications
 
@@ -95,6 +96,7 @@
 - Shadowstep bonuses no longer scale, and standardized to: +2 THAC0, +2 Damage, +10% critical hit chances, +1 Attack Minimum Damage, +5 Speed Factor, +50% movement Speed. Blink variant no longer provides movement speed briefly. The HLA Shadebound now *doubles* all these bonuses. It also now guarantees one backstab, instead of removing angle requirements. ✅
 - Shadowstep increases backstab multiplier by 1 while the backstab multiplier is less than 4x, giving a boost only in early game. This affects Shadows (see below) ✅
 - Shadow Leap now grants half of the combat bonuses of Shadowstep: +1 THAC0, +1 Damage, +5% Critical Hit Chances, +2 Speed Factor (rounded down) and allows the next backstab to be performed in any angle (but requiring invisibility). The HLA Shadebound now *doubles* all these bonuses and removes also the angle requirements for the next backstab when cast. It's also castable once per 5 rounds instead of once per turn, and forces enemies to change targets as a downstream effect of a very brief effect that makes it impossible to target the shadowdancer directly. ✅
+- Shadow Leap's brief bonus is now 4 seconds instead of 6, mirroring Shadowstep (Blink) ✅
 - Added improved and more unique animation for Shadowstep (Blink) ✅
 - Shadowstep now briefly prevents death by direct damage for an instant after the teleportation (or movement through SP) is over. In practical terms it means that for about 1 second after it, their current health cannot go below 1. The timing is tight but it could save them, for example, when facing an inevitable imminent highly damaging effect, especially if it's directly targeted at them. This however does not include instant death effects that do not permit a saving throw such as Power Word Kill. ✅
 
