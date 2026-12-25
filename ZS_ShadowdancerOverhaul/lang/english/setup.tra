@@ -14,7 +14,7 @@ SHADOWSTEP: The first variation of this ability, Planeshift, allows the shadowda
 
 – May cast Shadow Leap once per 5 rounds.
 
-SHADOW LEAP: Slide through the shadows faster than the eye can follow, forcing enemies to change targets, and allowing the shadowdancer to backstab from any angle as long as they're invisible, gaining a +1 bonus to damage, THAC0, Saving Throws, and critical hit rolls, and a +2 bonus to Armor Class and Speed Factor for 1 round.
+SHADOW LEAP: Slide through the shadows faster than the eye can follow, forcing enemies to change targets, and allowing the shadowdancer to backstab from any angle as long as they're invisible, gaining a +1 bonus to damage, THAC0, Saving Throws, and critical hit rolls, and a +2 bonus to Armor Class and Speed Factor for 4 seconds.
 
 – At level 3, <PRO_HESHE> may cast Summon Shadow once per day.
 
@@ -306,10 +306,8 @@ Step through the shadows, teleporting a short distance. Unlike Shadowstep, this 
 – Saving Throws: +1
 – Weapon Speed Factor: -2
 – Critical Hit Chance: +5%
-– Cannot critically miss
 – Next backstab can be done from any angle, but still require invisibility
-– Enemies are immediately forced to change targets, even if not invisible
-– Immunity to death by direct damage for a split second
+– Enemies are momentarily forced to stop targeting them
 
 Note that these effects do not stack with themselves and will not be granted either if the benefits of Shadowstep are active at the time of the casting. The entire effect is consumed on the first successful attack made against an enemy, if such an attack is made before the round ends.~
 
