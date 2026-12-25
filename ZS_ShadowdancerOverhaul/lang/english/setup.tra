@@ -233,7 +233,8 @@ Finally, at level 15, Silence is added to the repertoire:
 SILENCE: The shadowdancer creates an 15 ft. radius area of complete silence. Each creature in the area must make a Saving Throw vs. Spell; if the save is failed then they are silenced for the duration of the spell. Note that this spell does not continue to affect the area after being cast; only those in the area at the time of the casting are affected by the silence. The shadowdancer is never affected by <PRO_HISHER> own Silence ability. Each tenth level, the saving throw penalty to resist this ability increases by 1.~
 
 
-// improved shadow pool HLA, formerly Umbral Swap
+// improved shadow pool HLA, formerly Umbral Call
+@2107 = ~Improved Shadow Pool~
 @2108 = ~Improved Shadow Pool
 
 This skill allows the shadowdancer to upgrade <PRO_HISHER> Shadow Pool, granting one additional use of the ability and the following shapes:
