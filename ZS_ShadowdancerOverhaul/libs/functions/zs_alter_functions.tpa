@@ -912,26 +912,26 @@ INT_VAR
     level_3_plus        = 0
 
     /////
-    strength            = "-1"
-    strength_plus       = "-1"
+    strength            = 0
+    strength_plus       = 0
 
-    strength_ex         = "-1"
-    strength_ex_plus    = "-1"
+    strength_ex         = 0
+    strength_ex_plus    = 0
 
-    dexterity = "-1"
-    dexterity_plus = "-1"
+    dexterity      = 0
+    dexterity_plus = 0
 
-    constitution = "-1"
-    constitution_plus = "-1"
+    constitution      = 0
+    constitution_plus = 0
 
-    intelligence = "-1"
-    intelligence_plus = "-1"
+    intelligence      = 0
+    intelligence_plus = 0
 
-    wisdom = "-1"
-    wisdom_plus = "-1"
+    wisdom      = 0
+    wisdom_plus = 0
 
-    charisma = "-1"
-    charisma_plus = "-1"
+    charisma      = 0
+    charisma_plus = 0
 
     /////
     parse_warnings = 1
@@ -1406,6 +1406,14 @@ BEGIN
 
     PATCH_IF level_3_plus != 0 BEGIN
         WRITE_BYTE 0x236 (THIS + level_3_plus)
+    END
+
+    PATCH_IF dexterity > 0 AND dexterity <= 25 BEGIN
+        WRITE_BYTE 0x23c dexterity
+    END
+
+    PATCH_IF dexterity_plus > 0 BEGIN
+        WRITE_BYTE 0x23c (THIS + dexterity_plus)
     END
 
     PATCH_IF VARIABLE_IS_SET "class_script" AND NOT "%class_script%" STR_EQ "none" BEGIN

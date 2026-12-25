@@ -9,7 +9,7 @@ COPY_EXISTING ~ea10.ini~ ~override~
 ///// SUMON SHADOW SPELL \\\\\
 COPY_EXISTING ~zs#sdl4a.spl~ ~override~ // Summon Shadow; generate levels (I refuse to do it manually)
     LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@7) desc=RESOLVE_STR_REF(@8) END
-    LPF ~CD_EXTEND-O-MATIC~ INT_VAR step_dur=0 min_lev_alt=3 level_cap=27 END
+    LPF ~CD_EXTEND-O-MATIC~ INT_VAR step_dur=0 base_dur = 2400 min_lev_alt=3 level_cap=27 END
 
     FOR ( i=1; i<(SHORT_AT 0x68); ++i ) BEGIN
         SET level = i+3
@@ -32,7 +32,7 @@ COPY_EXISTING ~zs#sdl4a.spl~ ~override~ // Summon Shadow; generate levels (I ref
 
 COPY_EXISTING ~zs#sdl6b.spl~ ~override~ // Summon Shadowlord
     LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@700000) desc=RESOLVE_STR_REF(@700002) END
-    LPF ~CD_EXTEND-O-MATIC~ INT_VAR step_dur=0 min_lev_alt=28 level_cap=50 END
+    LPF ~CD_EXTEND-O-MATIC~ INT_VAR step_dur=0 base_dur = 2400 min_lev_alt=28 level_cap=50 END
 
     FOR ( i=1; i<(SHORT_AT 0x68); ++i ) BEGIN
         SET level = i+28
