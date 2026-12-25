@@ -25,7 +25,7 @@ COPY_EXISTING ~zs#sdl4a.spl~ ~override~ // Summon Shadow; generate levels (I ref
                 LPF CLONE_EFFECT INT_VAR match_opcode=146 header=i STR_VAR resource="zssdshp1" END
             END ELSE BEGIN
                 LPF CLONE_EFFECT INT_VAR match_opcode=146 header=i STR_VAR resource="zssdshp1" END
-                LPF CLONE_EFFECT INT_VAR match_opcode=146 header=i STR_VAR match_resource="zssdshp2" resource="zssdshp2" END
+                LPF CLONE_EFFECT INT_VAR match_opcode=146 header=i STR_VAR match_resource="zssdshp1" resource="zssdshp2" END
             END
         END
     END

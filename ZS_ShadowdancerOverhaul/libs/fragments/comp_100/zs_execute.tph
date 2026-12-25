@@ -13,7 +13,7 @@ COPY "%root%/abilities/hips"                       ~override~
      "%root%/hlas/improved_shadow_pool"            ~override~
      "%root%/hlas/self_concealment"                ~override~
      "%root%/hlas/shadow_dance"                    ~override~
-     "%root%/hlas/fell_strike"                     ~override~
+     "%root%/hlas/shadow_strike"                     ~override~
      "%root%/hlas/summon_shadowlord"               ~override~
      "%root%/hlas/shadebound"                      ~override~
      "%root%/hlas/shadow_form"                     ~override~
