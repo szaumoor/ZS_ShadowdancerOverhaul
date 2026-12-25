@@ -27,7 +27,7 @@ COPY_EXISTING ~zssdmrig.spl~ ~override~ // Silent Image, copy of Mirror Image
     LPF ALTER_EFFECT_EX
         INT_VAR match_opcode = 159
         STR_VAR
-          duration_ex = "( o_duration >= 18 )"
+          match_duration_ex = "( o_duration >= 18 )"
           parameter1_ex="( THIS + ( o_duration / 18 ) )" // rough math to manually add mirror image num
     END
 
