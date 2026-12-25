@@ -1,3 +1,36 @@
 COPY_EXISTING ~zs#sdl3a.spl~ ~override~ // Phantom Daze
     LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@5) desc=RESOLVE_STR_REF(@6) END
     LPF ALTER_HEADER INT_VAR projectile = IDS_OF_SYMBOL(projectl Sparkle_Black) END
+
+// debuffs if not immune already
+COPY_EXISTING ~zs#sdl3c.spl~ ~override~ // slashing debuff
+    LPF ALTER_EFFECT INT_VAR match_opcode=318 parameter2 = ~%zs_slashing_immunity%~ END
+
+COPY_EXISTING ~zs#sdl3d.spl~ ~override~ // crushing debuff
+    LPF ALTER_EFFECT INT_VAR match_opcode=318 parameter2 = ~%zs_crushing_immunity%~ END
+
+COPY_EXISTING ~zs#sdl3e.spl~ ~override~ // piercing debuff
+    LPF ALTER_EFFECT INT_VAR match_opcode=318 parameter2 = ~%zs_piercing_immunity%~ END
+
+COPY_EXISTING ~zs#sdl3f.spl~ ~override~ // missile debuff
+    LPF ALTER_EFFECT INT_VAR match_opcode=318 parameter2 = ~%zs_missile_immunity%~ END
+
+COPY_EXISTING ~zs#sdl3g.spl~ ~override~ // acid debuff
+    LPF ALTER_EFFECT INT_VAR match_opcode=318 parameter2 = ~%zs_acid_immunity%~ END
+
+COPY_EXISTING ~zs#sdl3h.spl~ ~override~ // cold debuff
+    LPF ALTER_EFFECT INT_VAR match_opcode=318 parameter2 = ~%zs_cold_immunity%~ END
+
+COPY_EXISTING ~zs#sdl3i.spl~ ~override~ // electricity debuff
+    LPF ALTER_EFFECT INT_VAR match_opcode=318 parameter2 = ~%zs_electric_immunity%~ END
+
+COPY_EXISTING ~zs#sdl3j.spl~ ~override~ // fire debuff
+    LPF ALTER_EFFECT INT_VAR match_opcode=318 parameter2 = ~%zs_fire_immunity%~ END
+
+COPY_EXISTING ~zs#sdl3k.spl~ ~override~ // magic damage debuff
+    LPF ALTER_EFFECT INT_VAR match_opcode=318 parameter2 = ~%zs_magicdamage_immunity%~ END
+
+COPY_EXISTING ~zs#sdl3l.spl~ ~override~ // poison damage debuff
+    LPF ALTER_EFFECT INT_VAR match_opcode=318 parameter2 = ~%zs_poison_immunity%~ END
+
+
