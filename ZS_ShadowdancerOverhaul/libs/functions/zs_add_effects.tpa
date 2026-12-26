@@ -221,6 +221,8 @@ INT_VAR
     sbonus = 0
     tgt    = 2
     spec   = 0
+    pro1   = 0
+    pro2   = 0
 STR_VAR
     res     = ""
     effects = ""
@@ -243,6 +245,8 @@ BEGIN
             def_savetype      = stype
             def_savebonus     = sbonus
             def_special       = spec
+            def_probability1  = pro1
+            def_probability2  = pro2
         STR_VAR
             def_resource  = ~%res%~
             function_name = ~ADD_SPELL_EFFECT~
