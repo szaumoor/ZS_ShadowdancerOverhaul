@@ -56,8 +56,7 @@
   - 151–200: 95% chance of success ✅
   - 200–250: 99% chance of success ✅
   - 251+: 100% chance of success ✅
-- Made the sounds and visual effects of H@1010 = ~Allow vanilla shadowdancers to use Rogue Rebalancing's HLA overhaul~
-ide in Plain Sight more obvious and distinct so it's easier to tell it has worked, due to the possibility it doesn't work sometimes ✅
+- Made the sounds and visual effects of Hide in Plain Sight more obvious and distinct so it's easier to tell it has worked, due to the possibility it doesn't work sometimes ✅
 
 ### Shadow Call & Umbral Call (HLA)
 
@@ -95,8 +94,6 @@ ide in Plain Sight more obvious and distinct so it's easier to tell it has worke
 
 ### Shadow Jumps
 
-Changelog line 97 should name Phantom Daze and One With The Dark. Shadebound unlocks Shadow Strike. One With The Dark strips backstab immunity on a critical hit. @131 omits the one-turn duration of the chosen effect. The automatic backstabs last only the first 10 seconds. Chilling Strike's blinded version rolls 2d6+1 per damage type, so only the dice double
-
 - Shadowstep bonuses no longer scale, and standardized to: +2 THAC0, +2 Damage, +10% critical hit chances, +1 Attack Minimum Damage, +5 Speed Factor, +50% movement Speed. Blink variant no longer provides movement speed briefly. The HLA Shadebound now *doubles* all these bonuses. It also now guarantees one backstab, instead of removing angle requirements. ✅
 - Shadowstep increases backstab multiplier by 1 while the backstab multiplier is less than 4x, giving a boost only in early game. This affects Shadows (see below) ✅
 - Shadow Leap now grants half of the combat bonuses of Shadowstep: +1 THAC0, +1 Damage, +5% Critical Hit Chances, +2 Speed Factor (rounded down) and allows the next backstab to be performed in any angle (but requiring invisibility). The HLA Shadebound now *doubles* all these bonuses and removes also the angle requirements for the next backstab when cast. It's also castable once per 5 rounds instead of once per turn, and forces enemies to change targets as a downstream effect of a very brief effect that makes it impossible to target the shadowdancer directly. ✅
@@ -109,8 +106,9 @@ Changelog line 97 should name Phantom Daze and One With The Dark. Shadebound unl
 - Renamed to Shadow Strike ✅
 - This HLA now completely **replaces Assassination**, providing 10 seconds of automatic backstabs instead of maximum damage, on top of the usual backstab effects for 1 turn. ✅
 - It no longer boosts critical hit chances. ✅
-- It also does not provide with the means to remove backstab immunity. The shadowdancer already have **three** ways to do that: **Phantasmal Daze**, **shadow summon attacks**, and **Shadebound** (critical hits remove it temporarily) ✅
+- It also does not provide with the means to remove backstab immunity. The shadowdancer already have **three** ways to do that: **Phantom Daze**, **shadow summon attacks**, and **One With The Dark** (critical hits remove it temporarily) ✅
 - Veiled Strike renamed to Veiling Strike ✅
+- Shadebound unlocks it ✅
 
 ### Shadow Maze (HLA)
 
@@ -123,13 +121,13 @@ Changelog line 97 should name Phantom Daze and One With The Dark. Shadebound unl
   - They can clear the fog of war, like any other party member ✅
   - They are all now considered Mage/Thieves with equal HD on both classes, but can only use the Hide in Shadows ability, and all have 100 skill in Hiding, which increases by 5 points every odd level (5,7,9). The mage part only exists so issues with scaling of spells and the cast button are not a problem by default ✅
   - Armor Class always has a +4 bonus vs. missile and +2 vs. piercing with a base AC of 0. The base AC improves by 2 upon gaining the next tier of evolution ✅
-  - Regenerates much faster by default (1 HP per 3 rounds, plus 1 HP per round if actively invisible) but does not scale anymore.
+  - Regenerates much faster by default (1 HP per 3 rounds, plus 1 HP per round if actively invisible) but does not scale anymore. ✅
   - Their level is the same as the shadowdancer's ✅
   - Starts out with a THAC0 of 19, which improves by 1 on levels that are multiples of 3, and when becoming the next tier of shadow. Their weapon also always has a +1 bonus to to-hit, which improves as well with the next tier of shadow, along with enchantment level ✅
   - It takes no damage from poison, cold, electricity, or acid, takes 20% from missile, 40% from piercing, 75% from fire and magic, and 50% of the rest. Also have a baseline 10% Magic Resistance. Damage resistances no longer scale, they're just the default. ✅
   - Starts out with these saving throws, which improve upon reaching the next tier by 2: 13 (death), 15 (rod), 14 (polymorph), 16 (breath), 16 (spell) ✅
   - Completely immune to anything that changes their statistics (strength, intelligence…), and as a result, they can never be killed by stat-decreasing abilities. On the flipside, they can never be buffed either, in this respect, but can be buffed with other effects such as Haste or Bless ✅
-  - Deals 1d6 crushing/slashing damage, which inflicts Blindness and backstab immunity nullification for 12 seconds (the latter only if Blindness was successful) if a Save vs. Spell at +3 is failed. It can backstab with its natural weapon for double damage, which unlocks the possibility of draining Strength by 2 (Save vs. Death at -4, it can't kill). Dice size of the damage rolls of this weapon increase by +1 with each tier. The shadow also heals 1 HP each time it succeeds hitting a living target that isn't stoneskinned ✅
+  - Deals 1d6+1 crushing/slashing damage, which inflicts Blindness and backstab immunity nullification for 12 seconds (the latter only if Blindness was successful) if a Save vs. Spell at +3 is failed. It can backstab with its natural weapon for double damage, which unlocks the possibility of draining Strength by 2 (Save vs. Death at -4, it can't kill). Enchantment increases by 1 each tier. The shadow also heals 1 HP each time it succeeds hitting a living target that isn't stoneskinned ✅
   - Only gains immunity to normal weapons when it becomes a "proper" Shadow at level 16. ✅
   - It also passively increases Hiding skill by 10 points of party members in its visual range. ✅
   - Statistics: 5 STR (weapon is unaffected by STR) and INT, 17 DEX, and 10 for the rest at the outset, first tier. ✅
@@ -137,12 +135,12 @@ Changelog line 97 should name Phantom Daze and One With The Dark. Shadebound unl
   - The tiers: ✅
     - **Shadow Wisp** (3–9). It uses a translucent, blackened animation of a small air elemental. HP increase by 5 each level. They can cast Invisibility 10 ft., Shadow Evade, and Umbral Swap. ✅
     - **Lesser Shadow** (10–15). Uses the animation of a Lich Black painted blacker, more translucent, and blurred. They learn to cast Shadowstep (Blink) once per 5 rounds. HP increases by 4 each level. Magic resist increases to 12. Blindness on hit saving throw penalty becomes +2 ✅
-    - **Shadow** (SD levels 16–21). Uses the animation of the BG shadows. HP increase by 3 each level. Backstabs are no longer required to drain strength, gaining now an off-hand weapon (no penalties for off-hand attacks) that has that effect, which as a consequence, also increases their APR to 2. Magic resist increases to 15. Blindness on hit saving throw penalty becomes +1 ✅
+    - **Shadow** (SD levels 16–21). Uses the animation of the BG shadows. HP increase by 3 each level. Backstabs are no longer required to drain strength, gaining now an off-hand weapon (no penalties for off-hand attacks) that has that effect, which as a consequence, also increases their APR to 2. Backstabs instead drain 1d6 health from the enemy. Magic resist increases to 15. Blindness on hit saving throw penalty becomes +1. ✅
     - **Greater Shadow** (22–27). Uses the animation of the smaller IWD Shadow. They are immune to up to +1 weapons. HP increase by 2 per level. Magic resist increases to 17. Blindness on hit saving throw modifier becomes +0 ✅
     - **Shadowlord** (unlock with **HLA only**): Uses the IWD animation for BIG Shadow. HP increase by 1 each level. Immune to +2 weapons (like Planetars, for example). Magic resist increases to 20. Several of their special abilities are more powerful. Blindness on hit saving throw modifier becomes -2 ✅
 - Overhauled the shadow abilities:
-  - **Vampiric Touch**: Renamed to Spectral Touch. Does not break invisibility until it hits the target. Bypasses magic resistance if cast from invisibility. 5% chance of dealing extra 2d6 damage (critical hit of sorts). It also reduces Strength by 2, similar to their own touch using their weapons with the difference that it allows no saving throw (it cannot kill regardless) Strength drained increases to 3 when it becomes a Greater Shadow, and 4, if it becomes Shadowlord. ✅
-  - **Umbral Swap**: Reduced the number of benefits on the shadow, leaving only THAC0, Armor Class, and APR (2 rounds). 7% universal damage resistance is also granted but only for 1 round. Armor Class bonus increased to 4, and divided in damage types instead of base AC. It's also no longer interruptible. Finally, it now also forces enemies to stop targeting the ally and reassess who to target, even if they can see through invisibility. ✅
+  - **Vampiric Touch**: Renamed to Spectral Touch. Does not break invisibility until it hits the target. Bypasses magic resistance if cast from invisibility. 10% chance of dealing extra 2d6 damage (critical hit of sorts). It also reduces Strength by 2, similar to their own touch using their weapons with the difference that it allows no saving throw (it cannot kill regardless) Strength drained increases to 3 when it becomes a Greater Shadow, and 4, if it becomes Shadowlord. ✅
+  - **Umbral Swap**: Reduced the number of benefits on the shadow, leaving only THAC0, Armor Class, and APR (2 rounds). 7% universal damage resistance is also granted but only for 1 round. Armor Class bonus increased to 4, and divided in damage types instead of base AC. It's also no longer interruptible and the cooldown was standardized to 1 turn. Finally, it now also forces enemies to stop targeting the ally and reassess who to target, even if they can see through invisibility. ✅
   - **Teleport Without Error**: Deleted and replaced with the Shadowdancer ability of **Shadowstep** (**Blink**), which behaves identically to the shadowdancer ability of the same name. It can be cast once per 5 rounds. ✅
   - **Dispel Magic**: Deleted. I felt it was beyond the niche of the Shadowdancer to add ways to dispel magic. ✅
   - **See Invisibility**: Deleted. Mostly unimportant considering the extant ability of the Shadowdancer to Detect Illusions, which already does more than this ability. ✅

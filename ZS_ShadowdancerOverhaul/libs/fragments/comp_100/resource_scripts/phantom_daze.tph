@@ -21,7 +21,7 @@ COPY_EXISTING ~zs#sdl3g.spl~ ~override~ // acid debuff
 COPY_EXISTING ~zs#sdl3h.spl~ ~override~ // cold debuff
     LPF ALTER_EFFECT INT_VAR match_opcode=318 parameter2 = ~%zs_cold_immunity%~ END
 
-COPY_EXISTING ~zs#sdl3i.spl~ ~override~ // electricity debuff
+COPY_EXISTING ~zs#sdl3i.spl~ ~override~ // electricity debuff ids
     LPF ALTER_EFFECT INT_VAR match_opcode=318 parameter2 = ~%zs_electric_immunity%~ END
 
 COPY_EXISTING ~zs#sdl3j.spl~ ~override~ // fire debuff
@@ -32,5 +32,19 @@ COPY_EXISTING ~zs#sdl3k.spl~ ~override~ // magic damage debuff
 
 COPY_EXISTING ~zs#sdl3l.spl~ ~override~ // poison damage debuff
     LPF ALTER_EFFECT INT_VAR match_opcode=318 parameter2 = ~%zs_poison_immunity%~ END
+
+
+PRINT "[INFO]: Patching instances of True Sight (matching proficiency marker) with immunity to Phantom Daze"
+OUTER_SET true_sight = IDS_OF_SYMBOL(stats TRUE_SIGHT)
+COPY_EXISTING_REGEXP ~^.+\.spl$~ ~override~
+    LPF CLONE_EFFECT_EX
+        INT_VAR
+            match_opcode=233 opcode=206
+            parameter2=0 parameter1=0
+        STR_VAR
+            match_parameter2_ex = "( (o_parameter2 BAND 0xFFFF) = %true_sight% )"
+            resource=~zs#sdl3a~
+    END
+BUT_ONLY
 
 
