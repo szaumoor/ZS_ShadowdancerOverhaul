@@ -221,7 +221,7 @@ INT_VAR
     sbonus = 0
     tgt    = 2
     spec   = 0
-    pro1   = 0
+    pro1   = 100
     pro2   = 0
 STR_VAR
     res     = ""

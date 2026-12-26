@@ -177,7 +177,7 @@ This ability cannot be dispelled with Dispel Magic or effects that destroy illus
 
 @12 = ~Shadow Maze
 
-This ability opens a temporary gateway to a small pocket of the Plane of Shadow. All enemies within 7 feet of the shadowdancer must make a Save vs. Spell at a -4 penalty or become trapped inside that space for 5 to 14 rounds. This spell becomes harder to resist as the shadowdancer grows more experienced: the penalty becomes improves by 1 every eighth level, starting at level 28.~
+This ability opens a temporary gateway to a small pocket of the Plane of Shadow. All enemies within 7 feet of the shadowdancer must make a Save vs. Spell at a -4 penalty or become trapped inside that space for 5 to 14 rounds. This spell becomes harder to resist as the shadowdancer grows more experienced: the penalty improves by 1 every eighth level, starting at level 28.~
 
 @13 = ~One With The Dark~
 @14 = ~One With The Dark
@@ -224,7 +224,7 @@ Requirements: Shadowdancer only~
 
 This skill allows the shadowdancer to draw energy from the Plane of Shadow to shape it into the active abilities they know at their level, as well as the following:
 
-PHANTOM DAZE: Cloud a creature's mind with illusory shadows. The target must Save vs. Spell or become dazed for 5 rounds, becoming rooted on the spot and unable to fight back. Their Dexterity is reduced to 6 unless already lower, their Armor Class is reduced by 4, and they take 10% additional damage from all sources to which they are not immune. Any immunity to backstabs and sneak attacks is also suppressed. However, each time the victim is struck, they have a 85% chance to Save vs. Spell at +2 to break free from the daze.
+PHANTOM DAZE: Cloud a creature's mind with illusory shadows. The target must Save vs. Spell or become dazed for 5 rounds, becoming rooted on the spot and unable to fight back. Their Dexterity is reduced to 6 unless already lower, their Armor Class is reduced by 4, and they take 10% additional damage from all sources to which they are not immune. Any immunity to backstabs and sneak attacks is also suppressed. However, each time the victim is struck, they have an 85% chance to Save vs. Spell at +2 to break free from the daze.
 
 For every 10 levels of the shadowdancer, this chance to save decreases by 15%, and the saving throw penalty increases by 1. Finally, it has no effect on creatures that are under the effects of True Sight, constructs, and those that can see through illusions, such as dragons and demons.
 
@@ -258,7 +258,7 @@ Requirements: Shadowdancer only~
 
 This skill allows the shadowdancer to draw energy from the Plane of Shadow to shape it into the active abilities they know at their level, as well as the following:
 
-PHANTOM DAZE: Cloud a creature's mind with illusory shadows. The target must Save vs. Spell or become dazed for 5 rounds, becoming rooted on the spot and unable to fight back. Their Dexterity is reduced to 6 unless already lower, their Armor Class is reduced by 4, and they take 10% additional damage from all sources to which they are not immune. Any immunity to backstabs and sneak attacks is also suppressed. However, each time the victim is struck, they have a 85% chance to Save vs. Spell at +2 to break free from the daze.
+PHANTOM DAZE: Cloud a creature's mind with illusory shadows. The target must Save vs. Spell or become dazed for 5 rounds, becoming rooted on the spot and unable to fight back. Their Dexterity is reduced to 6 unless already lower, their Armor Class is reduced by 4, and they take 10% additional damage from all sources to which they are not immune. Any immunity to backstabs and sneak attacks is also suppressed. However, each time the victim is struck, they have an 85% chance to Save vs. Spell at +2 to break free from the daze.
 
 For every 10 levels of the shadowdancer, this chance to save decreases by 15%, and the saving throw penalty increases by 1. Finally, it has no effect on creatures that are under the effects of True Sight, constructs, and those that can see through illusions, such as dragons and demons.
 
@@ -347,7 +347,7 @@ Create an area of impenetrable darkness. Neither normal nor magical light works 
 
 The shadow deals 4d6 magic damage to the victim, absorbing the same amount as health or extra Hit Points, which increases to 5d6 and 6d6 in subsequent stages of evolution. This spell does not break invisibility until it hits the target, and if cast that way, the spell bypasses magic resistance, and has a 10% chance of hitting the target critically, adding extra 2d6 magic damage.
 
-Additionally, much like the touch of a shadow, this ability can drain 4 points of Strength from the victim for 5 turns if a save vs. Spell is failed. This particular effect does not kill the target. Indeed, if the target has less 4 Strength, 3 Strength will be drained instead, and if they have 2, only 1 will be drained. However, if the target already has precisely 1 Strength, the ability drains instead 1 level. This does not stack.~
+Additionally, much like the touch of a shadow, this ability drains 2 points of Strength from the victim for 1 turn. Each subsequent tier after Shadow increases the Strength drain by 1. This particular effect does not kill the target, even if they have less Strength than what the spell can drain; instead, their Strength would be reduced to 1. This does not stack.~
 
 @206 = ~Shadowstep~
 @207 = ~Shadowstep
