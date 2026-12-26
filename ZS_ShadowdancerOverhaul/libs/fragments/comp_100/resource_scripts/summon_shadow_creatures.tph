@@ -103,10 +103,12 @@ COPY_EXISTING ~zs#sds15.cre~ ~override/zs#sds16.cre~ // 3# Shadow
             dexterity_plus=1
             magic_resist = 15
     END
+
+    LPF ALTER_EFFECT INT_VAR match_opcode = 176 parameter1=150 END // slow down bucko
+
     REPLACE_CRE_ITEM ~zssdsw3~ #0 #0 #0 ~identified&unstealable&undroppable~ weapon1
     REPLACE_CRE_ITEM ~zssdsw3~ #0 #0 #0 ~identified&unstealable&undroppable~ weapon2
     REPLACE_CRE_ITEM ~zssdsw3a~ #0 #0 #0 ~identified&unstealable&undroppable~ shield
-    LPF ADD_CRE_EFFECT INT_VAR opcode = 233 parameter1 = 5 parameter2 = 114 timing=9 target=1 END
 
     ADD_MEMORIZED_SPELL ~ZSSDVMP0~ #0 innate // spectral touch
     ADD_CRE_ITEM ~IMMUNE1~ #0 #0 #0 ~identified&unstealable&undroppable~ ~boots~ // becomes immune to normal +0
@@ -135,13 +137,14 @@ COPY_EXISTING ~zs#sds21.cre~ ~override/zs#sds22.cre~ // 4# Greater Shadow
             magic_resist = 17
     END
 
+    LPF ALTER_EFFECT INT_VAR match_opcode = 176 parameter1=200 END // speed up bucko
     REPLACE_CRE_ITEM ~zssdsw4~ #0 #0 #0 ~identified&unstealable&undroppable~ weapon1
     REPLACE_CRE_ITEM ~zssdsw4~ #0 #0 #0 ~identified&unstealable&undroppable~ weapon2
     REPLACE_CRE_ITEM ~zssdsw4a~ #0 #0 #0 ~identified&unstealable&undroppable~ shield
 
     ADD_MEMORIZED_SPELL ~ZSSDVMP0~ #0 innate // shadow touch, second use
     REPLACE_CRE_ITEM ~IMMUNE2~ #0 #0 #0 ~identified&unstealable&undroppable~ ~boots~ // becomes immune to +1
-    LPF ADD_CRE_EFFECT INT_VAR opcode=66 timing=9 parameter1=128 END // translucency back in business
+    LPF ADD_CRE_EFFECT INT_VAR opcode=66 timing=9 parameter1=100 END // translucency back in business
 
 ACTION_FOR_EACH level IN 23 24 25 26 27 BEGIN // greater shadows 23-27
     OUTER_SET source = level - 1
