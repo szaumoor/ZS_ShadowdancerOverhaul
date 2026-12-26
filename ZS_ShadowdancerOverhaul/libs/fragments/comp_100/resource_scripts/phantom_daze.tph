@@ -34,6 +34,14 @@ COPY_EXISTING ~zs#sdl3l.spl~ ~override~ // poison damage debuff
     LPF ALTER_EFFECT INT_VAR match_opcode=318 parameter2 = ~%zs_poison_immunity%~ END
 
 
+ACTION_IF GAME_IS "iwdee" BEGIN
+
+    PRINT ~[INFO]: Fixing broken #bonecir.spl in iwdee in passing~
+        COPY_EXISTING ~#bonecir.spl~ ~override~
+            WRITE_ASCII 0x0 "SPL " (4)
+END
+
+
 PRINT "[INFO]: Patching instances of True Sight (matching proficiency marker) with immunity to Phantom Daze"
 OUTER_SET true_sight = IDS_OF_SYMBOL(stats TRUE_SIGHT)
 COPY_EXISTING_REGEXP ~^.+\.spl$~ ~override~
