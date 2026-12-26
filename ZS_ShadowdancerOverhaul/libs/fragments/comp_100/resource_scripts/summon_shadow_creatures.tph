@@ -169,7 +169,7 @@ COPY_EXISTING ~zs#sds27.cre~ ~override/zs#sds28.cre~ // 5# Shadowlord
     REPLACE_CRE_ITEM ~zssdsw5~ #0 #0 #0 ~identified&unstealable&undroppable~ weapon1
     REPLACE_CRE_ITEM ~zssdsw5~ #0 #0 #0 ~identified&unstealable&undroppable~ weapon2
     REPLACE_CRE_ITEM ~zssdsw5a~ #0 #0 #0 ~identified&unstealable&undroppable~ shield
-    REPLACE_CRE_ITEM ~IMMUNE3~ #0 #0 #0 ~identified&unstealable&undroppable~ ~boots~ // becomes immune to +2
+   // REPLACE_CRE_ITEM ~IMMUNE3~ #0 #0 #0 ~identified&unstealable&undroppable~ ~boots~ // becomes immune to +2
     ADD_MEMORIZED_SPELL ~ZSSDVMP0~ #0 innate // shadow touch, third use
 
 
