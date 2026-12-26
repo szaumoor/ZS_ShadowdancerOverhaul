@@ -48,7 +48,7 @@ COPY_EXISTING_REGEXP ~^.+\.spl$~ ~override~
     LPF CLONE_EFFECT_EX
         INT_VAR
             match_opcode=233 opcode=206
-            parameter2=0 parameter1=0
+            parameter2=0 parameter1=0 silent = 1
         STR_VAR
             match_parameter2_ex = "( (o_parameter2 BAND 0xFFFF) = %true_sight% )"
             resource=~zs#sdl3a~
