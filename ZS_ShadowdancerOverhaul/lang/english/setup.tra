@@ -18,11 +18,11 @@ SHADOW LEAP: Slide through the shadows faster than the eye can follow, forcing e
 
 – At level 3, <PRO_HESHE> may cast Summon Shadow once per day.
 
-SUMMON SHADOW: Bring forth an undead shadow from the Plane of Shadow for 8 hours. The shadow is highly resilient, loyal and has the same alignment as the shadowdancer, and immune to turning and effects that banish summoned creatures. It can backstab when invisible for double damage, and its touch can temporarily blind and drain Strength from its victims, and as the shadowdancer gains experience, the shadow grows as well, becoming more capable and eventually evolving into more powerful shadows.
+SUMMON SHADOW: Bring forth an undead shadow from the Plane of Shadow for 8 hours. The shadow is highly resilient, has the same alignment as the shadowdancer, and is immune to turning and effects that banish summoned creatures. It can backstab when invisible for double damage, and its touch can temporarily blind and drain Strength from its victims, and as the shadowdancer gains experience, the shadow grows as well, becoming more capable and eventually evolving into more powerful forms.
 
 – At level 5, <PRO_HESHE> may cast Shadow Pool once per day.
 
-SHADOW POOL: This skill allows the shadowdancer to draw energy from the Plane of Shadow and shape it in different ways. The shadowdancer can spend its uses to cast Phantom Daze, Silent Image, and Shadowstep. At levels 10 and 15, they gain another use of the ability, as well as as access to Darkness and Silence, respectively.
+SHADOW POOL: This skill allows the shadowdancer to draw energy from the Plane of Shadow and shape it in different ways. The shadowdancer can spend its uses to cast Phantom Daze, Silent Image, and Shadowstep. At levels 10 and 15, they gain another use of the ability, as well as access to Darkness and Silence, respectively.
 
 – At level 6, the shadowdancer may cast Shadow Evade once per day, and Shadow Pool gains this ability as well. Further uses are gained at level 10 and 14.
 
@@ -129,7 +129,6 @@ The creature has as many Hit Dice as the shadowdancer, up to a maximum of 27 HD.
 
 The shadowdancer's Summon Shadow ability is permanently upgraded, allowing <PRO_HISHER> shadow to continue its evolution indefinitely, and is immediately granted the following benefits:
 
-– Immune to +1 weapons
 – Attacks per round: +1
 – Dexterity: 22
 – Natural weapon becomes +5
@@ -139,7 +138,7 @@ Requirements: Level 28+ Shadowdancer only~
 
 @700002 = ~Summon Shadowlord
 
-Calls forth an invisible Shadowlord from the Plane of Shadow for 8 hours or until it is slain. This powerful shadow possesses all the immunities of lesser shadows and is far more dangerous.~
+Calls forth an invisible Shadowlord from the Plane of Shadow for 8 hours or until it is slain. This powerful shadow possesses all the immunities of lesser shadows and is far more capable in combat.~
 
 @700010 = ~You may not summon more than one shadow.~
 
@@ -178,7 +177,7 @@ This ability cannot be dispelled with Dispel Magic or effects that destroy illus
 
 @12 = ~Shadow Maze
 
-This ability opens a temporary gateway to a small pocket of the Plane of Shadow. All enemies within 7 feet of the shadowdancer must make a Save vs. Spell at a -4 penalty or become trapped inside that space for 5 to 14 rounds. This spell becomes harder to resist as the shadowdancer grows more experienced: the penalty becomes -5 at level 28 and -6 at level 36.~
+This ability opens a temporary gateway to a small pocket of the Plane of Shadow. All enemies within 7 feet of the shadowdancer must make a Save vs. Spell at a -4 penalty or become trapped inside that space for 5 to 14 rounds. This spell becomes harder to resist as the shadowdancer grows more experienced: the penalty becomes improves by 1 every eighth level, starting at level 28.~
 
 @13 = ~One With The Dark~
 @14 = ~One With The Dark
@@ -257,7 +256,7 @@ Requirements: Shadowdancer only~
 // Shadow Pool after improvement
 @21090 = ~Shadow Pool
 
-This skill allows the shadowdancer to draw substantial energy from the Demiplane of Shadow to conjure a semi-real duplicate of a selection of spells, cast at half <PRO_HISHER> level. The following abilities are available:
+This skill allows the shadowdancer to draw energy from the Plane of Shadow to shape it into the active abilities they know at their level, as well as the following:
 
 PHANTOM DAZE: Cloud a creature's mind with illusory shadows. The target must Save vs. Spell or become dazed for 5 rounds, becoming rooted on the spot and unable to fight back. Their Dexterity is reduced to 6 unless already lower, their Armor Class is reduced by 4, and they take 10% additional damage from all sources to which they are not immune. Any immunity to backstabs and sneak attacks is also suppressed. However, each time the victim is struck, they have a 85% chance to Save vs. Spell at +2 to break free from the daze.
 
@@ -375,7 +374,7 @@ All these effects last for 2 rounds, and each time the shadow evolves, the abili
 @220 = ~Umbral Swap~
 @221 = ~Umbral Swap
 
-The shade instantly swaps places with an allied creature through a two-way shadowstep. The ally becomes invisible for 2 rounds and immediately stops attacking, forcing enemies to stop targeting that ally for a moment. The shade appears at the ally's former location, ready to fight, gaining the following benefits for 2 rounds:
+The shade instantly swaps places with an allied creature through a two-way shadowstep. The ally becomes invisible for 2 rounds and immediately stops attacking, forcing enemies to stop targeting that ally for a moment. The shade appears at the ally's former location, ready to fight, and gaining the following benefits for 2 rounds:
 
 – Armor Class vs. all damage types: +4
 – THAC0: +2
@@ -383,7 +382,7 @@ The shade instantly swaps places with an allied creature through a two-way shado
 
 For the first round, damage resistances also increase by 7%.
 
-This ability may be used once every 2 turns and has no effect if used on a non-ally or on the shade itself. Its cooldown is reduced each time the shade evolves into a stronger form, to a minimum of 5 rounds if it eventually becomes a Shadowlord.~
+This ability may be used once every turn.~
 
 @22200 = ~Umbral Swap is available for use.~
 
