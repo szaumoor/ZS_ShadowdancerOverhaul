@@ -119,7 +119,6 @@ THEN
         Wait(0)
         ChangeAnimationNoEffect("zs#sds14")
         CreateVisualEffectObject("bdether", Myself)
-        DestroySelf()
 END
 
 IF
@@ -133,7 +132,6 @@ THEN
         Wait(0)
         ChangeAnimationNoEffect("zs#sds14")
         CreateVisualEffectObject("bdether", Myself)
-        DestroySelf()
 END
 
 IF
@@ -147,7 +145,6 @@ THEN
         Wait(0)
         ChangeAnimationNoEffect("zs#sds14")
         CreateVisualEffectObject("bdether", Myself)
-        DestroySelf()
 END
 
 IF
@@ -161,7 +158,6 @@ THEN
         Wait(0)
         ChangeAnimationNoEffect("zs#sds14")
         CreateVisualEffectObject("bdether", Myself)
-        DestroySelf()
 END
 
 IF
@@ -175,7 +171,6 @@ THEN
         Wait(0)
         ChangeAnimationNoEffect("zs#sds14")
         CreateVisualEffectObject("bdether", Myself)
-        DestroySelf()
 END
 
 IF
@@ -189,7 +184,6 @@ THEN
         Wait(0)
         ChangeAnimationNoEffect("zs#sds14")
         CreateVisualEffectObject("bdether", Myself)
-        DestroySelf()
 END
 
 IF
@@ -203,7 +197,6 @@ THEN
         Wait(0)
         ChangeAnimationNoEffect("zs#sds14")
         CreateVisualEffectObject("bdether", Myself)
-        DestroySelf()
 END
 
 IF
@@ -217,7 +210,6 @@ THEN
         Wait(0)
         ChangeAnimationNoEffect("zs#sds14")
         CreateVisualEffectObject("bdether", Myself)
-        DestroySelf()
 END
 
 IF
@@ -231,7 +223,6 @@ THEN
         Wait(0)
         ChangeAnimationNoEffect("zs#sds14")
         CreateVisualEffectObject("bdether", Myself)
-        DestroySelf()
 END
 
 // IF Shadow IS in area AND IS NOT alive AND IS NOT an enemy, it can be summoned
@@ -369,6 +360,6 @@ IF
 THEN
     RESPONSE #400
         SetInterrupt(FALSE)
-        DisplayStringNoName(Myself,@700010) 
+        DisplayStringNoName(Myself,@700010)
         DestroySelf()
 END
