@@ -80,6 +80,7 @@ COPY_EXISTING ~zs#sds09.cre~ ~override/zs#sds10.cre~ // 2# Lesser Shadow
     REPLACE_CRE_ITEM ~zssdsw2~ #0 #0 #0 ~identified&unstealable&undroppable~ weapon1
     REPLACE_CRE_ITEM ~zssdsw2~ #0 #0 #0 ~identified&unstealable&undroppable~ weapon2
     LPF ADD_CRE_EFFECT INT_VAR opcode=65 timing=9 END // lich black blurred to enhance the shadowy look
+    LPF ADD_CRE_EFFECT INT_VAR opcode=66 timing=9 parameter1=128 END // adding translucency
 
 ACTION_FOR_EACH level IN 11 12 13 14 15 BEGIN // lesser shadows 11-15
     OUTER_SET source = level - 1
@@ -112,7 +113,7 @@ COPY_EXISTING ~zs#sds15.cre~ ~override/zs#sds16.cre~ // 3# Shadow
 
     ADD_MEMORIZED_SPELL ~ZSSDVMP0~ #0 innate // spectral touch
     ADD_CRE_ITEM ~IMMUNE1~ #0 #0 #0 ~identified&unstealable&undroppable~ ~boots~ // becomes immune to normal +0
-    LPF DELETE_EFFECT INT_VAR match_opcode = 66 END // no requirement for artificial translucency
+    LPF DELETE_EFFECT INT_VAR match_opcode = 66 END // no requirement for artificial translucency here
     LPF DELETE_EFFECT INT_VAR match_opcode = 65 END // no need to blur it like lich black to make it shadowy
 
 ACTION_FOR_EACH level IN 17 18 19 20 21 BEGIN // shadows 17-21
@@ -144,7 +145,7 @@ COPY_EXISTING ~zs#sds21.cre~ ~override/zs#sds22.cre~ // 4# Greater Shadow
 
     ADD_MEMORIZED_SPELL ~ZSSDVMP0~ #0 innate // shadow touch, second use
     REPLACE_CRE_ITEM ~IMMUNE2~ #0 #0 #0 ~identified&unstealable&undroppable~ ~boots~ // becomes immune to +1
-    LPF ADD_CRE_EFFECT INT_VAR opcode=66 timing=9 parameter1=100 END // translucency back in business
+    LPF ADD_CRE_EFFECT INT_VAR opcode=66 timing=9 parameter1=128 END // translucency back in business
 
 ACTION_FOR_EACH level IN 23 24 25 26 27 BEGIN // greater shadows 23-27
     OUTER_SET source = level - 1
