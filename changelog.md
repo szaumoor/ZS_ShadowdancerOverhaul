@@ -168,7 +168,7 @@ The old summons' Dispel Magic, See Invisibility, Doom the Living, Drain Life, Sh
 **Fell Strike** becomes **Shadow Strike** and takes the place of **Assassination**. Shadebound remains the prerequisite. Use Any Item is the only standard thief HLA left.
 
 - For the first ten seconds, every eligible hit counts as a backstab. This replaces the round of maximum damage. You gain +2 THAC0, +2 damage and your choice of backstab effect for one turn.
-- **Veiled Strike** becomes **Veiling Strike**. Chilling Strike and Enervating Strike remain available.
+- **Veiled Strike** becomes **Veiling Strike** and its invisibility effect now has sound feeback to make it clear. Chilling Strike and Enervating Strike remain available.
 - Shadow Strike loses the bonus to critical hit chance and the chance to suppress backstab immunity. To get past that immunity, use Phantom Daze, your shadow's blinding touch or a critical hit with One With The Dark.
 
 ## Installation and configuration
