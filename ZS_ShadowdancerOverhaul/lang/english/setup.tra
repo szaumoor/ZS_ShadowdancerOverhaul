@@ -63,23 +63,21 @@ So, with a heavy heart, you have decided to take your act on the road and see wh
 @3 = ~Shadowstep~
 @4 = ~Shadowstep
 
-Choose Planeshift or Blink when casting Shadowstep. Failing to choose a variant still costs one use. Neither form breaks invisibility, cannot be interrupted, and can be cast at will without delay.
+Choose Planeshift or Blink. Failing to choose one variant still costs one use of Shadowstep. Both forms take effect instantly, make them undetectable and invisible, and cannot be interrupted. Neither uses up the shadowdancer's action for the round.
 
-PLANESHIFT: The shadowdancer steps into the Shadow Plane for about 7 seconds. Time stands still for everyone else. The shadowdancer moves 50% faster and automatically resists any effect that allows a Saving Throw. While on that plane, <PRO_HESHE> cannot be detected or targeted. The shadowdancer cannot attack or cast spells until returning to the Prime.
+PLANESHIFT: The shadowdancer enters the Plane of Shadow for about 7 seconds while time stands still for everyone else. On that plane, <PRO_HESHE> moves 50% faster, automatically resists any effect that allows a Saving Throw, and cannot be detected or targeted. The shadowdancer cannot attack or cast spells until returning to the Prime.
 
-BLINK: The shadowdancer may instead circumvent the process above and teleport instantly to any visible location.
+BLINK: The shadowdancer may instantly transport themselves to any visible location.
 
-After completing the step through the shadows, the shadowdancer retains bonuses for about 4 seconds, or until the first hit that gets past a target's weapon immunities. That hit counts as a backstab from any angle unless the target is immune to backstabs. The effects are as follows:
+After completing the step through the shadows, the following bonuses are active for about 4 seconds or until the first hit that gets past the target's weapon immunities. That hit counts as a backstab from any angle unless the target is immune to backstabs.
 
-– Invisible and undetectable
-– THAC0: +2
-– Total and minimum damage: +2
+– THAC0 and Damage: +2
+– Minimum damage: +1
 – Weapon Speed Factor: +5
 – +10% chance of a critical hit and no chance of a critical miss
 – +1 to the backstab multiplier if it is below x4
-– Cannot die by direct damage for a moment
-– Armor Class: +3
-– Saving Throws: +1~
+
+The shadowdancer also gains +3 to Armor Class and +1 to Saving Throws for that duration. For a brief moment after the jump, direct damage cannot kill <PRO_HIMHER> either.~
 
 @5 = ~Phantom Daze~
 @6 = ~Phantom Daze
@@ -465,7 +463,7 @@ STATISTICS:
 
 Charge abilities:
 – Shadowstep 3 times per day, cast at character level
-  Special: Planeshift lets the wielder move unseen for about 7 seconds while time stands still. Blink transports the wielder instantly to a visible spot. Both grant brief combat bonuses and allow a backstab from any angle on the next hi
+  Special: Planeshift lets the wielder move unseen for about 7 seconds while time stands still. Blink transports the wielder instantly to a visible spot. Both grant brief combat bonuses and allow a backstab from any angle on the next hit.
 
 Weight: 2~
 
