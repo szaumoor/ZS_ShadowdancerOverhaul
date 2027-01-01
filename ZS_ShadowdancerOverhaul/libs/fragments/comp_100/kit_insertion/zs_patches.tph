@@ -1,0 +1,92 @@
+OUTER_SET kit_id = IDS_OF_SYMBOL(kit ZS_SHADOWDANCER)
+ACTION_IF MOD_IS_INSTALLED ~zbpod.tp2~ "0" BEGIN
+
+    PRINT "[PATCH]: Nephetel from Pits of Despair..."
+    COPY_EXISTING ~zbneph.cre~  ~override~
+                  ~zbnep25.cre~ ~override~
+
+        PATCH_FOR_EACH opcode IN 33 34 35 36 37 BEGIN
+            LPF DELETE_CRE_EFFECT INT_VAR opcode_to_delete = opcode END
+        END
+
+        REMOVE_KNOWN_SPELL "SPSD02"
+        REMOVE_MEMORIZED_SPELL "SPSD02"
+
+        LPF ALTER_CRE
+            INT_VAR
+                hide_shadows=25 detect_illusion=25
+                open_locks=50 move_silently=45 find_traps=50
+                pickpocket=50 kit=kit_id
+        END
+END
+
+ACTION_IF MOD_IS_INSTALLED ~Setup-Fade.tp2~ "93" BEGIN
+    PRINT "[PATCH]: Fade NPC..."
+    COPY_EXISTING ~e3fade13.cre~ ~override~
+                  ~e3fade25.cre~ ~override~
+        LPF ALTER_CRE
+            INT_VAR
+                hide_shadows=45 open_locks=65
+                move_silently=45 find_traps=65 kit=kit_id
+        END
+END
+
+ACTION_IF GAME_IS "bg2ee eet" AND MOD_IS_INSTALLED ~A7-ConvenientEENPCs.tp2~ "663" BEGIN
+
+    PRINT "[PATCH]: Shadowdancer Hexxat from Conventient EE NPC by Argent77..."
+    COPY_EXISTING ~ohhex8.cre~ ~override~
+        LPF ALTER_CRE
+            INT_VAR
+                hide_shadows=30 detect_illusion=10
+                open_locks=45 move_silently=20 find_traps=45
+                pickpocket=10 kit=kit_id
+        END
+
+    COPY_EXISTING ~ohhex9.cre~ ~override~
+        LPF ALTER_CRE
+            INT_VAR
+                hide_shadows=30 detect_illusion=10
+                open_locks=50 move_silently=25 find_traps=50
+                pickpocket=10 kit=kit_id
+        END
+
+    COPY_EXISTING ~ohhex10.cre~ ~override~
+        LPF ALTER_CRE
+            INT_VAR
+                hide_shadows=30 detect_illusion=10
+                open_locks=55 move_silently=30 find_traps=55
+                pickpocket=10 kit=kit_id
+        END
+
+    COPY_EXISTING ~ohhex11.cre~ ~override~
+        LPF ALTER_CRE
+            INT_VAR
+                hide_shadows=30 detect_illusion=10
+                open_locks=60 move_silently=30 find_traps=60
+                pickpocket=15 kit=kit_id
+        END
+
+    COPY_EXISTING ~ohhex13.cre~ ~override~
+        LPF ALTER_CRE
+            INT_VAR
+                hide_shadows=30 detect_illusion=20
+                open_locks=70 move_silently=30 find_traps=70
+                pickpocket=15 kit=kit_id
+        END
+
+    COPY_EXISTING ~ohhex15.cre~ ~override~
+        LPF ALTER_CRE
+            INT_VAR
+                hide_shadows=40 detect_illusion=25
+                open_locks=70 move_silently=40 find_traps=70
+                pickpocket=20 kit=kit_id
+        END
+
+    COPY_EXISTING ~ohhex25.cre~ ~override~
+        LPF ALTER_CRE
+            INT_VAR
+                hide_shadows=70 detect_illusion=50
+                open_locks=90 move_silently=70 find_traps=90
+                pickpocket=45 kit=kit_id
+        END
+END

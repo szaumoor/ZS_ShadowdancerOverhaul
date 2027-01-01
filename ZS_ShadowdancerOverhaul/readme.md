@@ -1,109 +1,270 @@
 # Kaelyn's Shadowdancer Overhaul
 
-## 1. Install Shadowdancer kit
+I always loved the idea of a shadowdancer conceptually, and I will admit that BeamDog's implementation thereof intrigued me quite a bit. I was pretty pleased when I tried using Shadowstep to chain backstabs, but certain bugginess in that spell, along with the cheesiness of how they implemented those abilities and behaviors encouraged me to create my own.
 
-There were several things about BeamDog's implementation of shadowdancers that I didn't like.
+The kit draws mostly on the Forgotten Realms, with a little Pathfinder mixed in. I've always thought single-class thieves deserved to be more powerful, and I've balanced the kit with that in mind. Don't expect a typical Thief experience in terms of power and autonomy.
 
-- **Hiding in Plain Sight**: Overpowered. Enemy AI mostly does not know how to respond to it, making it too easy to exploit, and it has bugs such as halved Hide in the Shadows cooldown while Hasted and no cooldown for clones. For that reason, this mod does not simply overhaul the existing Shadowdancer kit: it adds a new one and removes the original from character generation, since BeamDog hardcoded Hide in Plain Sight and the original implementation is generally broken and overpowered.
-- **Shadowstep**: Uses Time Stop effects and buggy mechanics such as setting APR to 0. It breaks tactics like jumping from one enemy to another to chain backstabs, which are the shadowdancer's main advantage and damage source since they have no traps, while offering little offensive or defensive value in return.
-- **Too limited**: This is not specific to the shadowdancer, but to classes in general. There are too few abilities and not enough individuality. The shadowdancer can cast Shadowstep and hide in plain sight, and that's it. This mod adds new abilities drawn mostly from Forgotten Realms material, with a little Pathfinder mixed in. I'm not even trying to balance it against other kits; if you ask me, single-class thieves should generally be much more powerful.
+[Installation](#installation) · [Character creation](#building-your-shadowdancer) · [Level progression](#level-progression) · [Stealth](#stealth-and-passives) · [Shadow jumps](#shadow-jumps) · [Shadow Evade](#shadow-evade) · [Shadow Pool](#shadow-pool) · [Summon Shadow](#summon-shadow) · [High-level abilities](#high-level-abilities) · [Configuration](#configuration) · [Play tips](#play-tips-and-known-issues)
 
-### PASSIVE TRAITS
+## Installation
 
-- **Hide in Plain Sight** is no longer tied to the normal hiding ability. Instead, it is an uninterruptible innate spell-like ability that makes you invisible for 20 seconds, with success based on your Hide in Shadows ability. To prevent spamming, it returns after 1 turn, and the cooldown decreases by 1 round at level 5 and every 5 levels thereafter, to a minimum of 2 rounds.
-- **Innate Infravision**
-- **Immune to magical darkness**
-- **Natural Evasion**: Start with +2 Base AC, +1 to all Saving Throws, and +1 movement speed
-- **Stealthy**: +20 to Hiding skills, increasing by 5 at level 3 and every three levels thereafter
-- **Thief Skill points**: 40 points to distribute **at level 1**, and **15** on subsequent levels
-- **Slippery Mind**: **+2 bonus** against **Enchantment and Illusion** effects. The shadowdancer has a 50% chance per round to get rid of negative mind-influencing effects if the shadowdancer succeeds at a Save vs. Breath at -4. Chances of it improve by 10% every eighth level.
-- **Shadow Haven**: Gained at level 10. Regenerate 1 HP per round while invisible and become undetectable by magical means except True Sight. The shadowdancer also gains +2 Armor Class, THAC0, Damage, and Saving Throws against spectral creatures.
-- **Backstab progression** is the same as a normal thief, but it stops at level 9 with x4 and never improves further. This avoids having to wait until level 5 to backstab at all, which is a horrendous experience in BGEE.
-- **Can no longer dual class**
+The mod supports **Baldur's Gate EE**, **Baldur's Gate II EE**, **Enhanced Edition Trilogy (EET)** and **Icewind Dale EE**. The installer offers English, Italian, and Simplified Chinese.
 
-### SKILLS
+1. Check the [install order](#compatibility-and-install-order), then extract the release for your platform into the game directory. The `ZS_ShadowdancerOverhaul` folder should sit alongside `chitin.key`.
+2. If you want to change the [high-level ability settings](#configuration), edit `ZS_ShadowdancerOverhaul/zs_sd_prefs.txt` before installing.
+3. On Windows, run `setup-ZS_ShadowdancerOverhaul.exe`. On macOS or Linux, use WeiDU to install `ZS_ShadowdancerOverhaul/ZS_ShadowdancerOverhaul.tp2` from the game directory using a command such as `weinstall`.
 
-- **Shadowstep**: You get one use immediately at level 1, another at level 3, and one more every second level thereafter. It is cast instantly, cannot be interrupted, and does not use your action per round. When cast, you choose between two versions:
-  - **Planeshift:** This is essentially vanilla **Shadowstep**. For its duration, and for a few seconds afterward, it grants:
-    - **Offensive:** +1 Luck, cannot critically miss, ignores weapon speed factor, +1 THAC0 (increases by 1 every 3 levels, up to +6), +1 Damage (increases by 1 every 6 levels, up to +3), 5% critical hit chance (+5% at levels 13 and 25), and may backstab once from any angle.
-    - **Defensive**: While in the Shadow Plane, becomes completely undetectable and immune to all effects that allow a Saving Throw. After returning, remains invisible and under Blur for 1 round, gaining +3 Armor Class and +1 Saving Throws.
-    - **Other:** Movement speed increases by a factor of 2 (+1 every 3 levels). During Planeshift, the shadowdancer cannot attack, be attacked, or cast spells.
-  - **Blink:** This version teleports instantly. It grants the same benefits as the other version.
-- **Shadow Leap**: A much weaker Shadowstep-like teleport that grants minor benefits for 1 round, does not break invisibility, and can be used once per turn. Unlike normal Shadowstep, it can be interrupted by damage and uses your action per round.
-- **Shadow Illusion**: Available through Shadow Call from level 3. It discombobulates enemies through illusions, causing various mind-affecting and other effects if they fail their saving throws. Its effectiveness and area of effect both improve with level. It bypasses magic resistance and dispelling effects, but does not fool creatures that see through illusions or creatures with Intelligence 18 or higher. This is available through the Shadow Call ability.
-- **Summon Shadow**: You get this ability at level 4. It summons an invisible undead shadow to fight at your side, starting as a humble shadow and growing into more powerful and dangerous creatures as you level up. It can be summoned once per day for 8 hours. It regenerates slowly, faster while invisible, cannot be blinded, cannot be turned or destroyed by banishment effects, and has the usual immunities of a spectral undead being. It also resists damage and can temporarily drain Strength from victims that fail a Save vs. Death. It evolves from Shadow at levels 4-11, to Greater Shadow at levels 12-19, Shadowlord at levels 20-27, and Greater Shadowlord from level 28 onward. Its Hit Dice are always 1 lower than the shadowdancer's, up to a maximum of 27 HD.
-- **Shadow Evade**: You get one use at level 4. It is essentially a much weaker Shadow Form: +4 AC, +2 Saving Throws, +15% damage reduction, and invisibility for 5 rounds. Further uses are gained at levels 9 and 13, and damage resistance increases by 5% each time. It also grants immunity to Shadow Fireball and Delayed Blast Shadow Fireball.
-- **Shadow Call**: Similar to the abilities in NWN, this lets the shadowdancer cast a small selection of semi-real spells at half the shadowdancer's level where applicable. You get one use at level 3, with further uses at levels 6, 12, and 18.
-  - At level 3, may cast Shadow Illusion and Sleep.
-  - At level 6, adds Invisibility, Magic Missile, and Blindness.
-  - At level 12, adds Darkness 15' Radius, Melf's Acid Arrow, and Minor Globe of Invulnerability.
-  - At level 18, adds Shadow Fireball and Shadow Door.
+### Which component should I install?
 
-### HLAs
+#### 100 · Install the Overhauled Shadowdancer Kit
 
-- All normal thief HLAs are removed except **Assassination** and **Use Any Item**.
-- **Shadow Dance**: Allows the shadowdancer to move with agility and grace for 5 rounds, dodging most AoE effects that can be dodged and other aimed effects such as dragon breath, fireballs, lightning bolts, skull traps, and similar effects. During this time, the shadowdancer becomes immune to missile attacks, gains +6 Armor Class, +3 Saving Throws, and +4 Movement Rate, and becomes invisible for 3 seconds once each round, disrupting enemy targeting unless they can see through invisibility. The ability cannot be dispelled or removed by Breach, though the invisibility can still be removed by True Sight and other effects that dispel invisibility.
-- **Shadebound**: Strengthens the shadowdancer while under the effects of shadow arts. Shadow Evade and Shadow Form grant +1 Movement Rate, +10% Magic Resistance, +3% Damage Resistance, and a small chance to retaliate when struck by re-entering Shadow Evade or Shadow Form, dealing magic damage, and stunning the attacker. Shadowstep and Shadow Leap grant +1 Movement Rate, +2 Damage, +2 THAC0, and +5% Critical Hit Chance. This unlocks Fell Strike.
-- **Fell Strike**: This ability lets the shadowdancer imbue their attacks with energy from the Shadow Deep. For 1 round after activation, attacks also deal maximum damage. For 1 turn, backstabs gain one of three chosen effects. During this time, critical hit chances increase by 5%, and against backstab-immune targets, all successful hits have a 10% chance to strip that immunity for 10 seconds, once every 5 rounds per target. These effects ignore Magic Resistance.
-  - **Veiled Strike**: Each backstab has a 30% chance to render the shadowdancer immediately invisible for 2 rounds (double chance if target is already blind) and blind the target for 4 rounds if they fail a Save vs. Spell at -4.
-  - **Chilling Strike**: Each backstab deals extra 1d6+1 cold and 1d6+1 magic damage. This bonus damage is doubled against blinded targets. Each backstab also has a 20% chance to force a Save vs. Death, at -2 if blinded; on a failed save, the target is either stunned for 1 round or slowed for 2 rounds.
-  - **Enervating Strike**: Backstabs halve the victim's Strength and movement rate for 8 rounds if they fail a Save vs. Death at -2 (does not stack, cannot reduce Strength below 1, cannot be re-applied while it's affecting the enemy). A subsequent backstab reduces THAC0 by 5, Saving Throws by 1, Armor Class by 2, and forces the target to deal minimum damage. Once the strength halving effect runs out, the secondary effects are also dispelled.
-- **Self-concealment**: 4% universal damage resistance and +1 AC. Can be taken three times. Inspired by NWN. Damage resistance is configurable in the preferences file.
-- **One With The Shadow**: The following passive benefits are permanently gained:
-  - Immunity to blindness
-  - Backstabs may be performed from any angle
-  - Movement speed, casting speed, and speed factor permanently increase by 2
-  - Critical hits make the target susceptible to backstabs and the shadowdancer incapable of critically missing for 2 rounds
-  - Critical chances improve by 5% for 2 rounds after critically hitting (non-stackable)
-- **Shadow Maze**: Opens a temporary gateway to a small pocket of the Plane of Shadow. All enemies within 7 feet must make a Save vs. Spell at -4 or become trapped for 5 to 14 rounds. The save penalty improves to -5 at level 28 and -6 at level 36.
-- **Shadow Twin**: Creates an almost exact duplicate for 2 turns. The duplicate is created at 60% of the shadowdancer's current level, has all abilities the shadowdancer would have at that level, and has 60% of the shadowdancer's Hit Points. It cannot create another Shadow Twin or use Summon Shadow or Summon Nighthaunt. **It can only be picked once.**
-- **Summon Nighthaunt**: Permanently upgrades Summon Shadow, allowing the shadowdancer to call forth an invisible nighthaunt for 8 hours instead. This powerful nightshade is tougher and deadlier than lesser shadows, can occasionally drain one or two levels with its attacks, and improves slightly at shadowdancer levels 35 and 40. Requires level 30 or higher.
-- **Improved Shadow Evade**: Permanently upgrades your Shadow Evade to Shadow Form. Can be taken once.
-- **Shadow Form**: Same, but:
-  - Duration is 5 rounds, plus 1 round per 10 levels starting at level 30.
-  - Invisibility becomes Improved Invisibility.
-  - Resist +50% of ALL damage, not just physical damage
-  - +4 Armor Class
-  - +4 Saving Throws
-  - Regenerate 1 HP per second while the effect is active
-  - Cannot be detected by divination spells until the effect ends, and they can only be seen when the shadowdancer partially reveals themselves by taking offensive actions. This does not prevent creatures that naturally see through invisibility from detecting the shadowdancer.
-  - Requires **Improved Shadow Evade**
-- **Umbral Call**: Upgrades Shadow Call and adds one more use. It replaces Shadow Fireball with Delayed Blast Shadow Fireball, replaces Shadow Door with instant Mass Invisibility, and adds Shadow Shield.
-  - **Shadow Shield**: For 2 turns, blocks the first 3 physical attacks, grants Blur and 8 shadowy mirror images, and grants immunity to necromancy, level drain, and instant-death effects, plus +20 Hide in Shadows and Move Silently. It can be dispelled by Dispel Magic, but not by True Sight.
-  - **Delayed Blast Shadow Fireball**: Similar to Delayed Blast Fireball, dealing a combination of 15d6 fire, cold, and magic damage. The shadowdancer and their summoned shade are immune to the shadowdancer's own Delayed Blast Shadow Fireball. Replaces Shadow Fireball.
-  - **Mass Invisibility**: Instantly affects all friendly creatures within the area of effect with Improved Invisibility. Replaces Shadow Door.
+This is the main component. The installer adds the new kit and removes Beamdog's Shadowdancer from character creation. The new kit has a new specific biography variant for BGEE and another for IWDEE Dale.
 
-It also changes the **Rod of Shadowstep** so that it uses the new Shadowstep effects, is usable **3 times per day**, and activates instantly unlike other consumable effects. It does not disappear forever when drained; it recharges after a rest.
+#### 5001 · Allow Vanilla Shadowdancers to Use Rogue Rebalancing's HLA Overhaul
 
-## 2. Make Shaman Spirit Form mirror the benefits of Shadow Form
+This updates the high-level abilities (HLAs) of Beamdog's kit only. To keep that kit in character creation, install Rogue Rebalancing's thief HLA component first, skip 100 and select 5001. It will not make any changes and emit a warning if it finds a file missing.
 
-This is purely for consistency. If installed, Spirit Form also protects against non-physical damage, becomes instant-cast like Shadow Form, grants Improved Invisibility, regenerates 1 HP per second, and prevents divination detection until the shaman partially reveals themselves or the effect ends.
+### Compatibility and install order
 
-## 3. Allow vanilla Shadowdancers to take advantage of Rogue Rebalancing's HLA
+If you use any of these mods, install the listed components **before component 100**. The overhaul applies the patches automatically.
 
-This component allows vanilla Shadowdancers to take advantage of RR's new HLAs, if RR is installed first (crucial). RR does not support shadowdancers on its own, and this ensures the new HLAs are provided. The overhauled Shadowdancer does not use RR; this component exists only for those who are not interested in the overhaul and just want the vanilla kit to feel included in RR.
+| Mod | Component | What the overhaul changes |
+| --- | --- | --- |
+| Pits of Despair | 0 | Gives Nephetel the new kit and adjusts thief skills. |
+| Fade | 93 | Gives Fade the new kit and adjusts thief skills. |
+| Convenient EE NPCs | 663 | Updates the Shadowdancer version of Hexxat in BG2EE and EET. |
+| Kaelyn's Item Pack | 304 | Lets the Kukri of the Eclipse recognize the new kit. |
+| EE Fixpack | 0 | Allows Shadow Shield's protection from instant death to use the Fixpack's death immunity spell state. |
+| The War of Bloom and Rot | 0 or 1 | Lets Shadow Dance evade an additional breath weapon in IWDEE. |
 
-## Compatibility & Notes
+## Building your shadowdancer
 
-It should be compatible with anything that does not modify the shadowdancer kit directly. My other mods will take this mod into account if they make shadowdancer-specific changes.
+Choose any **non-lawful alignment**. You need at least **10 Strength**, **15 Dexterity** and **12 Charisma**.
 
-I would suggest installing my tweaks in ZSTweaks for Assassination to make the remaining thief HLA even more rewarding, along with my other thematic rogue tweaks, including THAC0 improvements for rogues. For BG, I also highly recommend installing something that enables the Evasion ability from IWD, to make thieves more powerful than they are, as they should be. And something that allows them to take 3 pips in dual wielding, for crying out loud.
+You have 40 thief skill points to spend at level 1 and 15 at each subsequent level. You can't set snares, put points into Set Traps or dual-class. Your bond with your shadow also prevents you from casting Find Familiar.
 
-It is currently compatible with PoD (Pits of Despair), the only mod I know of that introduces joinable NPC shadowdancers. That mod is not yet available, but compatibility is included nevertheless. It is highly recommended regardless, because vanilla shadowdancer is comparatively unremarkable.
+Your base backstab multiplier is **×2 at levels 1–6**, **×3 at levels 7–12** and **×4 from level 13**. [Shadowstep](#shadow-jumps) temporarily raises ×2 to ×3 or ×3 to ×4. A critical hit with [One With The Dark](#one-with-the-dark) can take you from ×4 to ×5.
 
-## Notes for users & issues
+### Level progression
 
-- **CTRL+R Warning:** Using CTRL+R while an ability is on cooldown will prevent it from being restored. This affects any shadowdancer or summoned shadow ability with a cooldown timer.
-- **Planeshift Exploit:** It is possible to get a guaranteed hit at the very end of Planeshift's Time Stop effect due to the engine bug associated with Time Stop duration. You can attack safely once the "Talk" button reappears in the UI, whether Time Stop is still active or not. Whether you abuse this is up to you.
-- **Planeshift & Time Stop:** Because it uses a Time Stop effect, Planeshift can be cast repeatedly to wait out hostile effects without risk. For a less cheesy alternative, Blink is also available.
-- **Summoned Shade Balance:** The summoned shade may be overpowered at high levels. Feedback on its performance is welcome.
-- **Shadow Call Logging:** These spells may log their sub-spells twice in the combat log. This is a known, harmless visual bug.
-- **Hide in Plain Sight Bug:** Pausing at the wrong moment when using Hide in Plain Sight can cause the ability to trigger multiple times. This does not cause any problems, since extra instances are removed on the next cast, but I've implemented some defensive fixes to limit it.
-- **Summon Nighthaunt Unlock:** Because of the necessary hack used to blocking Summon Nighthaunt HLA until level 30, force-leveling more than one level at a time might not properly detect your character is at the required level 30 to unlock it, rendering the unlocking impossible. Play normally, or test it carefully.
+You gain one daily use of **Shadowstep** at level 1 and another at every odd level thereafter. **Shadow Pool** and **Shadow Evade** have separate daily uses.
+
+| Level | Your abilities | Your companion |
+| --- | --- | --- |
+| 1 | Hide in Plain Sight, Shadowstep, Shadow Leap, Stealthy, Natural Evasion and Infravision | — |
+| 3 | Summon Shadow once per day | Shadow Wisp. Summoning grants you +6 HP. |
+| 5 | Shadow Pool once per day | — |
+| 6 | Shadow Evade once per day and through Shadow Pool | — |
+| 7 | Slippery Mind and ×3 backstabs | — |
+| 10 | Shadow Haven, Darkness in the pool and a second daily use of both Shadow Pool and Shadow Evade | Lesser Shadow learns Blink. |
+| 13 | ×4 backstabs | Summoning brings your bonus to +12 HP. |
+| 14 | Third Shadow Evade use and 20% damage resistance during Evade | — |
+| 15 | Third Shadow Pool use and access to Silence | — |
+| 16 | — | Shadow gains an off-hand attack and Spectral Touch. |
+| 22 | — | Greater Shadow, gains another use of Spectral Touch. Summoning brings your bonus to +24 HP. |
+| 28+ | Optional Summon Shadowlord HLA | Shadowlord replaces Greater Shadow if you take the HLA. Gains another use of Spectral Touch |
+
+### Stealth and passives
+
+**Hide in Plain Sight** is an innate ability, separate from the Stealth button. It lets you vanish for up to 20 seconds even while someone is watching. The attempt is instant and can't be interrupted. **Taking damage disables it for one round.** Your current Hide in Shadows score determines the chance of success.
+
+| Hide in Shadows | Success | Hide in Shadows | Success |
+| --- | --- | --- | --- |
+| 0–30 | 33% | 101–150 | 90% |
+| 31–50 | 50% | 151–200 | 95% |
+| 51–75 | 66% | 201–250 | 99% |
+| 76–100 | 80% | 251+ | 100% |
+
+The cooldown applies even if you fail. It starts at one turn and falls by one round at level 5 and every five levels thereafter, reaching two rounds at level 40.
+
+Your companion's stealth bonus counts toward these thresholds. With 145 in Hide in Shadows you have a 90% chance to disappear. Bring your shadow close and the score rises to 155, giving you a 95% chance.
+
+- **Stealthy** gives +15 to Hide in Shadows and Move Silently at level 1. Each odd level from 3 onward adds another 5 to both skills.
+- **Natural Evasion** improves Armor Class (AC) and movement rate by 2 and all saving throws by 1.
+- **Infravision** is available to every shadowdancer. All races except humans and halflings also gain +5 to Find Traps.
+- **Slippery Mind** (level 7) gives +1 to saves against Enchantment and Illusion. Each round you spend under a harmful mental effect, you have a 50% chance to attempt a Save vs. Breath at −4 to break free. The chance to **attempt** the save rises by 10% at levels 12, 19, 26, 33 and 40. At level 40 you get a roll every round. You still have to make the save.
+- **Shadow Haven** (level 10) grants immunity to blindness, including magical darkness, and restores 1 HP per round while you're invisible. Magical detection can no longer reveal you during Hide in Plain Sight or Shadow Evade. True Sight can still reveal other forms of invisibility, and some creatures see invisible opponents naturally.
+
+## Shadow jumps
+
+**Shadowstep** has two forms. Both are instant, preserve invisibility and leave your action for the round available. Neither can be interrupted. They share the same daily uses. Closing the menu without choosing spends a use.
+
+- **Planeshift** buys you about seven seconds to cross a crowded battlefield while time stands still for everyone else. You move 50% faster, can't be detected or targeted and automatically resist effects that allow a saving throw. You can't attack or cast spells until you return.
+- **Blink** takes you straight to a visible spot. Use it when you want to strike immediately.
+
+After either jump, you're briefly invisible and undetectable. You have about **four seconds** to land a blow. The first hit that gets past the enemy's weapon immunities counts as a **backstab from any angle**, even if you jumped in plain sight. Your multiplier rises by one if it's below x4. You still need a successful attack roll against a foe vulnerable to backstabs.
+
+**Shadow Leap** is a short teleport that recharges every **five rounds**. It briefly disrupts enemy targeting and preserves any invisibility you already have. It costs your action for the round and can be interrupted. To backstab from any angle after a Leap, **hide before you jump**. [Shadebound](#shadebound) lets you do it in plain view.
+
+| Combat bonus | Shadowstep | Shadow Leap |
+| --- | --- | --- |
+| THAC0 and damage | +2 each | +1 each |
+| Minimum damage roll | +1 | — |
+| Weapon speed factor | Improves by 5 | Improves by 2 |
+| Critical hit chance | +10% | +5% |
+| Armor Class | +3 | +2 |
+| Saving throws | +1 | +1 |
+
+Both jumps give you about four seconds of combat bonuses. Your first hit ends Leap's bonuses and the offensive benefits of Shadowstep. Leaping while Shadowstep is active grants no extra bonuses. Shadowstep also prevents critical misses and briefly keeps direct damage from killing you. Instant-death effects can still kill you.
+
+**Rod of Shadowstep** was also updated to let you use my version of Shadowstep, both Blink and Planeshift variants, with three charges that recharge after a full rest.
+
+## Shadow Evade
+
+For one turn you gain Improved Invisibility, immunity to backstabs, better AC against each weapon damage type and resistance to all damage. Resistance starts at **12% at level 6** and rises by 1% per level to **20% at level 14**. The AC bonus improves from +1 to +2 at level 10 and +3 at level 14.
+
+Shadow Evade is instant and can't be dispelled. At level 10, Shadow Haven also protects its invisibility from magical detection. You keep Shadow Evade when you learn [Shadow Form](#defense-and-control). Casting one ends the other. Neither stacks with Hardiness, Defensive Stance or Spirit Form.
+
+## Shadow Pool
+
+Each daily use lets you cast one ability from the pool. At level 6, for instance, you can cast Shadow Evade once on its own and then spend a pool use to cast it again. Or you can save that use for a Blink when you're out of Shadowsteps.
+
+| Level | Uses per day | New choices added to the pool |
+| --- | --- | --- |
+| 5 | 1 | Phantom Daze, Silent Image, Blink and Planeshift |
+| 6 | 1 | Shadow Evade |
+| 10 | 2 | Darkness |
+| 15 | 3 | Silence |
+| Improved Shadow Pool | 4 on the first pick | Shadow Shield and Mass Invisibility |
+
+### Phantom Daze
+
+On a failed Save vs. Spell, one enemy stands helpless for up to five rounds. The victim loses immunity to backstabs and sneak attacks, suffers a 4-point AC penalty and has Dexterity reduced to 6 if higher. Damage resistances drop by 10%. Damage immunities remain intact.
+
+Each hit gives the victim an **85% chance to attempt another Save vs. Spell** at +2 to break free. Every 10 shadowdancer levels, that chance drops by 15% and both saves take a cumulative −1 penalty.
+
+Constructs, creatures using True Sight and creatures that see through illusions are immune.
+
+### Other pool abilities
+
+- **Silent Image** creates one illusory duplicate plus another every three levels, up to eight. You start with two at level 5. The images can take hits for you and last one round per level unless dispelled.
+- **Darkness** blinds enemies in a 15-foot radius, even those with Infravision. Blindness can linger for a round after they leave. Shadowdancers, fiends, celestials, dragons and undead are immune.
+- **Silence** affects creatures within 15 feet of the chosen point when you cast it. Anyone except you must save vs. Spell or fall silent for one round per level. Leaving won't restore speech. Creatures that enter later are safe.The penalty associated with the saving throw improves by 1 every 10 shadowdancer levels.
+
+### Improved Shadow Pool
+
+Each time you take this HLA, you gain one daily use of the pool. With the default limit of three picks, that's **six uses per day** in all. The first pick also unlocks two spells.
+
+- **Shadow Shield** lasts two turns and blocks the first five physical hits. It grants Blur (+3 AC and +1 to saves), +20 to both stealth skills and protection against Necromancy, level drain and instant death. Dispel Magic can remove the shield. True Sight can't.
+- **Mass Invisibility** grants Improved Invisibility to nearby allies. It lasts 14 rounds through level 29 and gains one round at level 30 and every two levels thereafter, reaching 20 rounds at level 40.
+
+## Summon Shadow
+
+Once per day you can call a spectral companion from the Plane of Shadow that shares your alignment and is soul-bound to you. It arrives invisible and stays for eight hours or until slain. Only one friendly summoned shadow can be active in an area at a time. It doesn't count toward the normal summoning limit.
+
+Your shadow attacks enemies on sight by default. Speak to it to have it fight only in self-defense or wait for orders. Tell it to wait for orders before sending it ahead to scout. That way, it can use Stealth and clear the fog of war without picking a fight.
+
+**Summoning your shadow permanently increases your maximum HP.** The total bonus is **+6 at levels 3–12**, **+12 at 13–21** and **+24 from level 22**. Summon it again after reaching a new tier to collect the increase. Repeated summons in the same tier give no extra HP, and you keep the bonus if your shadow dies. This is effectively a similar effect to Find Familiar, and the reason they can't that cast that spell.
+
+### How your shadow grows
+
+Your companion matches your level up to 27 Hit Dice. From level 28 you can take **Summon Shadowlord** to replace Summon Shadow permanently. You still get one summon per day, but your companion can now grow with you in level indefinitely. Without the upgrade, you keep the Greater Shadow.
+
+The last column gives the enemy's Save vs. Spell modifier against your shadow's blinding touch.
+
+| Your level | Companion | Weapon | Magic Resistance | Enemy's save |
+| --- | --- | --- | --- | --- |
+| 3–9 | Shadow Wisp | +1 | 10% | +3 |
+| 10–15 | Lesser Shadow | +2 | 12% | +2 |
+| 16–21 | Shadow | +3 | 15% | +1 |
+| 22+ | Greater Shadow | +4 | 17% | No modifier |
+| 28+ with the HLA | Shadowlord | +5 | 20% | −2 |
+
+The Wisp starts with 100 in Hide in Shadows and Move Silently. Each odd level from 5 onward adds 5 to both. Nearby party members gain +10 to both skills.
+
+Your shadow regenerates 1 HP every three rounds, plus 1 HP per round while invisible. It's immune to cold, electricity, acid and poison. It can't be blinded, turned, banished, mazed, imprisoned, backstabbed or critically hit.
+
+At level 16 it becomes immune to normal weapons. From level 22 it also ignores +1 weapons. The Shadowlord keeps those immunities, gains another attack per round and has 22 Dexterity.
+
+### Fighting alongside your shadow
+
+The shadow's main attack deals **1d6 crushing damage plus its weapon bonus** and is not affected by Strength (they are in fact immune to stat changes). It restores 1 HP to the shadow when it hits a living foe unprotected by Stoneskin.
+
+A foe that fails a Save vs. Spell takes an extra 1d2 magic damage and can be blinded for two rounds. If the blindness takes hold, it also suppresses backstab immunity for those two rounds. That's a handy way to deal with pesky enemies with immunities.
+
+Your shadow can backstab from any angle for double damage. Before level 16, a backstab can also drain up to 2 Strength for one turn on a failed Save vs. Death at −4. From level 16, a new off-hand attack takes over the Strength drain. Backstabs against living foes now deal an extra 1d6 magic damage, which heals your shadow. Excess healing becomes temporary HP.
+
+### Companion abilities
+
+The Wisp starts with **Invisibility (10-foot radius)**, **Umbral Swap** and its own version of **Shadow Evade**.
+
+- **Umbral Swap** lets your shadow instantly trade places with an ally **once per turn**. The ally stops attacking and turns invisible for two rounds. Even enemies that see through invisibility briefly lose their target. For those two rounds the shadow gains +4 AC against all weapon damage types, +2 THAC0 and **one extra attack per round**. It also gains 7% damage resistance for the first round.
+- **Shadow Evade** recharges every 12 rounds. It starts at two rounds and blocks one physical hit. Each evolution adds one round and one more hit. Your shadow also gains Improved Invisibility, +4 AC, +1 to saves, 10% extra damage resistance and regeneration of 1 HP every two seconds. A Shadowlord gains another 10% Magic Resistance.
+- **Shadowstep** gives the Lesser Shadow [Blink](#shadow-jumps) at level 10. It can teleport once every five rounds. Its first eligible hit within four seconds counts as a backstab from any angle.
+
+### Spectral Touch
+
+From level 16, your shadow can drain a living creature's life and Strength. The magic damage heals your shadow, with any excess becoming temporary HP. Cast from invisibility to bypass Magic Resistance and stay hidden until the touch lands. Each cast has a 10% chance to deal an extra 2d6 magic damage.
+
+| Companion | Uses per day | Magic damage | Strength drain |
+| --- | --- | --- | --- |
+| Shadow | 1 | 4d6 | 2 |
+| Greater Shadow | 2 | 5d6 | 3 |
+| Shadowlord | 3 | 6d6 | 4 |
+
+The Strength drain lasts one turn and can't reduce Strength below 1. A victim already at 1 Strength loses a level instead.
+
+## High-level abilities
+
+**Use Any Item** is the only standard thief HLA you keep. **Shadow Strike** takes the place of Assassination and requires [Shadebound](#shadebound). [Improved Shadow Pool](#improved-shadow-pool) expands your spell choices and [Summon Shadowlord](#how-your-shadow-grows) upgrades your companion at level 28 or later.
+
+### One With The Dark
+
+Casting speed, movement rate and weapon speed factor improve permanently by 2. You can backstab from any angle and never critically miss. Critical hits and backstabs can also set up your next attack.
+
+| Trigger | Benefit | How often |
+| --- | --- | --- |
+| Critical hit | Suppress the target's backstab immunity for two rounds. | Once every six rounds |
+| Critical hit | Turn invisible and gain +1 to your backstab multiplier for two rounds. | Once per turn |
+| Backstab | Gain 10% critical hit chance for four rounds. | Once per turn |
+
+### Shadebound
+
+Shadebound doubles the THAC0, damage, weapon speed and critical hit bonuses of [Shadowstep and Shadow Leap](#shadow-jumps). After a Leap, your first eligible hit within four seconds counts as a backstab even if you're visible. You keep Leap's defensive bonuses too.
+
+While Shadow Evade or Shadow Form is active, you gain an extra +1 to movement rate, 10% Magic Resistance and 5% damage resistance.
+
+Each hit against you has a 5% chance to trigger a counterattack that also restores the full duration of Shadow Evade or Shadow Form. **This can happen only once every three rounds.** The attacker takes 3d6 magic damage and is stunned for one round. A Save vs. Spell at −2 halves the damage and prevents the stun.
+
+### Shadow Strike
+
+**Requires Shadebound.** For one turn you gain +2 THAC0, +2 damage and one of the effects below on every backstab. For the **first 10 seconds**, every eligible hit is a backstab. Choose one strike each time you cast. A new choice replaces the old one, and closing the menu without choosing spends the use.
+
+- **Veiling Strike** blinds the target for four rounds unless it saves vs. Spell at −4. Each backstab has a 30% chance to turn you invisible for two rounds, rising to 60% if the target is already blind.
+- **Chilling Strike** adds 1d6+1 cold and 1d6+1 magic damage, rising to 2d6+2 of each against blinded targets. Each backstab has a 20% chance to force a Save vs. Death (−2 if blind). Failure means a one-round stun or two rounds of Slow.
+- **Enervating Strike** halves the target's Strength and movement rate for eight rounds on a failed Save vs. Death at −2. A second backstab during that time forces another Save vs. Death at −2. If the target fails again, it deals minimum physical damage and suffers penalties of 5 to THAC0, 2 to AC and 1 to saves. All penalties expire together.
+
+**Facing an enemy immune to backstabs?** Try [Phantom Daze](#phantom-daze), your shadow's blinding touch or a critical hit with One With The Dark. Once the immunity drops, activate Shadow Strike to make the most of those ten seconds.
+
+### Defense and control
+
+- **Shadow Form** grants Improved Invisibility, immunity to backstabs, +4 AC against each weapon damage type, 40% damage resistance and regeneration of 1 HP per second. Divination spells can't reveal you, and Dispel Magic can't end the effect. It lasts one turn plus a round every four levels after level 20, reaching 15 rounds at level 40.
+- **Shadow Dance** lets you dodge attacks such as dragon breath, Fireball and Skull Trap for five rounds. You gain immunity to missiles, +6 AC, +3 to saves and +4 movement rate. You also turn invisible for three seconds each round. Dispel Magic and Breach can't end the dance.
+- **Self-Concealment** gives +1 AC and 4% resistance to all damage per rank by default. You can take it three times.
+- **Shadow Maze** traps enemies within 7 feet of you for 5–14 rounds unless they save vs. Spell at −4. The penalty increases by 1 at level 28 and every eight levels thereafter.
+- **Shadow Twin** creates a controllable copy for two turns with 60% of your level and HP and the abilities appropriate to that level. It can't make another twin or summon a shadow. You can select this HLA once by default.
+
+## Configuration
+
+Edit the numbers in `ZS_ShadowdancerOverhaul/zs_sd_prefs.txt` before installing component 100. Keep the quotation marks and leave `zs_debug` at `0`.
+
+| Setting | Default | Effect |
+| --- | --- | --- |
+| `zs_sd_selfconcealment_dr` | `4` | Percentage of damage resistance per rank of Self-Concealment. Choose 1–10. The default gives 12% at three ranks. |
+| `zs_shadow_twin_max_uses` | `1` | Maximum number of times you can select Shadow Twin. Each pick grants one daily use. |
+| `zs_improved_shadow_pool_max_uses` | `3` | Maximum number of times you can select Improved Shadow Pool. Each pick adds one daily use to the pool. |
+
+Both selection limits must be at least 1. Raising a limit lets you spend more HLA picks on that ability.
+
+## Play tips and known issues
+
+- **Avoid Ctrl+R while an ability is recharging.** It can remove the timer that restores the ability. This affects both you and your summoned shadow.
+- **Planeshift** uses Time Stop. You can chain uses to wait out hostile effects. The engine can also allow a guaranteed hit just as the Talk button returns at the end of Planeshift.
 
 ## Credits
 
-- All the community on **Discord** for helpful insights and suggestions
-- MephistoSatanDevil for the translation to Simplified Chinese
-- zenblack for providing cool icons
-- **BeamDog** for introducing me to the shadowdancer kit, which is still my favorite class/kit conceptually. This mod is really my way of making me like it functionally too.
+- Everyone on Discord who offered insights and suggestions
+- MephistoSatanDevil for the Simplified Chinese translation
+- zenblack for the icons
+- SAULER for testing and reporting issues
+- Beamdog for introducing me to the Shadowdancer. It's still my favorite kit conceptually. This mod is my way of making it my favorite to play, too.

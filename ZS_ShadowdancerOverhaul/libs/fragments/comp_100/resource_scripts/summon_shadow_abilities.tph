@@ -1,0 +1,23 @@
+COPY_EXISTING ~zssdvmp0.spl~ ~override~ // Spectral Touch
+    LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@204) desc=RESOLVE_STR_REF(@205) END
+
+OUTER_SET is_iwdee = GAME_IS ~iwdee~
+OUTER_SET is_bgee = GAME_IS ~bgee~
+
+COPY_EXISTING ~zssdvmp3.spl~ ~override~ // Spectral Touch
+    PATCH_IF is_iwdee BEGIN
+        LPF ALTER_EFFECT INT_VAR match_opcode = 139 match_parameter1=41495 parameter1=35498 END
+    END ELSE PATCH_IF is_bgee BEGIN
+        LPF ALTER_EFFECT INT_VAR match_opcode = 139 match_parameter1=41495 parameter1=25802 END
+    END
+
+COPY_EXISTING ~zs#sdsf.spl~ ~override~ // Shadow shadowstep
+    LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@206) desc=RESOLVE_STR_REF(@207) END
+
+COPY_EXISTING ~zs#sdsg.spl~ ~override~ // Shade Shadow Evade
+    LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@208) desc=RESOLVE_STR_REF(@209) END
+    LPF ALTER_EFFECT INT_VAR match_opcode = 139 parameter1=RESOLVE_STR_REF(@20209) END
+
+COPY_EXISTING ~zs#sdsn.spl~ ~override~ // Shadow Pool (improved version via HLA)
+    LPF ALTER_SPELL INT_VAR name=RESOLVE_STR_REF(@220) desc=RESOLVE_STR_REF(@221) END
+    LPF ALTER_EFFECT INT_VAR match_opcode = 139 parameter1=RESOLVE_STR_REF(@22200) END
