@@ -34,7 +34,7 @@ MENTE SFUGGENTE: La mente dell'ombra danzante diventa difficile da soggiogare e 
 
 – Al 10° livello, ottiene il beneficio passivo Rifugio d'Ombra.
 
-RIFUGIO D'OMBRA: L'ombra danzante diventa immune alla cecità. Mentre è invisibile, rigenera 1 Punto Ferita per round. L'individuazione magica non può rivelarla mentre utilizza Elusione d'Ombra o Nascondersi in Piena Vista. Soltanto Visione del Vero può dissolvere le altre forme di invisibilità dell'ombra danzante.
+RIFUGIO D'OMBRA: L'ombra danzante diventa immune alla cecità. Mentre è invisibile, rigenera 1 Punto Ferita per round. L'individuazione magica non può rivelarla mentre utilizza Elusione d'Ombra o Nascondersi in Piena Vista. Soltanto Vera Vista può dissolvere le altre forme di invisibilità dell'ombra danzante.
 
 Svantaggi:
 – Il moltiplicatore della Pugnalata alle Spalle aumenta più lentamente rispetto a quello del ladro:
@@ -86,7 +86,7 @@ Il torpore infligge una penalità pari a -4 alla Classe Armatura e riduce la Des
 
 Ogni colpo subito dà alla vittima l'85% di probabilità di poter effettuare un tiro-salvezza contro Incantesimi con un bonus pari a +2 per liberarsi. Ogni 10 livelli dell'ombra danzante, la probabilità di effettuare questo tiro-salvezza diminuisce di 15 punti percentuali ed entrambi i tiri-salvezza subiscono una penalità cumulativa pari a -1.
 
-I costrutti e le creature sotto l'effetto di Visione del Vero sono immuni, così come le creature in grado di vedere attraverso le illusioni, come draghi e demoni.~
+I costrutti e le creature sotto l'effetto di Vera Vista sono immuni, così come le creature in grado di vedere attraverso le illusioni, come draghi e demoni.~
 
 @5010 = ~Immagine Silenziosa~
 @5011 = ~Immagine Silenziosa
@@ -220,7 +220,7 @@ IMMAGINE SILENZIOSA
 Crea illusioni visive che distolgono gli attacchi dall'ombra danzante per 1 round per livello. L'incantesimo crea 1 immagine, più 1 ogni 3 livelli, fino a un massimo di 8. Le immagini possono essere dissolte.
 
 TORPORE ILLUSORIO
-Questa abilità annebbia la mente del bersaglio con illusioni. Un tiro-salvezza contro Incantesimi fallito lascia il bersaglio inerme per un massimo di 5 round. La Destrezza scende a 6, se era superiore, la Classe Armatura peggiora di 4 e le resistenze ai danni diminuiscono del 10% (se non sono già pari o superiori al 100%). Il torpore sopprime l'immunità alla Pugnalata alle Spalle. Ogni colpo subito ha l'85% di probabilità di consentire alla vittima di riscuotersi dal torpore, se effettua con successo un tiro-salvezza contro Incantesimi. I costrutti e le creature che vedono attraverso le illusioni o sono sotto l'effetto di Visione del Vero sono immuni.
+Questa abilità annebbia la mente del bersaglio con illusioni. Un tiro-salvezza contro Incantesimi fallito lascia il bersaglio inerme per un massimo di 5 round. La Destrezza scende a 6, se era superiore, la Classe Armatura peggiora di 4 e le resistenze ai danni diminuiscono del 10% (se non sono già pari o superiori al 100%). Il torpore sopprime l'immunità alla Pugnalata alle Spalle. Ogni colpo subito ha l'85% di probabilità di consentire alla vittima di riscuotersi dal torpore, se effettua con successo un tiro-salvezza contro Incantesimi. I costrutti e le creature che vedono attraverso le illusioni o sono sotto l'effetto di Vera Vista sono immuni.
 
 ELUSIONE D'OMBRA (6° livello)
 Riserva d'Ombra permette un ulteriore uso di questa abilità.
@@ -238,7 +238,7 @@ Le creature entro 4,5 metri dal punto scelto al momento del lancio devono effett
 Questa abilità permette all'ombra danzante di potenziare la propria Riserva d'Ombra. Ogni selezione conferisce un uso giornaliero aggiuntivo di Riserva d'Ombra. La prima sblocca anche Scudo d'Ombra e Invisibilità di Massa.
 
 SCUDO D'OMBRA
-Avvolge il lanciatore in un manto di ombre mutevoli che blocca i primi 5 colpi fisici. Conferisce Sfocatura (+3 alla Classe Armatura, +1 ai tiri-salvezza), +20 a Nascondersi tra le Ombre e Muoversi Silenziosamente, e immunità agli incantesimi di Necromanzia, al Risucchio di Livello e alla morte istantanea. Lo scudo può essere rimosso da Dissolvi Magie, ma non da Visione del Vero.
+Avvolge il lanciatore in un manto di ombre mutevoli che blocca i primi 5 colpi fisici. Conferisce Sfocatura (+3 alla Classe Armatura, +1 ai tiri-salvezza), +20 a Nascondersi tra le Ombre e Muoversi Silenziosamente, e immunità agli incantesimi di Necromanzia, al Risucchio di Livello e alla morte istantanea. Lo scudo può essere rimosso da Dissolvi Magie, ma non da Vera Vista.
 
 INVISIBILITÀ DI MASSA
 Quando questo incantesimo viene lanciato, tutte le creature alleate nell'area ottengono Invisibilità Potenziata per 14 round. La durata aumenta di 1 round al 30° livello e ogni 2 livelli successivi, fino a un massimo di 20 round al 40° livello.
@@ -256,7 +256,7 @@ IMMAGINE SILENZIOSA
 Crea illusioni visive che distolgono gli attacchi dall'ombra danzante per 1 round per livello. L'incantesimo crea 1 immagine, più 1 ogni 3 livelli, fino a un massimo di 8. Le immagini possono essere dissolte.
 
 TORPORE ILLUSORIO
-Questa abilità annebbia la mente del bersaglio con illusioni. Un tiro-salvezza contro Incantesimi fallito lascia il bersaglio inerme per un massimo di 5 round. La Destrezza scende a 6, se era superiore, la Classe Armatura peggiora di 4 e le resistenze ai danni diminuiscono del 10% (se non sono già pari o superiori al 100%). Il torpore sopprime l'immunità alla Pugnalata alle Spalle. Ogni colpo subito ha l'85% di probabilità di consentire alla vittima di riscuotersi dal torpore, se effettua con successo un tiro-salvezza contro Incantesimi. I costrutti e le creature che vedono attraverso le illusioni o sono sotto l'effetto di Visione del Vero sono immuni.
+Questa abilità annebbia la mente del bersaglio con illusioni. Un tiro-salvezza contro Incantesimi fallito lascia il bersaglio inerme per un massimo di 5 round. La Destrezza scende a 6, se era superiore, la Classe Armatura peggiora di 4 e le resistenze ai danni diminuiscono del 10% (se non sono già pari o superiori al 100%). Il torpore sopprime l'immunità alla Pugnalata alle Spalle. Ogni colpo subito ha l'85% di probabilità di consentire alla vittima di riscuotersi dal torpore, se effettua con successo un tiro-salvezza contro Incantesimi. I costrutti e le creature che vedono attraverso le illusioni o sono sotto l'effetto di Vera Vista sono immuni.
 
 ELUSIONE D'OMBRA
 Riserva d'Ombra permette un ulteriore uso di questa abilità.
@@ -268,7 +268,7 @@ SILENZIO
 Le creature entro 4,5 metri dal punto scelto al momento del lancio devono effettuare con successo un tiro-salvezza contro Incantesimi o essere ridotte al silenzio per 1 round per livello. La penalità al tiro-salvezza è pari a -1 ogni 10 livelli dell'ombra danzante. Il lanciatore è immune.
 
 SCUDO D'OMBRA
-Avvolge il lanciatore in un manto di ombre mutevoli che blocca i primi 5 colpi fisici. Conferisce Sfocatura (+3 alla Classe Armatura, +1 ai tiri-salvezza), +20 a Nascondersi tra le Ombre e Muoversi Silenziosamente, e immunità agli incantesimi di Necromanzia, al Risucchio di Livello e alla morte istantanea. Lo scudo può essere rimosso da Dissolvi Magie, ma non da Visione del Vero.
+Avvolge il lanciatore in un manto di ombre mutevoli che blocca i primi 5 colpi fisici. Conferisce Sfocatura (+3 alla Classe Armatura, +1 ai tiri-salvezza), +20 a Nascondersi tra le Ombre e Muoversi Silenziosamente, e immunità agli incantesimi di Necromanzia, al Risucchio di Livello e alla morte istantanea. Lo scudo può essere rimosso da Dissolvi Magie, ma non da Vera Vista.
 
 INVISIBILITÀ DI MASSA
 Quando questo incantesimo viene lanciato, tutte le creature alleate nell'area ottengono Invisibilità Potenziata per 14 round. La durata aumenta di 1 round al 30° livello e ogni 2 livelli successivi, fino a un massimo di 20 round al 40° livello.~
