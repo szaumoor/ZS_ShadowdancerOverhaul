@@ -8,9 +8,9 @@ Vantaggi:
 
 NASCONDERSI IN PIENA VISTA: L'ombra danzante svanisce per 20 secondi anche mentre è sotto osservazione. Il successo dipende dall'abilità Nascondersi tra le Ombre. Subire danni impedisce qualsiasi tentativo per 1 round. Il tempo di recupero diminuisce di 1 round al 5° livello e ogni 5 livelli successivi, fino a un minimo di 2 round.
 
-– Può utilizzare Passo d'Ombra una volta al giorno al 1° livello, ottenendo un uso aggiuntivo ogni 2 livelli successivi.
+– Può utilizzare Passo d'Ombra una volta al giorno al 1° livello, ottenendo un uso addizionale ogni 2 livelli successivi.
 
-PASSO D'OMBRA: Questa abilità ha due varianti. Spostamento Planare permette all'ombra danzante di muoversi non vista nel Piano delle Ombre per circa 7 secondi, mentre il tempo resta immobile per tutti gli altri. Durante questo periodo si muove più velocemente e resiste a tutti gli effetti che consentono un tiro-salvezza, ma non può attaccare o lanciare incantesimi. Balzo teletrasporta istantaneamente l'ombra danzante in un punto visibile. Entrambe le varianti conferiscono brevi bonus in combattimento e permettono di eseguire una Pugnalata alle Spalle da qualsiasi direzione con il successivo colpo messo a segno.
+PASSO D'OMBRA: Questa abilità ha due varianti. Spostamento Planare permette all'ombra danzante di muoversi senza essere vista nel Piano delle Ombre per circa 7 secondi, mentre il tempo resta immobile per tutti gli altri. Durante questo periodo si muove più velocemente e resiste a tutti gli effetti che consentono un tiro-salvezza, ma non può attaccare o lanciare incantesimi. Balzo teletrasporta istantaneamente l'ombra danzante in un punto visibile. Entrambe le varianti conferiscono brevi bonus in combattimento e permettono di eseguire una Pugnalata alle Spalle da qualsiasi direzione con il successivo colpo messo a segno.
 
 – Può utilizzare Salto d'Ombra una volta ogni 5 round.
 
@@ -22,7 +22,7 @@ EVOCARE OMBRA: Un'ombra del Piano delle Ombre risponde al richiamo dell'ombra da
 
 – Al 5° livello, può utilizzare Riserva d'Ombra una volta al giorno.
 
-RISERVA D'OMBRA: L'ombra danzante attinge energia dal Piano delle Ombre e la plasma per utilizzare Torpore Illusorio, Immagine Silenziosa o Passo d'Ombra. Alla riserva si aggiungono Elusione d'Ombra al 6° livello, Oscurità al 10° livello e Silenzio al 15° livello. Il 10° e il 15° livello conferiscono ciascuno un uso giornaliero aggiuntivo.
+RISERVA D'OMBRA: L'ombra danzante attinge energia dal Piano delle Ombre e la plasma per utilizzare Torpore Illusorio, Immagine Silenziosa o Passo d'Ombra. Alla riserva si aggiungono Elusione d'Ombra al 6° livello, Oscurità al 10° livello e Silenzio al 15° livello. Il 10° e il 15° livello conferiscono ciascuno un uso giornaliero addizionale.
 
 – Al 6° livello, può utilizzare Elusione d'Ombra una volta al giorno e questa abilità si aggiunge anche a Riserva d'Ombra. Ottiene ulteriori usi al 10° e al 14° livello.
 
@@ -90,7 +90,7 @@ I costrutti e le creature sotto l'effetto di Vera Vista sono immuni, così come 
 
 @5010 = ~Immagine Silenziosa~
 @5011 = ~Immagine Silenziosa
-Duplicati illusori imitano ogni movimento dell'ombra danzante per 1 round per livello. Una singola immagine ha il 50% di possibilità di subire un colpo destinato all'ombra danzante. Ogni immagine aggiuntiva rende più difficile colpire quella vera.
+Duplicati illusori imitano ogni movimento dell'ombra danzante per 1 round per livello. Una singola immagine ha il 50% di possibilità di subire un colpo destinato all'ombra danzante. Ogni immagine addizionale rende più difficile colpire quella vera.
 
 L'incantesimo crea 1 immagine, più 1 ogni 3 livelli, fino a un massimo di 8. Le immagini possono essere dissolte.~
 
@@ -117,7 +117,7 @@ Il fuoco fatuo può utilizzare Scambio Umbratile, Elusione d'Ombra e Invisibilit
 L'ombra può ora utilizzare Passo d'Ombra (Balzo) una volta ogni 5 round.
 
 – Ombra (dal 16° al 21° livello, arma naturale +3)
-L'ombra ottiene l'immunità alle armi normali e può utilizzare Tocco Spettrale una volta al giorno. Il suo nuovo attacco con la mano sinistra risucchia Forza, mentre le Pugnalate alle Spalle infliggono ora 1d6 punti di danno magico, trasferiti all'ombra sotto forma di guarigione o Punti Ferita aggiuntivi.
+L'ombra ottiene l'immunità alle armi normali e può utilizzare Tocco Spettrale una volta al giorno. Il suo nuovo attacco con la mano sinistra risucchia Forza, mentre le Pugnalate alle Spalle infliggono ora 1d6 punti di danno magico, trasferiti all'ombra sotto forma di guarigione o Punti Ferita addizionali.
 
 – Ombra Maggiore (dal 22° livello in poi, arma naturale +4)
 L'ombra ottiene l'immunità alle armi con incantamento +1 e un secondo uso giornaliero di Tocco Spettrale.~
@@ -192,7 +192,7 @@ COLPO VELATO
 Il bersaglio deve effettuare con successo un tiro-salvezza contro Incantesimi con una penalità pari a -4 o restare accecato per 4 round. Ogni Pugnalata alle Spalle ha inoltre il 30% di possibilità di rendere invisibile l'ombra danzante per 2 round. Questa possibilità sale al 60% se il bersaglio era già accecato.
 
 COLPO GELIDO
-Ogni Pugnalata alle Spalle infligge 1d6+1 punti di danno da freddo e 1d6+1 punti di danno magico aggiuntivi. Entrambi i valori raddoppiano contro i bersagli accecati. Ogni Pugnalata alle Spalle ha inoltre il 20% di possibilità di costringere il bersaglio a effettuare un tiro-salvezza contro Morte (con una penalità pari a -2 se è accecato). Se il tiro-salvezza fallisce, il bersaglio viene stordito per 1 round o rallentato per 2 round.
+Ogni Pugnalata alle Spalle infligge 1d6+1 punti di danno da freddo e 1d6+1 punti di danno magico addizionali. Entrambi i valori raddoppiano contro i bersagli accecati. Ogni Pugnalata alle Spalle ha inoltre il 20% di possibilità di costringere il bersaglio a effettuare un tiro-salvezza contro Morte (con una penalità pari a -2 se è accecato). Se il tiro-salvezza fallisce, il bersaglio viene stordito per 1 round o rallentato per 2 round.
 
 COLPO DEBILITANTE
 Un tiro-salvezza contro Morte fallito, con una penalità pari a -2, dimezza la Forza e il Fattore-movimento del bersaglio per 8 round. Una seconda Pugnalata alle Spalle durante questo periodo infligge penalità pari a -5 al THAC0, -2 alla Classe Armatura e -1 ai tiri-salvezza. Inoltre, la vittima infligge il danno fisico minimo. Queste penalità durano finché la debilitazione non svanisce. Ulteriori Pugnalate alle Spalle non possono rinnovarle.
@@ -205,7 +205,7 @@ Requisiti: Vincolo d'Ombra~
 
 @15 = ~Auto-Occultamento~
 @16 = ~Auto-Occultamento
-Le ombre avvolgono l'ombra danzante persino in pieno giorno. Ogni grado conferisce permanentemente +1 alla Classe Armatura e +%zs_sd_selfconcealment_dr%% di resistenza a tutti i danni. Questa abilità può essere selezionata fino a 3 volte.
+Le tenebre restano aggrappate all'ombra danzante persino in pieno giorno. Ogni grado conferisce permanentemente +1 alla Classe Armatura e +%zs_sd_selfconcealment_dr%% di resistenza a tutti i danni. Questa abilità può essere selezionata fino a 3 volte.
 
 Requisiti: solo Ombra Danzante~
 
@@ -235,7 +235,7 @@ Le creature entro 4,5 metri dal punto scelto al momento del lancio devono effett
 // improved shadow pool HLA, formerly Umbral Call
 @2107 = ~Riserva d'Ombra Potenziata~
 @2108 = ~Riserva d'Ombra Potenziata
-Questa abilità permette all'ombra danzante di potenziare la propria Riserva d'Ombra. Ogni selezione conferisce un uso giornaliero aggiuntivo di Riserva d'Ombra. La prima sblocca anche Scudo d'Ombra e Invisibilità di Massa.
+Questa abilità permette all'ombra danzante di potenziare la propria Riserva d'Ombra. Ogni selezione conferisce un uso giornaliero addizionale di Riserva d'Ombra. La prima sblocca anche Scudo d'Ombra e Invisibilità di Massa.
 
 SCUDO D'OMBRA
 Avvolge il lanciatore in un manto di ombre mutevoli che blocca i primi 5 colpi fisici. Conferisce Sfocatura (+3 alla Classe Armatura, +1 ai tiri-salvezza), +20 a Nascondersi tra le Ombre e Muoversi Silenziosamente, e immunità agli incantesimi di Necromanzia, al Risucchio di Livello e alla morte istantanea. Lo scudo può essere rimosso da Dissolvi Magie, ma non da Vera Vista.
@@ -310,7 +310,7 @@ Requisiti: solo Ombra Danzante~
 @71 = ~Salto d'Ombra
 Una volta ogni 5 round, l'ombra danzante può scivolare attraverso le ombre fino a un punto vicino. I nemici perdono per un istante il proprio bersaglio. Il salto richiede concentrazione e può essere interrotto. Non interrompe l'invisibilità, ma non la conferisce.
 
-Per 4 secondi o fino al primo colpo messo a segno, l'ombra danzante può eseguire una Pugnalata alle Spalle da qualsiasi direzione mentre è invisibile. I seguenti bonus hanno la stessa durata.
+Per 4 secondi o fino al primo colpo messo a segno, l'ombra danzante può eseguire una Pugnalata alle Spalle da qualsiasi direzione mentre è invisibile. I seguenti bonus hanno la stessa durata:
 
 – +1 al THAC0 e al danno
 – +2 alla Classe Armatura e +1 ai tiri-salvezza
@@ -352,7 +352,7 @@ L'ombra risucchia vita e Forza da una creatura vivente. Recupera 1 Punto Ferita 
 
 Il risucchio di Forza dura 1 turno, non è cumulativo e non può ridurre la Forza a un valore inferiore a 1. Una vittima la cui Forza è già pari a 1 perde invece un livello.
 
-Il tocco ha il 10% di possibilità di infliggere altri 2d6 punti di danno magico. Se utilizzato mentre l'ombra è invisibile, ignora la Resistenza alla Magia e l'ombra resta non vista finché il tocco non va a segno.~
+Il tocco ha il 10% di possibilità di infliggere altri 2d6 punti di danno magico. Se utilizzato mentre l'ombra è invisibile, ignora la Resistenza alla Magia e l'ombra resta nascosta finché il tocco non va a segno.~
 
 @206 = ~Passo d'Ombra~
 @207 = ~Passo d'Ombra
@@ -360,9 +360,9 @@ Una volta ogni 5 round, l'ombra può teletrasportarsi in qualsiasi punto visibil
 
 @208 = ~Elusione d'Ombra~ // summoned shadow version
 @209 = ~Elusione d'Ombra
-Una volta ogni 12 round, l'ombra può avvolgersi in un manto di oscurità. Per un Fuoco Fatuo d'Ombra, il manto dura 2 round e blocca il primo colpo fisico. Ogni volta che l'ombra si evolve, il manto dura 1 round in più e blocca 1 colpo aggiuntivo.
+Una volta ogni 12 round, l'ombra può avvolgersi in un manto di oscurità. Per un Fuoco Fatuo d'Ombra, il manto dura 2 round e blocca il primo colpo fisico. Ogni volta che l'ombra si evolve, il manto dura 1 round in più e blocca 1 colpo addizionale.
 
-Finché il manto è attivo, l'ombra ottiene i seguenti benefici.
+Finché il manto è attivo, l'ombra ottiene i seguenti benefici:
 
 – Invisibilità Potenziata
 – +4 alla Classe Armatura e +1 ai tiri-salvezza
@@ -402,9 +402,9 @@ Requisiti: solo Ombra Danzante~
 @254 = ~Signore delle Ombre~
 // END OF SUMMON SHADOW SPELLS
 
-@255 = ~Forza risucchiata~
+@255 = ~Forza Risucchiata~
 
-@500 = ~Ombra Gemella è disponibile per l'uso~
+@500 = ~Ombra Gemella è ora disponibile per l'uso~
 
 @700 = ~Nuova abilità passiva ottenuta: Rifugio d'Ombra~
 @702 = ~Nuova abilità attiva ottenuta: Evocare Ombra~
@@ -435,7 +435,7 @@ STATISTICHE:
 
 Abilità attivabili:
 – Passo d'Ombra 3 volte al giorno, utilizzato al livello del personaggio
-  Speciale: Spostamento Planare permette al portatore di muoversi non visto per circa 7 secondi mentre il tempo resta immobile. Balzo trasporta istantaneamente il portatore in un punto visibile. Entrambi conferiscono brevi bonus in combattimento e permettono di eseguire una Pugnalata alle Spalle da qualsiasi direzione con il successivo colpo messo a segno.
+  Speciale: Spostamento Planare permette al portatore di muoversi senza essere visto per circa 7 secondi mentre il tempo resta immobile. Balzo trasporta istantaneamente il portatore in un punto visibile. Entrambi conferiscono brevi bonus in combattimento e permettono di eseguire una Pugnalata alle Spalle da qualsiasi direzione con il successivo colpo messo a segno.
 
 Peso: 2~
 
