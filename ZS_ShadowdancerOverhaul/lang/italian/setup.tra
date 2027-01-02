@@ -30,7 +30,7 @@ ELUSIONE D'OMBRA: L'ombra danzante si avvolge nelle ombre per 1 turno, ottenendo
 
 – Al 7° livello, ottiene il beneficio passivo Mente Sfuggente.
 
-MENTE SFUGGENTE: La mente dell'ombra danzante diventa difficile da soggiogare e ottiene un bonus pari a +1 ai tiri-salvezza contro gli incantesimi di Ammaliamento e Illusione. Ogni round ha il 50% di probabilità di poter effettuare un tiro-salvezza contro Soffio con una penalità pari a -4 per liberarsi dagli effetti mentali dannosi. La probabilità di effettuare il tentativo aumenta del 10% al 12°, 19°, 26°, 33° e 40° livello.
+MENTE SFUGGENTE: La mente dell'ombra danzante diventa difficile da soggiogare e ottiene un bonus pari a +1 ai tiri-salvezza contro gli incantesimi di Incantamento/Charme e Illusione/Visione. Ogni round ha il 50% di possibilità di effettuare un tiro-salvezza contro Soffio con una penalità pari a -4 per liberarsi dagli effetti mentali dannosi. La possibilità di effettuare il tentativo aumenta del 10% al 12°, 19°, 26°, 33° e 40° livello.
 
 – Al 10° livello, ottiene il beneficio passivo Rifugio d'Ombra.
 
@@ -49,9 +49,9 @@ Svantaggi:
 – Non può utilizzare l'abilità Piazzare Trappole né assegnarle punti.
 – Non può biclassare.~
 
-@1 = ~Ispirato dai pittoreschi racconti di intrighi di corte del tuo padre adottivo, hai trascorso buona parte dell'infanzia immaginandoti come una spia al servizio del re del Cormyr. In questa veste, i tuoi doveri sono consistiti perlopiù nello sgusciare alle spalle dei distratti monaci di Candlekeep per augurare il buongiorno a Gorion nel suo studio. In più di un'occasione il tuo padre adottivo ha osservato che, per quanto apprezzi queste visite, gli piacerebbe riuscire a vederti durante una di esse. Negli ultimi tempi, tuttavia, hai cominciato a pensare che sapere quali scalini scricchiolano ti dia un vantaggio un po' sleale, e non vedi l'ora di mettere alla prova i tuoi talenti oltre le mura della fortezza.~
+@1 = ~I pittoreschi racconti di intrighi di corte del tuo padre adottivo ti sono stati di ispirazione e hai trascorso buona parte dell'infanzia immaginandoti come una spia al servizio del re del Cormyr. In questa veste, i tuoi doveri sono consistiti perlopiù nello sgusciare alle spalle dei distratti monaci di Candlekeep per augurare il buongiorno a Gorion nel suo studio. In più di un'occasione il tuo padre adottivo ha osservato che, per quanto apprezzi queste visite, gli piacerebbe riuscire a vederti durante una di esse. Negli ultimi tempi, tuttavia, hai cominciato a pensare che sapere quali scalini scricchiolano ti dia un vantaggio un po' sleale, e non vedi l'ora di mettere alla prova i tuoi talenti oltre le mura della fortezza.~
 
-@2 = ~È davvero raro che un ladro abbia l'opportunità di esercitarsi nelle finezze del mestiere davanti a un pubblico riconoscente. Nel tuo caso, quasi mezza città accorse per l'occasione, anche se, a onor del vero, la maggior parte dei presenti era venuta a vederti impiccare. Sei sempre andato fiero della tua capacità di svanire alla vista con poco più di una chiazza d'ombra a nasconderti e, durante la piuttosto lunga processione dalla prigione cittadina alla piazza del mercato, avevi avuto tutto il tempo di riflettere sui difetti della forca a tale riguardo. Per fortuna, chi aveva costruito quell'aggeggio era stato piuttosto generoso con la larghezza della trave. Passò un po' di tempo prima che uno spettatore particolarmente premuroso suggerisse al boia disorientato di guardare sotto il patibolo. A dire il vero, quello spettatore eri tu.
+@2 = ~È davvero raro che un ladro abbia l'opportunità di esercitarsi nelle finezze del mestiere davanti a un pubblico riconoscente. Nel tuo caso, quasi mezza città accorse per l'occasione, anche se, a onor del vero, la maggior parte dei presenti era venuta a vederti impiccare. Il tuo vanto è sempre stato saper svanire alla vista con poco più di una chiazza d'ombra a nasconderti e, durante la piuttosto lunga processione dalla prigione cittadina alla piazza del mercato, avevi avuto tutto il tempo di riflettere sui difetti della forca a tale riguardo. Per fortuna, chi aveva costruito quell'aggeggio era stato piuttosto generoso con la larghezza della trave. Passò un po' di tempo prima che uno spettatore particolarmente premuroso suggerisse al boia disorientato di guardare sotto il patibolo. A dire il vero, quello spettatore eri tu.
 
 Così, con il cuore pesante, hai deciso di portare il tuo spettacolo in viaggio e di scoprire quale accoglienza ti attenda nelle città di frontiera del Nord. Forse tra qualche anno il clamore si sarà placato e potrai tornare senza pericolo nei luoghi che frequentavi un tempo, anche se ne dubiti. Il borgomastro ha già offerto cinquecento monete d'oro a chiunque riesca a organizzare una seconda esibizione.~
 
@@ -84,13 +84,13 @@ Ombre illusorie annebbiano la mente di una creatura. Il bersaglio deve effettuar
 
 Il torpore infligge una penalità pari a -4 alla Classe Armatura e riduce la Destrezza a 6, se era superiore. Le resistenze ai danni diminuiscono di 10 punti percentuali. La vittima conserva le proprie immunità ai danni, ma perde qualsiasi immunità alla Pugnalata alle Spalle e all'Attacco Furtivo.
 
-Ogni colpo subito dà alla vittima l'85% di probabilità di poter effettuare un tiro-salvezza contro Incantesimi con un bonus pari a +2 per liberarsi. Ogni 10 livelli dell'ombra danzante, la probabilità di effettuare questo tiro-salvezza diminuisce di 15 punti percentuali ed entrambi i tiri-salvezza subiscono una penalità cumulativa pari a -1.
+Ogni colpo subito dà alla vittima l'85% di possibilità di effettuare un tiro-salvezza contro Incantesimi con un bonus pari a +2 per liberarsi. Ogni 10 livelli dell'ombra danzante, la possibilità di effettuare questo tiro-salvezza diminuisce di 15 punti percentuali ed entrambi i tiri-salvezza subiscono una penalità cumulativa pari a -1.
 
 I costrutti e le creature sotto l'effetto di Vera Vista sono immuni, così come le creature in grado di vedere attraverso le illusioni, come draghi e demoni.~
 
 @5010 = ~Immagine Silenziosa~
 @5011 = ~Immagine Silenziosa
-Duplicati illusori imitano ogni movimento dell'ombra danzante per 1 round per livello. Una singola immagine ha il 50% di probabilità di subire un colpo destinato all'ombra danzante. Ogni immagine aggiuntiva rende più difficile colpire quella vera.
+Duplicati illusori imitano ogni movimento dell'ombra danzante per 1 round per livello. Una singola immagine ha il 50% di possibilità di subire un colpo destinato all'ombra danzante. Ogni immagine aggiuntiva rende più difficile colpire quella vera.
 
 L'incantesimo crea 1 immagine, più 1 ogni 3 livelli, fino a un massimo di 8. Le immagini possono essere dissolte.~
 
@@ -120,13 +120,13 @@ L'ombra può ora utilizzare Passo d'Ombra (Balzo) una volta ogni 5 round.
 L'ombra ottiene l'immunità alle armi normali e può utilizzare Tocco Spettrale una volta al giorno. Il suo nuovo attacco con la mano sinistra risucchia Forza, mentre le Pugnalate alle Spalle infliggono ora 1d6 punti di danno magico, trasferiti all'ombra sotto forma di guarigione o Punti Ferita aggiuntivi.
 
 – Ombra Maggiore (dal 22° livello in poi, arma naturale +4)
-L'ombra ottiene l'immunità alle armi +1 e un secondo uso giornaliero di Tocco Spettrale.~
+L'ombra ottiene l'immunità alle armi con incantamento +1 e un secondo uso giornaliero di Tocco Spettrale.~
 
 @700000 = ~Evocare Signore delle Ombre~
 @700001 = ~Evocare Signore delle Ombre
 Evocare Signore delle Ombre sostituisce permanentemente Evocare Ombra. Il compagno dell'ombra danzante può ora superare i 27 Dadi-vita.
 
-La Destrezza del Signore delle Ombre sale a 22 e la sua arma naturale diventa +5. Ottiene 1 attacco per round aggiuntivo e un terzo uso giornaliero di Tocco Spettrale. La sua Elusione d'Ombra conferisce inoltre +10% alla Resistenza alla Magia.
+La Destrezza del Signore delle Ombre sale a 22 e la sua arma naturale diventa +5. Ottiene 1 attacco addizionale per round e un terzo uso giornaliero di Tocco Spettrale. La sua Elusione d'Ombra conferisce inoltre +10% alla Resistenza alla Magia.
 
 Requisiti: Ombra Danzante di 28° livello o superiore~
 
@@ -141,7 +141,7 @@ Può essere presente soltanto un'ombra di questo tipo alla volta nella stessa ar
 @10 = ~Nascondersi in Piena Vista
 L'ombra danzante può svanire per 20 secondi anche mentre è sotto osservazione. Il tentativo è istantaneo e non può essere interrotto, ma subire danni impedisce qualsiasi tentativo per 1 round.
 
-La probabilità di successo dipende dal valore attuale di Nascondersi tra le Ombre:
+La possibilità di successo dipende dal valore attuale di Nascondersi tra le Ombre:
 0-30: 33%
 31-50: 50%
 51-75: 66%
@@ -189,10 +189,10 @@ L'ombra danzante attinge potere dal Piano delle Ombre, ottenendo +2 al THAC0 e a
 Scegli un effetto per tutte le Pugnalate alle Spalle eseguite durante il turno. Un nuovo Colpo d'Ombra sostituisce il precedente.
 
 COLPO VELATO
-Il bersaglio deve effettuare con successo un tiro-salvezza contro Incantesimi con una penalità pari a -4 o restare accecato per 4 round. Ogni Pugnalata alle Spalle ha inoltre il 30% di probabilità di rendere invisibile l'ombra danzante per 2 round. Questa probabilità sale al 60% se il bersaglio era già accecato.
+Il bersaglio deve effettuare con successo un tiro-salvezza contro Incantesimi con una penalità pari a -4 o restare accecato per 4 round. Ogni Pugnalata alle Spalle ha inoltre il 30% di possibilità di rendere invisibile l'ombra danzante per 2 round. Questa possibilità sale al 60% se il bersaglio era già accecato.
 
 COLPO GELIDO
-Ogni Pugnalata alle Spalle infligge 1d6+1 punti di danno da freddo e 1d6+1 punti di danno magico aggiuntivi. Entrambi i valori raddoppiano contro i bersagli accecati. Ogni Pugnalata alle Spalle ha inoltre il 20% di probabilità di costringere il bersaglio a effettuare un tiro-salvezza contro Morte (con una penalità pari a -2 se è accecato). Se il tiro-salvezza fallisce, il bersaglio viene stordito per 1 round o rallentato per 2 round.
+Ogni Pugnalata alle Spalle infligge 1d6+1 punti di danno da freddo e 1d6+1 punti di danno magico aggiuntivi. Entrambi i valori raddoppiano contro i bersagli accecati. Ogni Pugnalata alle Spalle ha inoltre il 20% di possibilità di costringere il bersaglio a effettuare un tiro-salvezza contro Morte (con una penalità pari a -2 se è accecato). Se il tiro-salvezza fallisce, il bersaglio viene stordito per 1 round o rallentato per 2 round.
 
 COLPO DEBILITANTE
 Un tiro-salvezza contro Morte fallito, con una penalità pari a -2, dimezza la Forza e il Fattore-movimento del bersaglio per 8 round. Una seconda Pugnalata alle Spalle durante questo periodo infligge penalità pari a -5 al THAC0, -2 alla Classe Armatura e -1 ai tiri-salvezza. Inoltre, la vittima infligge il danno fisico minimo. Queste penalità durano finché la debilitazione non svanisce. Ulteriori Pugnalate alle Spalle non possono rinnovarle.
@@ -220,7 +220,7 @@ IMMAGINE SILENZIOSA
 Crea illusioni visive che distolgono gli attacchi dall'ombra danzante per 1 round per livello. L'incantesimo crea 1 immagine, più 1 ogni 3 livelli, fino a un massimo di 8. Le immagini possono essere dissolte.
 
 TORPORE ILLUSORIO
-Questa abilità annebbia la mente del bersaglio con illusioni. Un tiro-salvezza contro Incantesimi fallito lascia il bersaglio inerme per un massimo di 5 round. La Destrezza scende a 6, se era superiore, la Classe Armatura peggiora di 4 e le resistenze ai danni diminuiscono del 10% (se non sono già pari o superiori al 100%). Il torpore sopprime l'immunità alla Pugnalata alle Spalle. Ogni colpo subito ha l'85% di probabilità di consentire alla vittima di riscuotersi dal torpore, se effettua con successo un tiro-salvezza contro Incantesimi. I costrutti e le creature che vedono attraverso le illusioni o sono sotto l'effetto di Vera Vista sono immuni.
+Questa abilità annebbia la mente del bersaglio con illusioni. Un tiro-salvezza contro Incantesimi fallito lascia il bersaglio inerme per un massimo di 5 round. La Destrezza scende a 6, se era superiore, la Classe Armatura peggiora di 4 e le resistenze ai danni diminuiscono del 10% (se non sono già pari o superiori al 100%). Il torpore sopprime l'immunità alla Pugnalata alle Spalle. Ogni colpo subito ha l'85% di possibilità di consentire alla vittima di riscuotersi dal torpore, se effettua con successo un tiro-salvezza contro Incantesimi. I costrutti e le creature che vedono attraverso le illusioni o sono sotto l'effetto di Vera Vista sono immuni.
 
 ELUSIONE D'OMBRA (6° livello)
 Riserva d'Ombra permette un ulteriore uso di questa abilità.
@@ -256,7 +256,7 @@ IMMAGINE SILENZIOSA
 Crea illusioni visive che distolgono gli attacchi dall'ombra danzante per 1 round per livello. L'incantesimo crea 1 immagine, più 1 ogni 3 livelli, fino a un massimo di 8. Le immagini possono essere dissolte.
 
 TORPORE ILLUSORIO
-Questa abilità annebbia la mente del bersaglio con illusioni. Un tiro-salvezza contro Incantesimi fallito lascia il bersaglio inerme per un massimo di 5 round. La Destrezza scende a 6, se era superiore, la Classe Armatura peggiora di 4 e le resistenze ai danni diminuiscono del 10% (se non sono già pari o superiori al 100%). Il torpore sopprime l'immunità alla Pugnalata alle Spalle. Ogni colpo subito ha l'85% di probabilità di consentire alla vittima di riscuotersi dal torpore, se effettua con successo un tiro-salvezza contro Incantesimi. I costrutti e le creature che vedono attraverso le illusioni o sono sotto l'effetto di Vera Vista sono immuni.
+Questa abilità annebbia la mente del bersaglio con illusioni. Un tiro-salvezza contro Incantesimi fallito lascia il bersaglio inerme per un massimo di 5 round. La Destrezza scende a 6, se era superiore, la Classe Armatura peggiora di 4 e le resistenze ai danni diminuiscono del 10% (se non sono già pari o superiori al 100%). Il torpore sopprime l'immunità alla Pugnalata alle Spalle. Ogni colpo subito ha l'85% di possibilità di consentire alla vittima di riscuotersi dal torpore, se effettua con successo un tiro-salvezza contro Incantesimi. I costrutti e le creature che vedono attraverso le illusioni o sono sotto l'effetto di Vera Vista sono immuni.
 
 ELUSIONE D'OMBRA
 Riserva d'Ombra permette un ulteriore uso di questa abilità.
@@ -330,14 +330,14 @@ Le ombre danzanti, i celestiali, i draghi, i demoni e i non morti sono immuni.~
 // END OF SHADOWDANCER SPELLS
 
 // SUMMON SHADOW DIALOG
-@100 = ~La tua ombra si volta a guardarti con i suoi occhi informi. Una voce fredda e limpida risuona nella tua mente: "Salute, mio <PRO_LADYLORD>. Cosa comandi?"~
+@100 = ~La tua ombra si volta a guardarti con i suoi occhi informi. Una voce fredda e limpida risuona nella tua mente: "Salute, mio <PRO_LADYLORD>. Cosa comandi?"~ ~La tua ombra si volta a guardarti con i suoi occhi informi. Una voce fredda e limpida risuona nella tua mente: "Salute, mia <PRO_LADYLORD>. Cosa comandi?"~
 @101 = ~Attacca i nemici non appena li vedi.~
 @102 = ~Attacca soltanto chi ti attacca per primo.~
 @103 = ~Attacca soltanto chi mi attacca per primo.~
 @104 = ~Non fare nulla, a meno che non sia io a ordinartelo.~
 @105 = ~Anzi, continua come stavi facendo.~
-@106 = ~L'ombra si volta verso di te. "Sì, mio <PRO_LADYLORD>?"~
-@107 = ~"Come comandi, mio <PRO_LADYLORD>."~ // order
+@106 = ~L'ombra si volta verso di te. "Sì, mio <PRO_LADYLORD>?"~ ~L'ombra si volta verso di te. "Sì, mia <PRO_LADYLORD>?"~
+@107 = ~"Come comandi, mio <PRO_LADYLORD>."~ ~"Come comandi, mia <PRO_LADYLORD>."~ // order
 @108 = ~(L'ombra non ti presta alcuna attenzione. Sembra rispondere soltanto a chi l'ha evocata.)~
 // END SUMMON SHADOW DIALOG
 
@@ -352,7 +352,7 @@ L'ombra risucchia vita e Forza da una creatura vivente. Recupera 1 Punto Ferita 
 
 Il risucchio di Forza dura 1 turno, non è cumulativo e non può ridurre la Forza a un valore inferiore a 1. Una vittima la cui Forza è già pari a 1 perde invece un livello.
 
-Il tocco ha il 10% di probabilità di infliggere altri 2d6 punti di danno magico. Se utilizzato mentre l'ombra è invisibile, ignora la Resistenza alla Magia e l'ombra resta non vista finché il tocco non va a segno.~
+Il tocco ha il 10% di possibilità di infliggere altri 2d6 punti di danno magico. Se utilizzato mentre l'ombra è invisibile, ignora la Resistenza alla Magia e l'ombra resta non vista finché il tocco non va a segno.~
 
 @206 = ~Passo d'Ombra~
 @207 = ~Passo d'Ombra
@@ -376,7 +376,7 @@ Finché il manto è attivo, l'ombra ottiene i seguenti benefici.
 @221 = ~Scambio Umbratile
 Una volta per turno, l'ombra può scambiarsi istantaneamente di posto con un alleato. L'alleato interrompe gli attacchi e diventa invisibile per 2 round. Persino i nemici in grado di vedere attraverso l'invisibilità smettono per un istante di bersagliarlo.
 
-Per 2 round, l'ombra ottiene +4 alla Classe Armatura contro tutti i tipi di danno da arma, +2 al THAC0 e un attacco per round aggiuntivo. Per il primo round ottiene inoltre +7% di resistenza ai danni.~
+Per 2 round, l'ombra ottiene +4 alla Classe Armatura contro tutti i tipi di danno da arma, +2 al THAC0 e un attacco addizionale per round. Per il primo round ottiene inoltre +7% di resistenza ai danni.~
 
 @22200 = ~Scambio Umbratile è disponibile per l'uso~
 
@@ -385,7 +385,7 @@ Per 2 round, l'ombra ottiene +4 alla Classe Armatura contro tutti i tipi di dann
 Il dominio dell'ombra danzante sulle energie del Piano delle Ombre la rafforza in battaglia mentre è sotto gli effetti dei propri poteri:
 
 ELUSIONE D'OMBRA E FORMA D'OMBRA
-Entrambe le abilità conferiscono un ulteriore 10% di Resistenza alla Magia e il 5% di resistenza a tutti i danni. Ogni colpo subito dall'ombra danzante ha il 5% di probabilità di provocare un contrattacco. L'aggressore subisce 3d6 punti di danno magico e viene stordito per 1 round. Un tiro-salvezza contro Incantesimi con una penalità pari a -2, se effettuato con successo, dimezza i danni e previene lo stordimento.
+Entrambe le abilità conferiscono un ulteriore 10% di Resistenza alla Magia e il 5% di resistenza a tutti i danni. Ogni colpo subito dall'ombra danzante ha il 5% di possibilità di provocare un contrattacco. L'aggressore subisce 3d6 punti di danno magico e viene stordito per 1 round. Un tiro-salvezza contro Incantesimi con una penalità pari a -2, se effettuato con successo, dimezza i danni e previene lo stordimento.
 
 Il contrattacco ripristina inoltre l'intera durata di Elusione d'Ombra o Forma d'Ombra. Può avvenire soltanto una volta ogni 3 round.
 
