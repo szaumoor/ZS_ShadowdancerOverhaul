@@ -260,6 +260,7 @@ Both selection limits must be at least 1. Raising a limit lets you spend more HL
 
 - **Avoid Ctrl+R while an ability is recharging.** It can remove the timer that restores the ability. This affects both you and your summoned shadow.
 - **Planeshift** uses Time Stop. You can chain uses to wait out hostile effects. The engine can also allow a guaranteed hit just as the Talk button returns at the end of Planeshift.
+- When it comes to **Hide in Plain Sight**, getting hit disables the ability, in the sense that it immediately returns to your character upon casting without taking effect. The first time within 1 round, you'll get a console message stating they are disabled. In order to prevent excessive spam if you're getting hit a ton, this message has a 5-second cooldown, but every hit refreshes this cooldown.
 
 ## Credits
 
