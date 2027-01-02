@@ -2,8 +2,5 @@
 
 ## Fixes
 
-- Removed +1 movement rate from Shadebound. Old idea.
-
-## Modifications
-
-- Decreased dice size of the shadow weapons from 1d6 to 1d4
+- I bugged out splprot differently this time. Should be fixed for real now.
+- Corrected information on damage by shadow's weapons

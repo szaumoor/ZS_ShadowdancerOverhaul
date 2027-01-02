@@ -178,7 +178,7 @@ At level 16 it becomes immune to normal weapons. From level 22 it also ignores +
 
 ### Fighting alongside your shadow
 
-The shadow's main attack deals **1d6 crushing damage plus its weapon bonus** and is not affected by Strength (they are in fact immune to stat changes). It restores 1 HP to the shadow when it hits a living foe unprotected by Stoneskin.
+The shadow's main attack deals **1d4 crushing damage plus its weapon bonus** and is not affected by Strength (they are in fact immune to stat changes). It restores 1 HP to the shadow when it hits a living foe unprotected by Stoneskin.
 
 A foe that fails a Save vs. Spell takes an extra 1d2 magic damage and can be blinded for two rounds. If the blindness takes hold, it also suppresses backstab immunity for those two rounds. That's a handy way to deal with pesky enemies with immunities.
 
